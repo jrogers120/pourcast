@@ -172,5 +172,11 @@
   "barId": "nobles-central",
   "desc": "Jack Daniel's, blood orange liqueur, orange bitters and simple syrup",
   "source": "https://central.noblesbeerhall.com/nashville-metro-center-noble-s-central-drink-menu"
+ },
+ {
+  "name": "El Bandito",
+  "barId": "standard-proof-whiskey-co",
+  "desc": "Habanero-infused rye, strawberry, lime and bourbon salt",
+  "source": "https://www.standardproofwhiskey.com/menu"
  }
 ]

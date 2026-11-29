@@ -1,16 +1,4 @@
 {
-  "2026-11-14": {
-    "good": "Tennessee at Texas A&M",
-    "goodWhy": "Line: Tennessee -1.5. Smoky haze settles over Kyle Field.",
-    "bad": "Boston College at Notre Dame",
-    "badWhy": "Line: Notre Dame -29.5. Golden Dome heat wave all day.",
-    "drink": {
-      "name": "Bourbon Beach",
-      "barId": "golden-sound",
-      "desc": "Bourbon, tamarind, lemon, orgeat, bitters and mint",
-      "source": "https://ediblenashville.ediblecommunities.com/wp-content/uploads/2025/11/EN_2025-digital-cocktail-guide.pdf"
-    }
-  },
   "2026-11-15": {
     "good": "Panthers at Saints",
     "goodWhy": "Line: Saints -1.5. Bayou fog rolls into the Superdome.",
@@ -268,5 +256,22 @@
     "badWhy": "Line: Georgia -35.5. Red tide floods Sanford Stadium.",
     "badTime": "14:30",
     "badTv": "ABC"
+  },
+  "2026-11-29": {
+    "good": "Seahawks at 49ers",
+    "goodWhy": "Line: Seahawks -1.5. Bay fog stalls right over Levi's.",
+    "goodTime": "15:25",
+    "goodTv": "FOX",
+    "bad": "Titans at Jaguars",
+    "badWhy": "Line: Jaguars -13.5. Heavy Duval downpour expected.",
+    "badTime": "12:00",
+    "badTv": "FOX",
+    "drink": {
+      "name": "El Bandito",
+      "barId": "standard-proof-whiskey-co",
+      "desc": "Habanero-infused rye, strawberry, lime and bourbon salt",
+      "source": "https://www.standardproofwhiskey.com/menu",
+      "verified": "2026-11-29"
+    }
   }
 }
