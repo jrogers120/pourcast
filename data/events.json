@@ -4892,5 +4892,36 @@
   "deals": "$7.99 small cheese pizza, $8.99 small pepperoni, $9.99 sandwiches (dine-in)",
   "source": "https://www.tailgatebeer.com/specials",
   "verified": "2026-11-23"
+ },
+ {
+  "id": "hh4-the-lipstick-lounge-0",
+  "barId": "the-lipstick-lounge",
+  "weekly": true,
+  "days": [
+   1,
+   2,
+   3
+  ],
+  "time": "17:00",
+  "title": "Chappy Hour (5–6 PM)",
+  "deals": "Half off beers & wells at Chapstick sports bar",
+  "type": "happy",
+  "source": "https://thelipsticklounge.com/",
+  "verified": "2026-11-29"
+ },
+ {
+  "id": "hh4-the-lipstick-lounge-1",
+  "barId": "the-lipstick-lounge",
+  "weekly": true,
+  "days": [
+   4,
+   5
+  ],
+  "time": "14:00",
+  "title": "Chappy Hour (2–6 PM)",
+  "deals": "Half off beers & wells at Chapstick sports bar",
+  "type": "happy",
+  "source": "https://thelipsticklounge.com/",
+  "verified": "2026-11-29"
  }
 ]
