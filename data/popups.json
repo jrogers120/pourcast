@@ -6,7 +6,8 @@
   "start": "2026-11-02",
   "end": "2027-01-08",
   "notes": "21+, reservations",
-  "source": "https://nashvilleguru.com/155303/holiday-pop-up-bars-in-nashville"
+  "source": "https://www.marriott.com/en-us/hotels/bnajw-jw-marriott-nashville/dining/",
+  "verified": "2026-11-30"
  },
  {
   "name": "Geist Christmas Pop-Up",
@@ -14,8 +15,9 @@
   "area": "Germantown",
   "start": "2026-11-04",
   "end": null,
-  "notes": "All ages, reservations",
-  "source": "https://nashvilleguru.com/155303/holiday-pop-up-bars-in-nashville"
+  "notes": "All ages; reservations on OpenTable, bar seats walk-in",
+  "source": "https://geistnashville.com/",
+  "verified": "2026-11-30"
  },
  {
   "name": "Santa Baby Pop-Up",
@@ -23,8 +25,9 @@
   "area": "Downtown",
   "start": "2026-11-05",
   "end": "2027-01-02",
-  "notes": "21+, reservations",
-  "source": "https://nashvilleguru.com/155303/holiday-pop-up-bars-in-nashville"
+  "notes": "21+, walk-in (no reservations)",
+  "source": "https://www.noelle-nashville.com/nashville-guide/holidays-in-nashville",
+  "verified": "2026-11-30"
  },
  {
   "name": "Santa's Backroom",
@@ -32,27 +35,30 @@
   "area": "Broadway",
   "start": "2026-11-06",
   "end": "2027-01-31",
-  "notes": "21+, walk-in",
-  "source": "https://nashvilleguru.com/155303/holiday-pop-up-bars-in-nashville",
-  "endLabel": "January 2027"
+  "notes": "Open Wed–Sun; dining reservations accepted",
+  "source": "https://www.visitmusiccity.com/nashville-events/santas-backroom/b2ed998ed7de11f1a7f2",
+  "endLabel": "January 2027",
+  "verified": "2026-11-30"
  },
  {
   "name": "Elf'd Up",
   "host": "The Pool Club at Virgin Hotels",
   "area": "Music Row",
   "start": "2026-11-13",
-  "end": null,
-  "notes": "Mostly all ages, reservations",
-  "source": "https://nashvilleguru.com/155303/holiday-pop-up-bars-in-nashville"
+  "end": "2026-12-31",
+  "notes": "$15 timed tickets (21+) some nights after 8 PM; otherwise open, reservations recommended",
+  "source": "https://virginhotels.com/nashville/eat-drink/the-pool-club",
+  "verified": "2026-11-30"
  },
  {
   "name": "Snow Globe Bungalow",
   "host": "Bacco",
   "area": null,
-  "start": "2026-11-13",
+  "start": "2026-11-14",
   "end": null,
   "notes": "All ages, reservations",
-  "source": "https://nashvilleguru.com/155303/holiday-pop-up-bars-in-nashville"
+  "source": "https://press.fourseasons.com/nashville/hotel-news/2026/festive-season",
+  "verified": "2026-11-30"
  },
  {
   "name": "Christmas AF",
@@ -61,7 +67,8 @@
   "start": "2026-11-13",
   "end": "2026-12-28",
   "notes": "21+, walk-in",
-  "source": "https://nashvilleguru.com/155303/holiday-pop-up-bars-in-nashville"
+  "source": "https://nashvilleguru.com/155303/holiday-pop-up-bars-in-nashville",
+  "verified": "2026-11-30"
  },
  {
   "name": "Santa's Boondock",
@@ -70,34 +77,38 @@
   "start": "2026-11-16",
   "end": "2027-01-04",
   "notes": "21+, walk-in",
-  "source": "https://nashvilleguru.com/155303/holiday-pop-up-bars-in-nashville"
+  "source": "https://nashvilleguru.com/155303/holiday-pop-up-bars-in-nashville",
+  "verified": "2026-11-30"
  },
  {
-  "name": "Alpine Lodge",
+  "name": "Alpine Village",
   "host": "Rare Bird (Noelle rooftop)",
   "area": "Downtown",
   "start": "2026-11-19",
   "end": "2027-01-24",
   "notes": "21+, reservations",
-  "source": "https://nashvilleguru.com/155303/holiday-pop-up-bars-in-nashville"
+  "source": "https://www.noelle-nashville.com/nashville-guide/holidays-in-nashville",
+  "verified": "2026-11-30"
  },
  {
   "name": "Clark's Cheer Works",
   "host": "East Nashville Beer Works",
   "area": "East Nashville",
   "start": "2026-11-19",
-  "end": "2027-01-03",
+  "end": null,
   "notes": "All ages, walk-in",
-  "source": "https://nashvilleguru.com/155303/holiday-pop-up-bars-in-nashville"
+  "source": "https://ma.to/event/nashville-severe-weather-pop-up-21-nov-2026",
+  "verified": "2026-11-30"
  },
  {
   "name": "Life at the Lodge",
   "host": "Alligator Bar",
   "area": "Downtown",
   "start": "2026-11-20",
-  "end": null,
+  "end": "2026-12-30",
   "notes": "All ages, walk-in",
-  "source": "https://nashvilleguru.com/155303/holiday-pop-up-bars-in-nashville"
+  "source": "https://www.visitmusiccity.com/nashville-events/life-lodge-holiday-pop-experience/b5acbfd9d7de11f1a7f2",
+  "verified": "2026-11-30"
  },
  {
   "name": "Curling Over Broadway",
@@ -121,10 +132,11 @@
   "name": "Pushing Poinsettias",
   "host": "Pushing Daisies",
   "area": "Downtown",
-  "start": "2026-11-20",
-  "end": null,
+  "start": "2026-11-18",
+  "end": "2026-12-27",
   "notes": "21+, reservations",
-  "source": "https://nashvilleguru.com/155303/holiday-pop-up-bars-in-nashville"
+  "source": "https://www.visitmusiccity.com/media/press-release/2026/pushing-poinsettias-holiday-pop-brings-a-festive-twist-to-pushing-daisies",
+  "verified": "2026-11-30"
  },
  {
   "name": "Saint Nicky's",
@@ -139,19 +151,21 @@
   "name": "Miracle",
   "host": "Assembly Food Hall",
   "area": "Broadway",
-  "start": "2026-11-27",
-  "end": null,
-  "notes": "All ages, walk-in",
-  "source": "https://nashvilleguru.com/155303/holiday-pop-up-bars-in-nashville"
+  "start": "2026-11-20",
+  "end": "2027-01-04",
+  "notes": "All ages, walk-in; closed Mon–Tue",
+  "source": "https://sumnercountysource.com/miracle-pop-up-bar-will-open-in-nashville/",
+  "verified": "2026-11-30"
  },
  {
   "name": "Alpine House",
   "host": "Le Loup",
   "area": null,
   "start": "2026-12-03",
-  "end": null,
-  "notes": "21+, reservations",
-  "source": "https://nashvilleguru.com/155303/holiday-pop-up-bars-in-nashville"
+  "end": "2027-01-03",
+  "notes": "21+, reservations; open seven nights",
+  "source": "https://www.opentable.com/r/le-loup-nashville",
+  "verified": "2026-11-30"
  },
  {
   "name": "Christmas in Heaven",

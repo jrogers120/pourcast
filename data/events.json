@@ -1398,7 +1398,8 @@
   "title": "Happy hour (5–7 PM)",
   "deals": "Happy hour drink specials",
   "type": "happy",
-  "source": "https://www.happydoesnash.com/specials"
+  "source": "https://www.happydoesnash.com/specials",
+  "verified": "2026-11-30"
  },
  {
   "id": "hh2-happy-does-1",
@@ -1412,7 +1413,8 @@
   "deals": "$1 wings all day (min. 6); karaoke 8 PM",
   "type": "happy",
   "source": "https://www.happydoesnash.com/specials",
-  "timeLabel": "All day"
+  "timeLabel": "All day",
+  "verified": "2026-11-30"
  },
  {
   "id": "hh2-happy-does-2",
@@ -1426,7 +1428,8 @@
   "deals": "$5 all draft beer + free play games",
   "type": "happy",
   "source": "https://www.happydoesnash.com/specials",
-  "timeLabel": "All day"
+  "timeLabel": "All day",
+  "verified": "2026-11-30"
  },
  {
   "id": "hh2-happy-does-3",
@@ -1441,7 +1444,8 @@
   "deals": "$30–$35 buckets of 5, $20–$25 pitchers, $9 team spirits, $10 Tito's Bloody Mary",
   "type": "happy",
   "source": "https://www.happydoesnash.com/specials",
-  "timeLabel": "Game days"
+  "timeLabel": "Game days",
+  "verified": "2026-11-30"
  },
  {
   "id": "hh2-neighbors-gulch-0",
@@ -1757,13 +1761,14 @@
   ],
   "time": "15:00",
   "source": "https://www.heartbreakersmidtown.com/happy-hour",
-  "deals": "$5 wells, $5 domestics, $5 house wine, $7 spritzes, $7 martinis, $7 dirty soda mugz"
+  "deals": "$5 wells, $5 domestics, $5 house wine, $7 spritzes, $7 martinis, $7 dirty soda mugz",
+  "verified": "2026-11-30"
  },
  {
   "id": "hh3-heartbreakers-hideaway-1",
   "barId": "heartbreakers-hideaway",
   "type": "happy",
-  "title": "Slice Night",
+  "title": "Slice Slice, Baby (Thursday)",
   "weekly": true,
   "days": [
    4
@@ -1771,7 +1776,8 @@
   "time": "11:00",
   "source": "https://www.heartbreakersmidtown.com/happy-hour",
   "deals": "$4 cheese / $4.25 pepperoni deep-dish slices; buy 2 get the 3rd free",
-  "timeLabel": "All day"
+  "timeLabel": "All day",
+  "verified": "2026-11-30"
  },
  {
   "id": "hh3-heartbreakers-hideaway-2",
