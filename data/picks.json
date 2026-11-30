@@ -1,16 +1,4 @@
 {
-  "2026-11-15": {
-    "good": "Panthers at Saints",
-    "goodWhy": "Line: Saints -1.5. Bayou fog rolls into the Superdome.",
-    "bad": "Jaguars at Titans",
-    "badWhy": "Line: Jaguars -10.5. Teal tide surges up the Cumberland.",
-    "drink": {
-      "name": "Velvet Curtain",
-      "barId": "skull-s-rainbow-room",
-      "desc": "Rum, cinnamon, lime and macadamia",
-      "source": "https://www.skullsrainbowroom.com/_files/ugd/88a28e_1d68f4b197ea4eb694a9304211b26f57.pdf"
-    }
-  },
   "2026-11-16": {
     "good": "Chargers at Ravens",
     "goodWhy": "Line: Ravens -4.5. Lightning bolts strike over M&T Bank.",
@@ -272,6 +260,19 @@
       "desc": "Habanero-infused rye, strawberry, lime and bourbon salt",
       "source": "https://www.standardproofwhiskey.com/menu",
       "verified": "2026-11-29"
+    }
+  },
+  "2026-11-30": {
+    "good": "Panthers at Buccaneers",
+    "goodWhy": "Line: Bucs -2.5. Panther squall stalls over Raymond James.",
+    "goodTime": "19:15",
+    "goodTv": "ESPN",
+    "drink": {
+      "name": "Blackberry Cobbler",
+      "barId": "loves-alibi",
+      "desc": "Tennessee whiskey, blackberry, lemon, génépy and Twisted Tea",
+      "source": "https://www.lovesalibinashville.com/menu",
+      "verified": "2026-11-30"
     }
   }
 }
