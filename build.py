@@ -32,6 +32,9 @@ TYPES = {
 NFL = {"Arizona Cardinals","Atlanta Falcons","Baltimore Ravens","Buffalo Bills","Carolina Panthers","Chicago Bears","Cincinnati Bengals","Cleveland Browns","Dallas Cowboys","Denver Broncos","Detroit Lions","Green Bay Packers","Houston Texans","Indianapolis Colts","Jacksonville Jaguars","Kansas City Chiefs","Las Vegas Raiders","Los Angeles Chargers","Los Angeles Rams","Miami Dolphins","Minnesota Vikings","New England Patriots","New Orleans Saints","New York Giants","New York Jets","Philadelphia Eagles","Pittsburgh Steelers","San Francisco 49ers","Seattle Seahawks","Tampa Bay Buccaneers","Tennessee Titans","Washington Commanders"}
 
 FIGHTS = {"UFC"}
+# Teams with many official watch bars: one card per game listing every bar.
+GROUPED = {"Nashville Predators": "Preds Approved"}
+PRO = {"Nashville Predators"}
 
 e = lambda s: html.escape(str(s or ""), quote=True)
 slug = lambda s: re.sub(r"[^a-z0-9]+", "-", s.lower()).strip("-")
@@ -297,7 +300,7 @@ def merge(evs):
     out, seen = [], {}
     for x in evs:
         b = BARS.get(x["barId"]) or {}
-        k = (b.get("name"), x.get("type"), x.get("title"), x.get("deals"), x.get("time"), x.get("timeLabel"), x.get("team"))
+        k = ("*" if x.get("team") in GROUPED else b.get("name"), x.get("type"), x.get("title"), x.get("deals"), x.get("time"), x.get("timeLabel"), x.get("team"))
         if b.get("name") and k in seen:
             seen[k].setdefault("_bars", [seen[k]["barId"]]).append(x["barId"])
             continue
@@ -310,6 +313,10 @@ def merge(evs):
 def card(ev, d=None, show_day=False):
     t = ev.get("type", "special")
     label = TYPES.get(t, ("Event",))[0]
+    if ev.get("team") in PRO:
+        label = "NHL hockey"
+    elif ev.get("team") in FIGHTS:
+        label = "UFC fight night"
     chips = []
     if ev.get("team"):
         chips.append(f'<a class="chip" href="{team_url(ev["team"])}">{e(ev["team"])}</a>')
@@ -326,7 +333,17 @@ def card(ev, d=None, show_day=False):
     host = f' · Hosted by {e(ev["host"])}' if ev.get("host") else ""
     bids = ev.get("_bars") or [ev["barId"]]
     areas = [(BARS.get(b) or {}).get("area") or "" for b in bids]
-    if len(bids) > 1:
+    if len(bids) > 1 and len({BARS[b]["name"] for b in bids}) > 1:
+        cnt = {}
+        for a in areas:
+            cnt[a or CITY] = cnt.get(a or CITY, 0) + 1
+        top = sorted(cnt, key=lambda a: -cnt[a])
+        near = ", ".join(e(a) for a in top[:3]) + (f" +{len(top) - 3} more areas" if len(top) > 3 else "")
+        where = (f'<a href="{team_url(ev["team"])}#bars">{len(bids)} {e(GROUPED.get(ev.get("team"), "watch"))} bars</a>'
+                 f'<span class="near"> in {near}</span>')
+        chips[:] = [c for c in chips if 'class="chip" href' not in c]
+        chips.insert(0, f'<a class="chip go" href="{team_url(ev["team"])}#bars">Find a bar near you &rarr;</a>')
+    elif len(bids) > 1:
         where = (f'{e(BARS[bids[0]]["name"])} · {len(bids)} locations: '
                  + ", ".join(f'<a href="{bar_url(b)}">{e(a or "Nashville")}</a>' for b, a in zip(bids, areas)))
     else:
@@ -360,7 +377,7 @@ def conditions_panel():
     picks = (json.load(open(pf)) if os.path.exists(pf) else {}).get(TODAY.isoformat(), {})
     strip = []
     for i, d in enumerate(WEEK):
-        evs = [x for x in EVENTS if occurs(x, d)]
+        evs = merge([x for x in EVENTS if occurs(x, d)])
         games = sum(1 for x in evs if x.get("type") in ("college", "game"))
         cnt = {}
         for x in evs:
@@ -369,7 +386,7 @@ def conditions_panel():
         icon = DAY_ICON.get(top, ("☀️", ""))[0] if top else "☀️"
         lbl = "Today" if i == 0 else DOW[pydow(d)][:3]
         strip.append(f'<a class="fday" href="/?day={["sun","mon","tue","wed","thu","fri","sat"][pydow(d)]}"><b>{e(lbl)}</b><span class="ficon">{icon}</span><small>{len(evs)} events</small></a>')
-    tev = [x for x in EVENTS if occurs(x, WEEK[0])]
+    tev = merge([x for x in EVENTS if occurs(x, WEEK[0])])
     g = sum(1 for x in tev if x.get("type") in ("college", "game"))
     h = sum(1 for x in tev if x.get("type") == "happy")
     tk = sum(1 for x in tev if x.get("type") in ("trivia", "karaoke"))
@@ -471,7 +488,7 @@ def build_types():
             parts.append('<div class="empty">Nothing posted for the next 7 days. <a href="/submit/">Add one</a>.</div>')
         parts.append(ad_slot())
         if t in ("college", "game"):
-            teams = sorted({tm for b in BARS.values() for tm in b["teams"] if (tm in NFL or tm in FIGHTS) == (t == "game")})
+            teams = sorted({tm for b in BARS.values() for tm in b["teams"] if (tm in NFL or tm in FIGHTS or tm in PRO) == (t == "game")})
             if teams:
                 parts.append(f'<h2>Find your team\'s home bar</h2><ul class="list">' + "".join(f'<li><a href="{team_url(tm)}">{e(tm)}</a></li>' for tm in teams) + "</ul>")
         page(f"/tonight/{s}/", f"{heading} in {CITY} This Week | Pourcast",
@@ -675,16 +692,27 @@ def build_teams():
     for t in teams:
         hb = [b for b in BARS.values() if t in b["teams"]]
         games = sorted([x for x in EVENTS if x.get("team") == t and not x.get("weekly") and x.get("date", "") >= TODAY.isoformat()], key=lambda x: (x["date"], sort_key(x)))
-        p = [f'<h1>Where to watch {e(t)} in {e(CITY)}</h1><p class="dek">The {e(CITY)} bar' + ("s" if len(hb) > 1 else "") + (f' where {e(t)} fans watch every fight card, and this week\'s start time.</p>' if t in FIGHTS else f' where {e(t)} fans watch every game, and this week\'s kickoff.</p>')]
-        p.append('<h2>Home bar' + ("s" if len(hb) > 1 else "") + '</h2><div class="cols">' +
+        games = merge(games) if t in GROUPED else games
+        p = [f'<h1>Where to watch {e(t)} in {e(CITY)}</h1><p class="dek">The {e(CITY)} bar' + ("s" if len(hb) > 1 else "") + (f' where {e(t)} fans watch every fight card, and this week\'s start time.</p>' if t in FIGHTS else (f' where {e(t)} fans watch every game, plus this week\'s schedule.</p>' if t in PRO else f' where {e(t)} fans watch every game, and this week\'s kickoff.</p>'))]
+        if t in GROUPED:
+            by_area = {}
+            for b in hb:
+                by_area.setdefault(b.get("area") or CITY, []).append(b)
+            p.append(f'<h2 id="bars">{len(hb)} {e(GROUPED[t])} bars</h2><p class="src">From the team\'s official list, sorted by neighborhood. Tap a bar for its specials.</p>'
+                     '<ul class="barlist">' + "".join(f'<li><a href="{bar_url(b["id"])}">{e(b["name"])}</a><span>{e(b.get("area") or CITY)}</span></li>' for b in sorted(hb, key=lambda b: ((b.get("area") or CITY), b["name"]))) + '</ul>')
+        else:
+            p.append('<h2>Home bar' + ("s" if len(hb) > 1 else "") + '</h2><div class="cols">' +
                  "".join(f'<div class="card"><div class="title"><a href="{bar_url(b["id"])}">{e(b["name"])}</a></div><div class="src">{e(b.get("area") or CITY)}</div></div>' for b in hb) + '</div>')
         p.append(('<h2>Next fight</h2>' if t in FIGHTS else '<h2>Next game</h2>') + ('<div class="grid">' + "".join(card(x, show_day=True) for x in games) + '</div>' if games else '<div class="empty">No game this week (bye week or not posted yet). Check back after Monday.</div>'))
+        if t in GROUPED:
+            p[1], p[2] = p[2], p[1]
         p.append(ad_slot())
         page(team_url(t), f"Where to Watch {t} in {CITY}: Fan Bar & Game Times | Pourcast",
              f"Find the {CITY} bar where {t} fans watch every game, plus this week's kickoff time and TV channel.", "".join(p))
     p = [f'<h1>Where to watch your team in {e(CITY)}</h1><p class="dek">Every college and NFL team with a {e(CITY)} home bar.</p><h2>College</h2><ul class="list">' +
-         "".join(f'<li><a href="{team_url(t)}">{e(t)}</a></li>' for t in teams if t not in NFL and t not in FIGHTS) + '</ul><h2>NFL</h2><ul class="list">' +
+         "".join(f'<li><a href="{team_url(t)}">{e(t)}</a></li>' for t in teams if t not in NFL and t not in FIGHTS and t not in PRO) + '</ul><h2>NFL</h2><ul class="list">' +
          "".join(f'<li><a href="{team_url(t)}">{e(t)}</a></li>' for t in teams if t in NFL) + "</ul>" +
+         ('<h2>NHL</h2><ul class="list">' + "".join(f'<li><a href="{team_url(t)}">{e(t)}</a></li>' for t in teams if t in PRO) + "</ul>" if any(t in PRO for t in teams) else "") +
          ('<h2>Fights</h2><ul class="list">' + "".join(f'<li><a href="{team_url(t)}">{e(t)}</a></li>' for t in teams if t in FIGHTS) + "</ul>" if any(t in FIGHTS for t in teams) else "")]
     page("/watch/", f"Where to Watch Your Team in {CITY} | Pourcast", f"College and NFL fan bars in {CITY}: find your team's home bar.", "".join(p))
 
@@ -830,7 +858,7 @@ if __name__ == "__main__":
         # Instagram/Facebook post: skip Broadway honky-tonks (everyone knows there's music there)
         # and keep only happy hours, trivia and game watch parties.
         post_bar = lambda b: b in BARS and BARS[b].get("area") not in POST_SKIP_AREAS
-        post_evs = [x for x in EVENTS if occurs(x, TODAY) and x.get("type") in POST_TYPES and post_bar(x["barId"])]
+        post_evs = [x for x in EVENTS if occurs(x, TODAY) and x.get("type") in POST_TYPES and post_bar(x["barId"]) and x.get("team") not in GROUPED]
         graphic.make(os.path.join(OUT, "social"), TODAY, post_evs,
                      bar_label, when, BASE, pydow, picks, drinks, post_bar)
         print("Made Instagram graphic for", TODAY)

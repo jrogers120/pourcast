@@ -33,7 +33,8 @@
   "teams": [
    "University of Kentucky",
    "University of Michigan",
-   "Chicago Bears"
+   "Chicago Bears",
+   "Nashville Predators"
   ],
   "address": "112 S 11th St, Nashville, TN 37206",
   "lat": 36.176548,
@@ -84,7 +85,8 @@
   "name": "Brotherly Love",
   "area": "The Nations",
   "teams": [
-   "James Madison University"
+   "James Madison University",
+   "Nashville Predators"
   ],
   "address": "1610 54th Ave N #100, Nashville, TN 37209",
   "lat": 36.165154,
@@ -154,7 +156,9 @@
   "id": "double-dogs-hillsboro-village",
   "name": "Double Dogs Hillsboro Village",
   "area": "Hillsboro Village",
-  "teams": [],
+  "teams": [
+   "Nashville Predators"
+  ],
   "address": "1807 21st Ave S, Nashville, TN 37212",
   "lat": 36.136127,
   "lng": -86.801105
@@ -194,7 +198,9 @@
   "id": "east-nashville-beer-works",
   "name": "East Nashville Beer Works",
   "area": "East Nashville",
-  "teams": [],
+  "teams": [
+   "Nashville Predators"
+  ],
   "address": "320 E Trinity Ln, Nashville, TN 37207",
   "lat": 36.205334,
   "lng": -86.763193
@@ -231,7 +237,8 @@
   "name": "Fogg Street Lawn Club",
   "area": "The Gulch",
   "teams": [
-   "University of Florida"
+   "University of Florida",
+   "Nashville Predators"
   ],
   "address": "648 Fogg St, Nashville, TN 37203",
   "lat": 36.151168,
@@ -289,7 +296,8 @@
   "teams": [
    "Ohio State University",
    "University of Missouri",
-   "Cleveland Browns"
+   "Cleveland Browns",
+   "Nashville Predators"
   ],
   "address": "833 Hawkins St, Nashville, TN 37203",
   "lat": 36.147215,
@@ -475,7 +483,9 @@
   "id": "neighbors-gulch",
   "name": "Neighbors",
   "area": "The Gulch",
-  "teams": [],
+  "teams": [
+   "Nashville Predators"
+  ],
   "address": "610 12th Ave S, Nashville, TN 37203",
   "lat": 36.151195,
   "lng": -86.784088
@@ -485,7 +495,8 @@
   "name": "Noble's",
   "area": "East Nashville",
   "teams": [
-   "Kansas State University"
+   "Kansas State University",
+   "Nashville Predators"
   ],
   "address": "974 Main St, Nashville, TN 37206",
   "lat": 36.177697,
@@ -553,7 +564,9 @@
   "id": "pinewood-social",
   "name": "Pinewood Social",
   "area": "Rutledge Hill",
-  "teams": [],
+  "teams": [
+   "Nashville Predators"
+  ],
   "address": "33 Peabody St, Nashville, TN 37210",
   "lat": 36.15839,
   "lng": -86.767783
@@ -630,7 +643,8 @@
   "area": "Music Valley",
   "teams": [
    "Louisiana State University",
-   "Green Bay Packers"
+   "Green Bay Packers",
+   "Nashville Predators"
   ],
   "address": "2408 Music Valley Dr, Nashville, TN 37214",
   "lat": 36.218237,
@@ -725,7 +739,8 @@
   "name": "TailGate Brewery",
   "area": "Demonbreun",
   "teams": [
-   "Cincinnati Bengals"
+   "Cincinnati Bengals",
+   "Nashville Predators"
   ],
   "address": "1538 Demonbreun St, Nashville, TN 37203",
   "lat": 36.152642,
@@ -736,7 +751,8 @@
   "name": "TailGate Brewery",
   "area": "East Nashville",
   "teams": [
-   "Washington Commanders"
+   "Washington Commanders",
+   "Nashville Predators"
   ],
   "address": "811 Gallatin Ave, Nashville, TN 37206",
   "lat": 36.186339,
@@ -747,7 +763,8 @@
   "name": "TailGate Brewery",
   "area": "Germantown",
   "teams": [
-   "Denver Broncos"
+   "Denver Broncos",
+   "Nashville Predators"
   ],
   "address": "915 3rd Ave N, Nashville, TN 37201",
   "lat": 36.173005,
@@ -758,7 +775,8 @@
   "name": "Teddy's Tavern",
   "area": "Downtown",
   "teams": [
-   "University of Central Florida"
+   "University of Central Florida",
+   "Nashville Predators"
   ],
   "address": "104 Rep. John Lewis Way S, Nashville, TN 37203",
   "lat": 36.160183,
@@ -877,7 +895,9 @@
   "id": "von-elrod-s-beer-hall-kitchen",
   "name": "Von Elrod's Beer Hall & Kitchen",
   "area": "Germantown",
-  "teams": [],
+  "teams": [
+   "Nashville Predators"
+  ],
   "address": "1004 4th Ave N, Nashville, TN 37219",
   "lat": 36.173755,
   "lng": -86.785026
@@ -886,7 +906,9 @@
   "id": "neighbors-germantown",
   "name": "Neighbors",
   "area": "Germantown",
-  "teams": [],
+  "teams": [
+   "Nashville Predators"
+  ],
   "address": "313 Jefferson St, Nashville, TN 37208",
   "lat": 36.174555,
   "lng": -86.78581
@@ -895,7 +917,9 @@
   "id": "neighbors-sylvan-park",
   "name": "Neighbors",
   "area": "Sylvan Park",
-  "teams": [],
+  "teams": [
+   "Nashville Predators"
+  ],
   "address": "4425 Murphy Rd, Nashville, TN 37209",
   "lat": 36.140734,
   "lng": -86.839987
@@ -931,7 +955,9 @@
   "id": "bottle-cap",
   "name": "Bottle Cap",
   "area": "12 South",
-  "teams": [],
+  "teams": [
+   "Nashville Predators"
+  ],
   "address": "2403 12th Ave S, Nashville, TN 37204",
   "lat": 36.126043,
   "lng": -86.789559
@@ -949,7 +975,9 @@
   "id": "jaspers",
   "name": "Jasper's",
   "area": "West End",
-  "teams": [],
+  "teams": [
+   "Nashville Predators"
+  ],
   "address": "1918 West End Ave, Nashville, TN 37203",
   "lat": 36.151875,
   "lng": -86.799043
@@ -994,7 +1022,9 @@
   "id": "pucketts-downtown",
   "name": "Puckett's",
   "area": "Downtown",
-  "teams": [],
+  "teams": [
+   "Nashville Predators"
+  ],
   "address": "500 Church St, Nashville, TN 37219",
   "lat": 36.163225,
   "lng": -86.780463
@@ -1048,7 +1078,9 @@
   "id": "crazy-gnome",
   "name": "Crazy Gnome Brewery",
   "area": "East Nashville",
-  "teams": [],
+  "teams": [
+   "Nashville Predators"
+  ],
   "address": "1005 W Kirkland Ave, Nashville, TN 37216",
   "lat": 36.209847,
   "lng": -86.737905
@@ -1066,7 +1098,9 @@
   "id": "ml-rose-inglewood",
   "name": "M.L.Rose",
   "area": "East Nashville",
-  "teams": [],
+  "teams": [
+   "Nashville Predators"
+  ],
   "address": "3701 Gallatin Pike Ste D, Nashville, TN 37216",
   "lat": 36.213416,
   "lng": -86.731522
@@ -1075,7 +1109,9 @@
   "id": "ml-rose-sylvan-park",
   "name": "M.L.Rose",
   "area": "Sylvan Park",
-  "teams": [],
+  "teams": [
+   "Nashville Predators"
+  ],
   "address": "4408 Charlotte Ave, Nashville, TN 37209",
   "lat": 36.152508,
   "lng": -86.840587
@@ -1084,7 +1120,9 @@
   "id": "ml-rose-melrose",
   "name": "M.L.Rose",
   "area": "Melrose",
-  "teams": [],
+  "teams": [
+   "Nashville Predators"
+  ],
   "address": "2535 8th Ave S #107, Nashville, TN 37204",
   "lat": 36.122794,
   "lng": -86.776165
@@ -1093,7 +1131,9 @@
   "id": "ml-rose-gulch",
   "name": "M.L.Rose (Capitol View)",
   "area": "Capitol View",
-  "teams": [],
+  "teams": [
+   "Nashville Predators"
+  ],
   "address": "431 11th Ave N, Nashville, TN 37203",
   "lat": 36.163171,
   "lng": -86.791438
@@ -1142,7 +1182,9 @@
   "id": "lakeside-lounge",
   "name": "Lakeside Lounge",
   "area": "East Nashville",
-  "teams": [],
+  "teams": [
+   "Nashville Predators"
+  ],
   "address": "921 Woodland St, Nashville, TN 37206",
   "lat": 36.175623,
   "lng": -86.755297
@@ -1200,7 +1242,9 @@
   "id": "marble-fox-brewing",
   "name": "Marble Fox Brewing Co.",
   "area": "South Nashville",
-  "teams": [],
+  "teams": [
+   "Nashville Predators"
+  ],
   "address": "410 Woodbine St, Nashville, TN 37211"
  },
  {
@@ -1214,7 +1258,9 @@
   "id": "broadcast-brewing",
   "name": "Broadcast Brewing",
   "area": "Berry Hill",
-  "teams": [],
+  "teams": [
+   "Nashville Predators"
+  ],
   "address": "2605 Grissom Dr, Suite B, Nashville, TN 37204"
  },
  {
@@ -1256,7 +1302,9 @@
   "id": "ajs-good-time-bar",
   "name": "AJ's Good Time Bar",
   "area": "Broadway",
-  "teams": [],
+  "teams": [
+   "Nashville Predators"
+  ],
   "address": "421 Broadway, Nashville, TN 37203"
  },
  {
@@ -1270,7 +1318,9 @@
   "id": "brewhouse-west",
   "name": "Brewhouse West",
   "area": "Bellevue",
-  "teams": [],
+  "teams": [
+   "Nashville Predators"
+  ],
   "address": "7108 Charlotte Pike, Nashville, TN 37209"
  },
  {
