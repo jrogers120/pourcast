@@ -116,10 +116,10 @@ def ad_slot():
 
 
 def ticker_text():
-    evs = sorted([x for x in EVENTS if occurs(x, TODAY)], key=sort_key)
+    evs = merge(sorted([x for x in EVENTS if occurs(x, TODAY)], key=sort_key))
     if not evs:
         return "Clear skies tonight. Check the 7-day forecast below."
-    return "   •   ".join(f"{when(x)}  {x['title']} at {bar_label(x['barId'])}" for x in evs)
+    return "   •   ".join(f"{when(x)}  {x['title']} at " + (f"{len(x['_bars'])} {GROUPED[x['team']]} bars" if x.get("team") in GROUPED and len(x.get("_bars", [])) > 1 else bar_label(x["barId"])) for x in evs)
 
 
 REGIONS = [
@@ -213,9 +213,6 @@ def filters(body):
             "<script>document.addEventListener('DOMContentLoaded',function(){var R=" + json.dumps(rmap) + ";" + FILTER_JS + "});</script>")
 
 
-TICKER = ticker_text()
-# constant, slow reading speed (~40 px/sec) no matter how long the ticker is
-TICKER_SECS = max(45, round((len(TICKER) * 8.5 + 1200) / 55))
 
 
 def page(path, title, desc, body, current="", jsonld=None):
@@ -308,6 +305,11 @@ def merge(evs):
         seen[k] = y
         out.append(y)
     return out
+
+
+TICKER = ticker_text()
+# constant, easy reading speed (~40 px/sec) no matter how long the ticker is
+TICKER_SECS = max(45, round((len(TICKER) * 8.5 + 1200) / 40))
 
 
 def card(ev, d=None, show_day=False):
