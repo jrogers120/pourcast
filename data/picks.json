@@ -1,14 +1,4 @@
 {
-  "2026-11-16": {
-    "good": "Chargers at Ravens",
-    "goodWhy": "Line: Ravens -4.5. Lightning bolts strike over M&T Bank.",
-    "drink": {
-      "name": "Grown Up Girl Scout",
-      "barId": "commons-club",
-      "desc": "Vodka, Branca Menta, Licor 43, coffee and chocolate foam",
-      "source": "https://virginhotels.com/Nashville/dine-and-drink/the-commons-club"
-    }
-  },
   "2026-11-17": {
     "good": "Dancing with the Stars",
     "goodWhy": "Semifinal sparkle front with a chance of a perfect 10.",
@@ -273,6 +263,23 @@
       "desc": "Tennessee whiskey, blackberry, lemon, génépy and Twisted Tea",
       "source": "https://www.lovesalibinashville.com/menu",
       "verified": "2026-11-30"
+    }
+  },
+  "2026-12-01": {
+    "good": "Dancing with the Stars",
+    "goodWhy": "Tinsel flurries sweep the ballroom; sequins by 7.",
+    "goodTime": "19:00",
+    "goodTv": "ABC",
+    "bad": "Miss. Valley St. at Michigan",
+    "badWhy": "Line: Michigan -41.5. Ann Arbor blizzard buries the Delta.",
+    "badTime": "18:00",
+    "badTv": "BTN",
+    "drink": {
+      "name": "The Velvet Matador",
+      "barId": "commons-club",
+      "desc": "Código Rosa tequila, mulled wine cordial, lemon and orange",
+      "source": "https://virginhotels.com/Nashville/dine-and-drink/the-commons-club",
+      "verified": "2026-12-01"
     }
   }
 }

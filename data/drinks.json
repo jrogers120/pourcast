@@ -178,5 +178,11 @@
   "barId": "standard-proof-whiskey-co",
   "desc": "Habanero-infused rye, strawberry, lime and bourbon salt",
   "source": "https://www.standardproofwhiskey.com/menu"
+ },
+ {
+  "name": "The Velvet Matador",
+  "barId": "commons-club",
+  "desc": "Código Rosa tequila, mulled wine cordial, lemon and orange",
+  "source": "https://virginhotels.com/Nashville/dine-and-drink/the-commons-club"
  }
 ]
