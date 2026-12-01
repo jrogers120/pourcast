@@ -288,3 +288,5 @@ Bars:
 
 ## 2026-12-01 (sent by Pourcast)
 - Added 5 Liverpool watch parties hosted by OLSC Nashville (source: LFC Nashville Instagram post): Wed 12/2 1:30 PM vs. Sunderland, Beyond the Edge; Sat 12/5 6:30 AM at Chelsea, Live Oak; Wed 12/9 2:00 PM vs. Porto (Champions League), Beyond the Edge; Sat 12/12 9:00 AM vs. Leeds, Live Oak; Wed 12/16 2:00 PM vs. Bournemouth (EFL Cup), Beyond the Edge.
+- Premier League: Liverpool watch parties now carry team "Liverpool" and US TV (12/2 USA Network; 12/5 Peacock, NBCSN; 12/9 Paramount+; 12/16 Paramount+; 12/12 not announced). Kickoffs confirmed at liverpoolfc.com + NBC Sports pressbox / worldsoccertalk.
+- Home bars added: Liverpool → Beyond the Edge, Live Oak (OLSC Nashville post); Arsenal → Fleet Street Pub (arsenal.com "Home Pub: Fleet Street Pub"; Premier League USA bar finder); Newcastle United → Fogg Street Lawn Club (newcastleunited.com official supporters club directory, Music City Magpies); Tottenham Hotspur → Noble's (nashvillespurs.com "Our Homes"; No Quarter, their usual early-match bar, isn't in our bar list yet).

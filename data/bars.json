@@ -34,7 +34,8 @@
    "University of Kentucky",
    "University of Michigan",
    "Chicago Bears",
-   "Nashville Predators"
+   "Nashville Predators",
+   "Liverpool"
   ],
   "address": "112 S 11th St, Nashville, TN 37206",
   "lat": 36.176548,
@@ -239,7 +240,9 @@
   "id": "fleet-street-pub",
   "name": "Fleet Street Pub",
   "area": "Printers Alley",
-  "teams": [],
+  "teams": [
+   "Arsenal"
+  ],
   "address": "207 Printers Alley, Nashville, TN 37201",
   "lat": 36.164369,
   "lng": -86.778515
@@ -250,7 +253,8 @@
   "area": "The Gulch",
   "teams": [
    "University of Florida",
-   "Nashville Predators"
+   "Nashville Predators",
+   "Newcastle United"
   ],
   "address": "648 Fogg St, Nashville, TN 37203",
   "lat": 36.151168,
@@ -400,7 +404,8 @@
   "teams": [
    "Florida State University",
    "Pennsylvania State University",
-   "New England Patriots"
+   "New England Patriots",
+   "Liverpool"
   ],
   "address": "1522 Demonbreun St, Nashville, TN 37203",
   "lat": 36.15302,
@@ -508,7 +513,8 @@
   "area": "East Nashville",
   "teams": [
    "Kansas State University",
-   "Nashville Predators"
+   "Nashville Predators",
+   "Tottenham Hotspur"
   ],
   "address": "974 Main St, Nashville, TN 37206",
   "lat": 36.177697,

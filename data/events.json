@@ -5803,7 +5803,9 @@
   "time": "13:30",
   "deals": "OLSC Nashville (Liverpool supporters club) watch party",
   "source": "LFC Nashville (OLSC Nashville) Instagram post, sent by Pourcast 2026-12-01",
-  "verified": "2026-12-01"
+  "verified": "2026-12-01",
+  "team": "Liverpool",
+  "tv": "USA Network"
  },
  {
   "id": "s-lfc-2026-12-05-live-oak",
@@ -5815,7 +5817,9 @@
   "time": "06:30",
   "deals": "OLSC Nashville (Liverpool supporters club) watch party",
   "source": "LFC Nashville (OLSC Nashville) Instagram post, sent by Pourcast 2026-12-01",
-  "verified": "2026-12-01"
+  "verified": "2026-12-01",
+  "team": "Liverpool",
+  "tv": "Peacock, NBCSN"
  },
  {
   "id": "s-lfc-2026-12-09-beyond-the-edge",
@@ -5827,7 +5831,9 @@
   "time": "14:00",
   "deals": "OLSC Nashville (Liverpool supporters club) watch party",
   "source": "LFC Nashville (OLSC Nashville) Instagram post, sent by Pourcast 2026-12-01",
-  "verified": "2026-12-01"
+  "verified": "2026-12-01",
+  "team": "Liverpool",
+  "tv": "Paramount+"
  },
  {
   "id": "s-lfc-2026-12-12-live-oak",
@@ -5839,7 +5845,8 @@
   "time": "09:00",
   "deals": "OLSC Nashville (Liverpool supporters club) watch party",
   "source": "LFC Nashville (OLSC Nashville) Instagram post, sent by Pourcast 2026-12-01",
-  "verified": "2026-12-01"
+  "verified": "2026-12-01",
+  "team": "Liverpool"
  },
  {
   "id": "s-lfc-2026-12-16-beyond-the-edge",
@@ -5851,6 +5858,8 @@
   "time": "14:00",
   "deals": "OLSC Nashville (Liverpool supporters club) watch party",
   "source": "LFC Nashville (OLSC Nashville) Instagram post, sent by Pourcast 2026-12-01",
-  "verified": "2026-12-01"
+  "verified": "2026-12-01",
+  "team": "Liverpool",
+  "tv": "Paramount+"
  }
 ]

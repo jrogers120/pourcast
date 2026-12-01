@@ -35,6 +35,8 @@ FIGHTS = {"UFC"}
 # Teams with many official watch bars: one card per game listing every bar.
 GROUPED = {"Nashville Predators": "Preds Approved"}
 PRO = {"Nashville Predators"}
+# Premier League clubs with an official Nashville supporters-club bar
+SOCCER = {"Arsenal", "Liverpool", "Newcastle United", "Tottenham Hotspur"}
 
 e = lambda s: html.escape(str(s or ""), quote=True)
 slug = lambda s: re.sub(r"[^a-z0-9]+", "-", s.lower()).strip("-")
@@ -99,7 +101,7 @@ def sort_key(ev):
 
 
 # ---------- page shell ----------
-NAV = [("/", "Forecast"), ("/map/", "Map"), ("/tonight/college-football/", "College football"), ("/tonight/nfl/", "NFL"),
+NAV = [("/", "Forecast"), ("/map/", "Map"), ("/tonight/college-football/", "College football"), ("/tonight/nfl/", "NFL"), ("/watch/#premier-league", "Premier League"),
        ("/tonight/trivia/", "Trivia"), ("/tonight/happy-hour/", "Happy hour"), ("/christmas/", "Christmas pop-ups"), ("/bars/", "Bars"), ("/vote/", "Vote"), ("/shop/", "Merch"), ("/submit/", "Post an event")]
 LOGO_SVG = ('<svg width="48" height="48" viewBox="0 0 200 200" aria-hidden="true"><circle cx="100" cy="100" r="96" fill="#fff"/><circle cx="100" cy="100" r="86" fill="#0B3D91"/>'
             '<circle cx="132" cy="70" r="30" fill="#FFC53D"/><path d="M132 26 L132 14 M166 36 L175 27 M176 70 L188 70" stroke="#FFC53D" stroke-width="7" stroke-linecap="round"/>'
@@ -319,6 +321,8 @@ def card(ev, d=None, show_day=False):
         label = "NHL hockey"
     elif ev.get("team") in FIGHTS:
         label = "UFC fight night"
+    elif ev.get("team") in SOCCER:
+        label = "Soccer watch party"
     chips = []
     if ev.get("team"):
         chips.append(f'<a class="chip" href="{team_url(ev["team"])}">{e(ev["team"])}</a>')
@@ -490,7 +494,7 @@ def build_types():
             parts.append('<div class="empty">Nothing posted for the next 7 days. <a href="/submit/">Add one</a>.</div>')
         parts.append(ad_slot())
         if t in ("college", "game"):
-            teams = sorted({tm for b in BARS.values() for tm in b["teams"] if (tm in NFL or tm in FIGHTS or tm in PRO) == (t == "game")})
+            teams = sorted({tm for b in BARS.values() for tm in b["teams"] if (tm in NFL or tm in FIGHTS or tm in PRO or tm in SOCCER) == (t == "game")})
             if teams:
                 parts.append(f'<h2>Find your team\'s home bar</h2><ul class="list">' + "".join(f'<li><a href="{team_url(tm)}">{e(tm)}</a></li>' for tm in teams) + "</ul>")
         page(f"/tonight/{s}/", f"{heading} in {CITY} This Week | Pourcast",
@@ -698,7 +702,7 @@ def build_teams():
         hb = [b for b in BARS.values() if t in b["teams"]]
         games = sorted([x for x in EVENTS if x.get("team") == t and not x.get("weekly") and x.get("date", "") >= TODAY.isoformat()], key=lambda x: (x["date"], sort_key(x)))
         games = merge(games) if t in GROUPED else games
-        p = [f'<h1>Where to watch {e(t)} in {e(CITY)}</h1><p class="dek">The {e(CITY)} bar' + ("s" if len(hb) > 1 else "") + (f' where {e(t)} fans watch every fight card, and this week\'s start time.</p>' if t in FIGHTS else (f' where {e(t)} fans watch every game, plus this week\'s schedule.</p>' if t in PRO else f' where {e(t)} fans watch every game, and this week\'s kickoff.</p>'))]
+        p = [f'<h1>Where to watch {e(t)} in {e(CITY)}</h1><p class="dek">The {e(CITY)} bar' + ("s" if len(hb) > 1 else "") + (f' where {e(t)} fans watch every fight card, and this week\'s start time.</p>' if t in FIGHTS else (f' where {e(t)} fans watch every game, plus this week\'s schedule.</p>' if t in PRO else f' where the {e(t)} supporters club watches matches, plus upcoming kickoffs.</p>' if t in SOCCER else f' where {e(t)} fans watch every game, and this week\'s kickoff.</p>'))]
         if t in GROUPED:
             by_area = {}
             for b in hb:
@@ -708,16 +712,17 @@ def build_teams():
         else:
             p.append('<h2>Home bar' + ("s" if len(hb) > 1 else "") + '</h2><div class="cols">' +
                  "".join(f'<div class="card"><div class="title"><a href="{bar_url(b["id"])}">{e(b["name"])}</a></div><div class="src">{e(b.get("area") or CITY)}</div></div>' for b in hb) + '</div>')
-        p.append(('<h2>Next fight</h2>' if t in FIGHTS else '<h2>Next game</h2>') + ('<div class="grid">' + "".join(card(x, show_day=True) for x in games) + '</div>' if games else '<div class="empty">No game this week (bye week or not posted yet). Check back after Monday.</div>'))
+        p.append(('<h2>Next fight</h2>' if t in FIGHTS else '<h2>Next game</h2>') + ('<div class="grid">' + "".join(card(x, show_day=True) for x in games) + '</div>' if games else '<div class="empty">' + ('No match posted yet. Check the supporters club\'s page for the next watch party.' if t in SOCCER else 'No game this week (bye week or not posted yet). Check back after Monday.') + '</div>'))
         if t in GROUPED:
             p[1], p[2] = p[2], p[1]
         p.append(ad_slot())
         page(team_url(t), f"Where to Watch {t} in {CITY}: Fan Bar & Game Times | Pourcast",
              f"Find the {CITY} bar where {t} fans watch every game, plus this week's kickoff time and TV channel.", "".join(p))
-    p = [f'<h1>Where to watch your team in {e(CITY)}</h1><p class="dek">Every college and NFL team with a {e(CITY)} home bar.</p><h2>College</h2><ul class="list">' +
-         "".join(f'<li><a href="{team_url(t)}">{e(t)}</a></li>' for t in teams if t not in NFL and t not in FIGHTS and t not in PRO) + '</ul><h2>NFL</h2><ul class="list">' +
+    p = [f'<h1>Where to watch your team in {e(CITY)}</h1><p class="dek">Every college, NFL and Premier League team with a {e(CITY)} home bar.</p><h2>College</h2><ul class="list">' +
+         "".join(f'<li><a href="{team_url(t)}">{e(t)}</a></li>' for t in teams if t not in NFL and t not in FIGHTS and t not in PRO and t not in SOCCER) + '</ul><h2>NFL</h2><ul class="list">' +
          "".join(f'<li><a href="{team_url(t)}">{e(t)}</a></li>' for t in teams if t in NFL) + "</ul>" +
          ('<h2>NHL</h2><ul class="list">' + "".join(f'<li><a href="{team_url(t)}">{e(t)}</a></li>' for t in teams if t in PRO) + "</ul>" if any(t in PRO for t in teams) else "") +
+         ('<h2 id="premier-league">Premier League</h2><ul class="list">' + "".join(f'<li><a href="{team_url(t)}">{e(t)}</a></li>' for t in teams if t in SOCCER) + "</ul>" if any(t in SOCCER for t in teams) else "") +
          ('<h2>Fights</h2><ul class="list">' + "".join(f'<li><a href="{team_url(t)}">{e(t)}</a></li>' for t in teams if t in FIGHTS) + "</ul>" if any(t in FIGHTS for t in teams) else "")]
     page("/watch/", f"Where to Watch Your Team in {CITY} | Pourcast", f"College and NFL fan bars in {CITY}: find your team's home bar.", "".join(p))
 
