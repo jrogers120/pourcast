@@ -428,6 +428,15 @@ def _make(out_dir, today, today_events, bar_label, when, base_url, pydow, picks=
         if drink.get("desc"):
             lines.append(f"   {drink['desc']}. Menus rotate, so ask your bartender.")
         lines.append("")
+    posted = [x for x in today_events if x.get("type") == "special" and x.get("post")]
+    if posted:
+        lines.append("🎉 ALSO TODAY")
+        for x in posted:
+            h = _drink_handle({"barId": x["barId"]})
+            lines.append(f"• {when(x)}: {x['title']} at {bar_label(x['barId'])}" + (f" @{h}" if h else ""))
+            if x.get("deals"):
+                lines.append(f"   {x['deals']}")
+        lines.append("")
     if games:
         lines.append("🏈 MORE GAMES" if featured else "🏈 GAME DAY")
         for x, bars in games[:8]:

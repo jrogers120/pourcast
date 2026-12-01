@@ -863,7 +863,8 @@ if __name__ == "__main__":
         # Instagram/Facebook post: skip Broadway honky-tonks (everyone knows there's music there)
         # and keep only happy hours, trivia and game watch parties.
         post_bar = lambda b: b in BARS and BARS[b].get("area") not in POST_SKIP_AREAS
-        post_evs = [x for x in EVENTS if occurs(x, TODAY) and x.get("type") in POST_TYPES and post_bar(x["barId"]) and x.get("team") not in GROUPED]
+        # One-off specials marked "post": true (e.g. a grand opening) also go in the caption.
+        post_evs = [x for x in EVENTS if occurs(x, TODAY) and (x.get("type") in POST_TYPES or (x.get("type") == "special" and x.get("post"))) and post_bar(x["barId"]) and x.get("team") not in GROUPED]
         graphic.make(os.path.join(OUT, "social"), TODAY, post_evs,
                      bar_label, when, BASE, pydow, picks, drinks, post_bar)
         print("Made Instagram graphic for", TODAY)

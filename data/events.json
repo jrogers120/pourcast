@@ -1931,6 +1931,7 @@
   "barId": "brothers-bar-nashville",
   "type": "special",
   "title": "Grand Opening",
+  "post": true,
   "weekly": false,
   "date": "2026-12-03",
   "time": "11:00",
