@@ -1745,53 +1745,6 @@
   "timeLabel": "All day"
  },
  {
-  "id": "hh3-heartbreakers-hideaway-0",
-  "barId": "heartbreakers-hideaway",
-  "type": "happy",
-  "title": "Happy hour (3–6 PM)",
-  "weekly": true,
-  "days": [
-   0,
-   1,
-   2,
-   3,
-   4,
-   5,
-   6
-  ],
-  "time": "15:00",
-  "source": "https://www.heartbreakersmidtown.com/happy-hour",
-  "deals": "$5 wells, $5 domestics, $5 house wine, $7 spritzes, $7 martinis, $7 dirty soda mugz",
-  "verified": "2026-11-30"
- },
- {
-  "id": "hh3-heartbreakers-hideaway-1",
-  "barId": "heartbreakers-hideaway",
-  "type": "happy",
-  "title": "Slice Slice, Baby (Thursday)",
-  "weekly": true,
-  "days": [
-   4
-  ],
-  "time": "11:00",
-  "source": "https://www.heartbreakersmidtown.com/happy-hour",
-  "deals": "$4 cheese / $4.25 pepperoni deep-dish slices; buy 2 get the 3rd free",
-  "timeLabel": "All day",
-  "verified": "2026-11-30"
- },
- {
-  "id": "hh3-heartbreakers-hideaway-2",
-  "barId": "heartbreakers-hideaway",
-  "type": "trivia",
-  "title": "Trivia Night",
-  "weekly": true,
-  "days": [
-   1
-  ],
-  "time": "19:00",
-  "source": "https://www.heartbreakersmidtown.com/happy-hour"
- },
- {
   "id": "hh3-golden-sound-0",
   "barId": "golden-sound",
   "type": "happy",
@@ -4643,17 +4596,6 @@
   "date": "2026-12-06",
   "time": "15:25",
   "tv": "CBS"
- },
- {
-  "id": "g-2026-12-06-heartbreakers-hideaway-16",
-  "barId": "heartbreakers-hideaway",
-  "type": "game",
-  "title": "Texans at Steelers",
-  "team": "Pittsburgh Steelers",
-  "weekly": false,
-  "date": "2026-12-06",
-  "time": "19:20",
-  "tv": "NBC"
  },
  {
   "id": "g-2026-12-07-boombozz-17",

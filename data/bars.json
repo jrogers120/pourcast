@@ -175,6 +175,17 @@
   "lng": -86.750788
  },
  {
+  "id": "brothers-bar-nashville",
+  "name": "Brothers Bar & Grill",
+  "area": "Midtown",
+  "teams": [],
+  "address": "800 19th Ave S, Suite 101, Nashville, TN 37203",
+  "lat": 36.1503,
+  "lng": -86.7957,
+  "instagram": "brothersbarnashville",
+  "opens": "2026-12-03"
+ },
+ {
   "id": "duck-blind",
   "name": "Duck Blind Nashville",
   "area": "Midtown",
@@ -1165,18 +1176,6 @@
   "address": "212 Commerce St (at 2nd Ave), Nashville, TN 37201",
   "lat": 36.163125,
   "lng": -86.776827
- },
- {
-  "id": "heartbreakers-hideaway",
-  "name": "Heartbreakers Hideaway",
-  "area": "Midtown",
-  "teams": [
-   "Mississippi State University",
-   "Pittsburgh Steelers"
-  ],
-  "address": "1903 Division St, Nashville, TN 37203",
-  "lat": 36.150035,
-  "lng": -86.796002
  },
  {
   "id": "lakeside-lounge",
