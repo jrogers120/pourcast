@@ -262,3 +262,26 @@
 ## 2026-11-30 (manual check)
 - Pop-ups checked at host sources: Santa Baby is walk-in (no reservations); Santa's Backroom open Wed–Sun; Elf'd Up ends Dec 31, $15 tickets some nights; Snow Globe Bungalow opens Nov 14; Rare Bird pop-up renamed Alpine Village; Clark's Cheer Works opened Nov 19; Life at the Lodge ends Dec 30; Pushing Poinsettias Nov 18–Dec 27; Miracle Nov 20–Jan 4 (closed Mon–Tue); Alpine House ends Jan 3.
 - Happy Does (4) and Heartbreakers Hideaway (2) happy hours confirmed on the bars' own sites.
+
+## 2026-12-01 (Morning check)
+
+Pop-ups:
+- JW Marriott's Whiskey Wonderland: end 2027-01-08 → 2027-01-10; notes "21+, reservations" → "$25 per person, reservations" (host page doesn't say 21+). https://www.marriott.com/en-us/hotels/bnajw-jw-marriott-nashville/dining/
+- Christmas AF → renamed "Christmas Pop-Up at Honky Tonk Hideaway" (host never uses "Christmas AF"); "21+, walk-in" → all ages (21+ to drink), free entry, tables by email, closed Dec 1 (private event) and Dec 24–25. https://honkytonkhideawaybar.com/xmas-popup/
+- Alpine Village (Rare Bird): "21+, reservations" → open daily from 2 PM, no reservations needed. https://www.noelle-nashville.com/nashville-guide/holidays-in-nashville
+- Miracle (Assembly Food Hall) → renamed "Carols & Barrels Pop-Up Bar" (Assembly's own page; same Nov 20–Jan 4, Wed–Sun from 5 PM, in One More Cocktail Club). https://www.assemblyfoodhall.com/christmas-events-nashville/
+- Snow Globe Bungalow: added Thu–Sun 5 PM–midnight. https://press.fourseasons.com/nashville/hotel-news/2026/festive-season/
+- Added: Elevate Lodge at The Nash (opened Nov 27, rooftop igloos, 90-min reservations, $225 F&B minimum). https://www.opalcollection.com/nashville/elevate-lodge/
+- Confirmed at host/official listing: Geist, Santa Baby, Santa's Backroom, Life at the Lodge, Curling Over Broadway (Hyatt booking page), Grand & Gilded (visitmusiccity under lou/na), Pushing Poinsettias, Alpine House.
+- Not confirmed at host (left as is): Elf'd Up, Santa's Boondock, Clark's Cheer Works (current ma.to source is a different event), Saint Nicky's, Christmas in Heaven.
+
+Bars:
+- M.L.Rose (all 4): trivia "Nerdy Talk Trivia" → "Team Trivia" (Tue 7:30), source → each location page on mlrose.com. Melrose and Capitol View brunch 10:00 → 11:00 (those locations open at 11 on weekends).
+- Maggie's Place: Taco Tuesday "2-for-1 tacos all day" → "Buy-one-get-one tacos all day, $6 margaritas, $4 Taco Tuesday drafts"; trivia source eventbrite → bar's calendar. https://www.maggiesplacenashville.com/
+- Streetcar Taps (Nations): trivia "Nerdy Talk Trivia" → "Trivia Night", source → https://streetcartaps.com/nashville-sylvan-park-the-nations-streetcar-taps-and-garden-happenings
+- Canvas: karaoke title → "Canvas Karaoke & Line Dancing (free cover)", source outxout → https://www.canvasnash.com/
+- Pearl Diver: Thursday trivia confirmed on bar events page (title "Trivia").
+- Sources moved off guide sites (confirmed): Neighbors x3 trivia (nerdytalktrivia.com/locations), Von Elrod's trivia (vonelrods.com/happenings), Beyond the Edge trivia, Up-Down Dime Token Thursday and 2-for-1 tokens.
+- Added: Commons Club Funky Brunch (Sat 11–4); Garage Sale Bar writers' round (Mon 7–10 PM); Neighbors Boneless Wing Day (Mon, all 3); Ballad Bingo (Gulch & Sylvan Park Tue 7 PM); Music Bingo + Wine Down Wednesday half-price bottles (Germantown Wed); Bourbon Street Monday Jam Night; 51 North Official Jeopardy Bar League (Wed 7–9 PM).
+- Confirmed, no change: Commons Club, Garage Sale Bar, Neighbors x3, Von Elrod's, Canvas, Beyond the Edge, Bourbon Street happy hours, Up-Down, 51 North specials, Brewhouse West, Drifters happy hours, Pearl Diver, Teddy's karaoke and pints, Commodore Grille happy hour.
+- Still unconfirmed: Bourbon Street "Sweet Lizzy Project" nightly 10 PM (bar calendar shows other bands 8 PM–12 AM), Brewhouse West Friday karaoke, Drifters Wednesday trivia, Teddy's Bridge Series, Commodore Grille songwriter nights (2), 51 North Geeks Who Drink (bar lists Jeopardy league on Wed instead).
