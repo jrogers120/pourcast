@@ -285,3 +285,6 @@ Bars:
 - Added: Commons Club Funky Brunch (Sat 11–4); Garage Sale Bar writers' round (Mon 7–10 PM); Neighbors Boneless Wing Day (Mon, all 3); Ballad Bingo (Gulch & Sylvan Park Tue 7 PM); Music Bingo + Wine Down Wednesday half-price bottles (Germantown Wed); Bourbon Street Monday Jam Night; 51 North Official Jeopardy Bar League (Wed 7–9 PM).
 - Confirmed, no change: Commons Club, Garage Sale Bar, Neighbors x3, Von Elrod's, Canvas, Beyond the Edge, Bourbon Street happy hours, Up-Down, 51 North specials, Brewhouse West, Drifters happy hours, Pearl Diver, Teddy's karaoke and pints, Commodore Grille happy hour.
 - Still unconfirmed: Bourbon Street "Sweet Lizzy Project" nightly 10 PM (bar calendar shows other bands 8 PM–12 AM), Brewhouse West Friday karaoke, Drifters Wednesday trivia, Teddy's Bridge Series, Commodore Grille songwriter nights (2), 51 North Geeks Who Drink (bar lists Jeopardy league on Wed instead).
+
+## 2026-12-01 (sent by Pourcast)
+- Added 5 Liverpool watch parties hosted by OLSC Nashville (source: LFC Nashville Instagram post): Wed 12/2 1:30 PM vs. Sunderland, Beyond the Edge; Sat 12/5 6:30 AM at Chelsea, Live Oak; Wed 12/9 2:00 PM vs. Porto (Champions League), Beyond the Edge; Sat 12/12 9:00 AM vs. Leeds, Live Oak; Wed 12/16 2:00 PM vs. Bournemouth (EFL Cup), Beyond the Edge.

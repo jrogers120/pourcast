@@ -5792,5 +5792,65 @@
   "timeLabel": "7–9 PM",
   "source": "https://51northtaproom.com/events",
   "verified": "2026-12-01"
+ },
+ {
+  "id": "s-lfc-2026-12-02-beyond-the-edge",
+  "barId": "beyond-the-edge",
+  "type": "game",
+  "title": "Liverpool vs. Sunderland",
+  "weekly": false,
+  "date": "2026-12-02",
+  "time": "13:30",
+  "deals": "OLSC Nashville (Liverpool supporters club) watch party",
+  "source": "LFC Nashville (OLSC Nashville) Instagram post, sent by Pourcast 2026-12-01",
+  "verified": "2026-12-01"
+ },
+ {
+  "id": "s-lfc-2026-12-05-live-oak",
+  "barId": "live-oak",
+  "type": "game",
+  "title": "Liverpool at Chelsea",
+  "weekly": false,
+  "date": "2026-12-05",
+  "time": "06:30",
+  "deals": "OLSC Nashville (Liverpool supporters club) watch party",
+  "source": "LFC Nashville (OLSC Nashville) Instagram post, sent by Pourcast 2026-12-01",
+  "verified": "2026-12-01"
+ },
+ {
+  "id": "s-lfc-2026-12-09-beyond-the-edge",
+  "barId": "beyond-the-edge",
+  "type": "game",
+  "title": "Liverpool vs. Porto (Champions League)",
+  "weekly": false,
+  "date": "2026-12-09",
+  "time": "14:00",
+  "deals": "OLSC Nashville (Liverpool supporters club) watch party",
+  "source": "LFC Nashville (OLSC Nashville) Instagram post, sent by Pourcast 2026-12-01",
+  "verified": "2026-12-01"
+ },
+ {
+  "id": "s-lfc-2026-12-12-live-oak",
+  "barId": "live-oak",
+  "type": "game",
+  "title": "Liverpool vs. Leeds",
+  "weekly": false,
+  "date": "2026-12-12",
+  "time": "09:00",
+  "deals": "OLSC Nashville (Liverpool supporters club) watch party",
+  "source": "LFC Nashville (OLSC Nashville) Instagram post, sent by Pourcast 2026-12-01",
+  "verified": "2026-12-01"
+ },
+ {
+  "id": "s-lfc-2026-12-16-beyond-the-edge",
+  "barId": "beyond-the-edge",
+  "type": "game",
+  "title": "Liverpool vs. Bournemouth (EFL Cup)",
+  "weekly": false,
+  "date": "2026-12-16",
+  "time": "14:00",
+  "deals": "OLSC Nashville (Liverpool supporters club) watch party",
+  "source": "LFC Nashville (OLSC Nashville) Instagram post, sent by Pourcast 2026-12-01",
+  "verified": "2026-12-01"
  }
 ]
