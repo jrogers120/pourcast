@@ -672,7 +672,7 @@ def build_bars():
         p.append(award_badges(b["id"]))
         if b.get("opens") and b["opens"] > TODAY.isoformat():
             od = date.fromisoformat(b["opens"])
-            p.append(f'<div class="alert"><b>Opening soon</b><span>Opens {e(day_name(od))}, {e(fmt_date(od))}</span></div>')
+            p.append(f'<div class="alert"><b>Opening soon</b><span>Opens {e(day_name(od))}, {e(fmt_date(od))}' + (f' at {e(time12(b["opensTime"]))}' if b.get("opensTime") else "") + '</span></div>')
         if b["teams"]:
             p.append('<div class="alert"><b>Home bar for</b><span>' + ", ".join(f'<a href="{team_url(t)}">{e(t)}</a>' for t in b["teams"]) + " fans</span></div>")
         p.append('<h2>Coming up</h2>' + ('<div class="grid">' + "".join(card(x, show_day=True) for x in once) + '</div>' if once else '<div class="empty">No one-time events posted yet.</div>'))
