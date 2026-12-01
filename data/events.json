@@ -1927,6 +1927,17 @@
   "source": "Live Oak post, sent by Pourcast 2026-11-05"
  },
  {
+  "id": "s-brothers-bar-nashville-opening-2026-12-03",
+  "barId": "brothers-bar-nashville",
+  "type": "special",
+  "title": "Grand Opening",
+  "weekly": false,
+  "date": "2026-12-03",
+  "time": "11:00",
+  "deals": "Doors open 11 AM. Giveaways and live music scheduled through the weekend",
+  "source": "Brothers Bar Nashville Instagram post (@brothersbarnashville), sent by Pourcast 2026-11-30"
+ },
+ {
   "id": "s-tin-roof-judge-judy-karaoke-2026-12-06",
   "barId": "tin-roof",
   "type": "karaoke",
