@@ -184,5 +184,11 @@
   "barId": "commons-club",
   "desc": "Código Rosa tequila, mulled wine cordial, lemon and orange",
   "source": "https://virginhotels.com/Nashville/dine-and-drink/the-commons-club"
+ },
+ {
+  "name": "Spiced Pear Mule",
+  "barId": "happy-does",
+  "desc": "Pear-infused vodka, ginger beer and lime",
+  "source": "https://www.happydoesnash.com/drink-menu"
  }
 ]

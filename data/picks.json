@@ -1,19 +1,4 @@
 {
-  "2026-11-17": {
-    "good": "Dancing with the Stars",
-    "goodWhy": "Semifinal sparkle front with a chance of a perfect 10.",
-    "goodTime": "19:00",
-    "goodTv": "ABC",
-    "bad": "Eastern Michigan at Western Michigan",
-    "badWhy": "Line: W Michigan -14.5. Bronco blizzard blankets Waldo.",
-    "badTime": "18:00",
-    "drink": {
-      "name": "Midnight Espresso",
-      "barId": "pearl-diver",
-      "desc": "Chai dark rum, coffee liqueur, vanilla and espresso",
-      "source": "https://pearldivernashville.com/nashville-east-nashville-pearl-diver-drink-menu"
-    }
-  },
   "2026-11-18": {
     "good": "CMA Awards",
     "goodWhy": "Lainey Wilson brings a warm front to Bridgestone.",
@@ -280,6 +265,23 @@
       "desc": "Código Rosa tequila, mulled wine cordial, lemon and orange",
       "source": "https://virginhotels.com/Nashville/dine-and-drink/the-commons-club",
       "verified": "2026-12-01"
+    }
+  },
+  "2026-12-02": {
+    "good": "Vanderbilt at Notre Dame",
+    "goodWhy": "Line: Vanderbilt -6. Gold front stalls over South Bend.",
+    "goodTime": "18:15",
+    "goodTv": "ACC Network",
+    "bad": "Kentucky at Virginia",
+    "badWhy": "Line: Virginia -13.5. Cavalier gusts sweep Charlottesville.",
+    "badTime": "18:15",
+    "badTv": "ESPN",
+    "drink": {
+      "name": "Spiced Pear Mule",
+      "barId": "happy-does",
+      "desc": "Pear-infused vodka, ginger beer and lime",
+      "source": "https://www.happydoesnash.com/drink-menu",
+      "verified": "2026-12-02"
     }
   }
 }
