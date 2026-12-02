@@ -290,3 +290,21 @@ Bars:
 - Added 5 Liverpool watch parties hosted by OLSC Nashville (source: LFC Nashville Instagram post): Wed 12/2 1:30 PM vs. Sunderland, Beyond the Edge; Sat 12/5 6:30 AM at Chelsea, Live Oak; Wed 12/9 2:00 PM vs. Porto (Champions League), Beyond the Edge; Sat 12/12 9:00 AM vs. Leeds, Live Oak; Wed 12/16 2:00 PM vs. Bournemouth (EFL Cup), Beyond the Edge.
 - Premier League: Liverpool watch parties now carry team "Liverpool" and US TV (12/2 USA Network; 12/5 Peacock, NBCSN; 12/9 Paramount+; 12/16 Paramount+; 12/12 not announced). Kickoffs confirmed at liverpoolfc.com + NBC Sports pressbox / worldsoccertalk.
 - Home bars added: Liverpool → Beyond the Edge, Live Oak (OLSC Nashville post); Arsenal → Fleet Street Pub (arsenal.com "Home Pub: Fleet Street Pub"; Premier League USA bar finder); Newcastle United → Fogg Street Lawn Club (newcastleunited.com official supporters club directory, Music City Magpies); Tottenham Hotspur → Noble's (nashvillespurs.com "Our Homes"; No Quarter, their usual early-match bar, isn't in our bar list yet).
+
+## 2026-12-02 (Morning check)
+
+Pop-ups:
+- Re-confirmed at host/official listing: Whiskey Wonderland, Santa Baby, Santa's Backroom, Elf'd Up (host page "now open"), Snow Globe Bungalow, Alpine Village, Life at the Lodge, Grand & Gilded, Pushing Poinsettias, Elevate Lodge. No changes.
+- Not confirmed today (host pages blocked or none found; left as is): Geist, Honky Tonk Hideaway, Santa's Boondock, Clark's Cheer Works, Curling Over Broadway, Saint Nicky's, Carols & Barrels, Alpine House (only OpenTable), Christmas in Heaven.
+
+Games next 48h: Liverpool vs Sunderland Wed 1:30 PM CT and Blackhawks at Predators Thu 7 PM CT: times unchanged.
+
+Bars:
+- Tennessee Brew Works: happy hour deals "Food and drink specials (details not listed)" → "$5 drafts (house beers under 7%), $7 house wine, well and mocktail specials" (https://www.tnbrew.com/wp-content/uploads/2026/11/Nashville-Happy-Hour-Menu-2026.pdf); Monday "pitcher special" → "Monday Industry Night, $5 off pitchers, drink specials"; Wednesday 2-for-1 "all day 11:00" → "Tennessee Dead Wednesday 6–8 PM" (https://www.tnbrew.com/taproom).
+- 3rd & Lindsley: removed Bluebird on 3rd Monday lunch round (fall season ended Nov 30; https://bluebirdcafe.com/bluebird-on-3rd-2026-shows/).
+- The Local: Porchlight Pickers Tue+Thu "time TBA" → Tue 6 PM (https://localnash.com/); added 9 weekly music slots from the December calendar (https://localnash.com/calendar/).
+- Germantown Pub: trivia "Trivia Time Trivia" → "Trivia Night" 7–10 PM, half off beer (bar events page); beer & shot hours label 11 AM–10 PM (to midnight Fri–Sat).
+- TailGate (Demonbreun, East, Germantown): trivia source nashvilleguru → each location page on tailgatebeer.com, title → "Trivia".
+- Added: Listening Room Saturday brunch shows; Bluebird Sunday Spotlight (6 PM) and Blue Monday (9 PM); Stillery Midtown happy hour Mon–Thu 3–6 and weekend live music; Bottle Cap Ballad Bingo (Wed 7:30) and Beats & Brunch (Sat noon–4); Big Machine Distillery brunch & live music (Sat–Sun 9–3).
+- Confirmed, no change: Monday Night Brewing (7 daily specials), Listening Room happy hour, Bluebird (3), Stillery (2), Slider House happy hour, Bottle Cap (5), Big Machine (2), Germantown Pub happy hours.
+- Still unconfirmed: Corner Pub Green Hills, Happy Does (6), Lowbar (3), The Goat Germantown (2), Odie's (2), Sports & Social, Tin Roof (8), The Basement New Faces, TN Brew Works Writer's Round time, Monday Night Brewing trivia, Listening Room Monday show, The Local Outside the Round, Slider House trivia.
