@@ -870,8 +870,16 @@ if __name__ == "__main__":
         post_bar = lambda b: b in BARS and BARS[b].get("area") not in POST_SKIP_AREAS
         # One-off specials marked "post": true (e.g. a grand opening) also go in the caption.
         post_evs = [x for x in EVENTS if occurs(x, TODAY) and (x.get("type") in POST_TYPES or (x.get("type") == "special" and x.get("post"))) and post_bar(x["barId"]) and x.get("team") not in GROUPED]
+        # Bars featured in the last 3 days' posts go to the back so the deals keep changing.
+        # Replay the last two weeks of posts day by day so the history matches what was posted.
+        shown = []
+        for back in range(14, 0, -1):
+            d0 = TODAY - timedelta(days=back)
+            prev = [x for x in EVENTS if occurs(x, d0) and x.get("type") == "happy" and post_bar(x["barId"])]
+            shown.append({x["barId"] for x in graphic.rotate_deals(prev, d0, bar_label, set().union(*shown[-3:]))[:10]})
+        recent = set().union(*shown[-3:])
         graphic.make(os.path.join(OUT, "social"), TODAY, post_evs,
-                     bar_label, when, BASE, pydow, picks, drinks, post_bar)
+                     bar_label, when, BASE, pydow, picks, drinks, post_bar, recent)
         print("Made Instagram graphic for", TODAY)
     except ImportError as err:
         print("Skipped Instagram graphic (Pillow not installed):", err)

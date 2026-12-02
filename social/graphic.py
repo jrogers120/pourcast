@@ -207,7 +207,38 @@ def deal_score(ev):
     return s
 
 
-def pick(today_events, bar_label):
+TWOFER = re.compile(r"2[- ]?for[- ]?1|two[- ]for[- ]one|bogo|buy one,? get one", re.I)
+
+
+def rotate_deals(happy, today, bar_label, recent=()):
+    """Mix up which happy hours lead the post: a weighted shuffle seeded by the date, so
+    better deals still show up more often but the line-up changes every day. One deal per
+    bar (sister locations count as one), and bars featured in the last few days' posts
+    drop toward the back."""
+    import random
+    rng = random.Random((today.toordinal() if today else 0) * 7919)
+    keyed = []
+    for x in happy:
+        sc = deal_score(x)
+        w = 1.0 + max(sc, 0)
+        if TWOFER.search((x.get("deals") or "") + " " + (x.get("title") or "")):
+            w *= 4  # owner's call: favor 2-for-1s / BOGO
+        k = rng.random() ** (1.0 / w)
+        keyed.append((0 if sc > 0 and x.get("barId") not in recent else 1 if sc > 0 else 2, k, x))
+    keyed.sort(key=lambda t: (t[0], -t[1]))
+    out, seen = [], set()
+    for _, _, x in keyed:
+        name = bar_label(x["barId"]).split(" (")[0]
+        if name in seen:
+            continue
+        seen.add(name)
+        out.append(x)
+    # Lead with up to two 2-for-1s (from bars not featured in the last few days when possible).
+    lead = [x for x in out if TWOFER.search((x.get("deals") or "") + " " + (x.get("title") or "")) and deal_score(x) > 0][:2]
+    return lead + [x for x in out if x not in lead]
+
+
+def pick(today_events, bar_label, today=None, recent=()):
     """Group today's events into the sections shown on the graphic."""
     games, seen = [], set()
     for x in sorted([x for x in today_events if x.get("type") in ("college", "game")],
@@ -219,7 +250,7 @@ def pick(today_events, bar_label):
         bars = [bar_label(y["barId"]) for y in today_events
                 if y.get("type") in ("college", "game") and _matchup(y.get("title", "")) == key]
         games.append((x, bars))
-    happy = sorted([x for x in today_events if x.get("type") == "happy"], key=lambda x: (-deal_score(x), x.get("time") or "99"))
+    happy = rotate_deals([x for x in today_events if x.get("type") == "happy"], today, bar_label, recent)
     nights = []  # social post focuses on happy hour; trivia etc. stay on the website
     return games, happy, nights
 
@@ -227,13 +258,13 @@ def pick(today_events, bar_label):
 PALETTE_KEYS = ("BLUE", "NAVY", "RED", "GOLD", "AMBER", "WHITE", "INK", "GREY", "PAPER")
 
 
-def make(out_dir, today, today_events, bar_label, when, base_url, pydow, picks=None, drinks=None, bar_ok=None):
+def make(out_dir, today, today_events, bar_label, when, base_url, pydow, picks=None, drinks=None, bar_ok=None, recent=()):
     # A special night can recolor the whole graphic: picks.json "special": {"colors": {"BLUE": "#111111", ...}}
     special = ((picks or {}).get(today.isoformat()) or {}).get("special") or {}
     saved = {k: globals()[k] for k in PALETTE_KEYS}
     globals().update({k: v for k, v in (special.get("colors") or {}).items() if k in PALETTE_KEYS})
     try:
-        return _make(out_dir, today, today_events, bar_label, when, base_url, pydow, picks, drinks, bar_ok)
+        return _make(out_dir, today, today_events, bar_label, when, base_url, pydow, picks, drinks, bar_ok, recent)
     finally:
         globals().update(saved)
 
@@ -245,8 +276,8 @@ def _star(d, cx, cy, r):
     d.polygon(pts, fill=GOLD, outline=AMBER)
 
 
-def _make(out_dir, today, today_events, bar_label, when, base_url, pydow, picks=None, drinks=None, bar_ok=None):
-    games, happy, nights = pick(today_events, bar_label)
+def _make(out_dir, today, today_events, bar_label, when, base_url, pydow, picks=None, drinks=None, bar_ok=None, recent=()):
+    games, happy, nights = pick(today_events, bar_label, today, recent)
     good, bad = headliners(games, (picks or {}).get(today.isoformat()))
     drink = drink_for(today, (picks or {}).get(today.isoformat()), drinks, bar_ok or (lambda b: bool(b)))
     # Optional one-day special (big night in town) from picks.json:
@@ -448,7 +479,7 @@ def _make(out_dir, today, today_events, bar_label, when, base_url, pydow, picks=
             lines.append(f"• {when(x)}: {x['title']} at {bar_label(x['barId'])}")
         lines.append("")
     if happy:
-        lines.append(f"🍻 Happy hour radar: {len(happy)} deals across town. Best of the bunch:")
+        lines.append(f"🍻 Happy hour radar: {len(happy)} spots pouring deals today. A few to try:")
         for x in happy[:10]:
             lines.append(f"• {bar_label(x['barId'])}: {x.get('deals') or x['title']}")
         lines.append("")
