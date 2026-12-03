@@ -308,3 +308,23 @@ Bars:
 - Added: Listening Room Saturday brunch shows; Bluebird Sunday Spotlight (6 PM) and Blue Monday (9 PM); Stillery Midtown happy hour Mon–Thu 3–6 and weekend live music; Bottle Cap Ballad Bingo (Wed 7:30) and Beats & Brunch (Sat noon–4); Big Machine Distillery brunch & live music (Sat–Sun 9–3).
 - Confirmed, no change: Monday Night Brewing (7 daily specials), Listening Room happy hour, Bluebird (3), Stillery (2), Slider House happy hour, Bottle Cap (5), Big Machine (2), Germantown Pub happy hours.
 - Still unconfirmed: Corner Pub Green Hills, Happy Does (6), Lowbar (3), The Goat Germantown (2), Odie's (2), Sports & Social, Tin Roof (8), The Basement New Faces, TN Brew Works Writer's Round time, Monday Night Brewing trivia, Listening Room Monday show, The Local Outside the Round, Slider House trivia.
+
+## 2026-12-03 (Morning check)
+
+Pop-ups:
+- Santa's Backroom: notes "Open Wed–Sun; dining reservations accepted" → "Open daily; reservations and walk-ins; 21+ after 8 PM Sun–Thu, 6 PM Fri–Sat" (https://goodnightnashville.com/santas-backroom/)
+- Snow Globe Bungalow: end null → 2026-12-31, area → SoBro (https://www.visitmusiccity.com/nashville-events/snow-globe-bungalow/7b7fba23e2dc11f1a7f2)
+- Alpine Village: notes "Open daily from 2 PM" → "Mon–Thu 2–10 PM, from noon Fri–Sun; no reservations needed" (https://www.noelle-nashville.com/events/alpine-village-rare-bird/)
+- Pushing Poinsettias: added "$5 cover at the door; closed Dec 24–25" (visitmusiccity press release)
+- Curling Over Broadway: notes → "All ages (21+ to drink), advance reservations required" (Hyatt experience page)
+- Sources moved to host pages: Geist (geistnashville.com/christmas), Santa Baby (noelle-nashville.com event page), Grand & Gilded (visitmusiccity lou/na listing). Alpine House area → Germantown.
+- Re-confirmed, no change: Whiskey Wonderland, Honky Tonk Hideaway, Life at the Lodge, Elevate Lodge.
+- Not confirmed (left as is): Elf'd Up (host page failed to load), Santa's Boondock, Saint Nicky's, Clark's Cheer Works, Christmas in Heaven, Carols & Barrels (Assembly page no longer mentions it), Alpine House end date (visitmusiccity says Dec 31; stored Jan 3 from leloupnashville.com).
+
+Games next 48h: Blackhawks at Predators Thu 7 PM CT (ESPN+/Scripps): unchanged.
+
+Bars:
+- Frankie J's: trivia "Trivia Time" → "Brain Drain Trivia", Tue 7 PM (https://frankiejsnashville.com/event/event-1-2/2026-11-03/)
+- Skull's Rainbow Room: jazz nightly → Sun–Wed, Fri–Sat 7:30 PM full band (closed Thu); burlesque Fri–Sat → Fri–Sun 11 PM; added solo pianist 5:15 PM (https://www.skullsrainbowroom.com/jazz, /burlesque)
+- Confirmed: Nudie's live bands (nudieshonkytonk.com); Game Terminal happy hour Mon–Fri 4–7 (bar blog; prices not shown there).
+- Still unconfirmed (no bar page found or fetch blocked): Game Terminal trivia + karaoke, Edley's East, Jason Aldean's (2), Living Waters West, Losers, Robert's, Rudy's, Santa's Pub (2), Station Inn, The 5 Spot, Jackalope Wedgewood-Houston, Marble Fox, Harding House, Lonnie's, Ms. Kelli's (3), BoomBozz, Brotherly Love, Lipstick Lounge (6), The Pharmacy.

@@ -7,7 +7,7 @@
   "end": "2027-01-10",
   "notes": "$25 per person, reservations",
   "source": "https://www.marriott.com/en-us/hotels/bnajw-jw-marriott-nashville/dining/",
-  "verified": "2026-12-02"
+  "verified": "2026-12-03"
  },
  {
   "name": "Geist Christmas Pop-Up",
@@ -16,8 +16,8 @@
   "start": "2026-11-04",
   "end": null,
   "notes": "All ages; reservations on OpenTable, bar seats walk-in",
-  "source": "https://www.geistnashville.com/",
-  "verified": "2026-12-01"
+  "source": "https://www.geistnashville.com/christmas",
+  "verified": "2026-12-03"
  },
  {
   "name": "Santa Baby Pop-Up",
@@ -26,8 +26,8 @@
   "start": "2026-11-05",
   "end": "2027-01-02",
   "notes": "21+, walk-in (no reservations)",
-  "source": "https://www.noelle-nashville.com/nashville-guide/holidays-in-nashville",
-  "verified": "2026-12-02"
+  "source": "https://www.noelle-nashville.com/events/santa-baby-hidden-bar/",
+  "verified": "2026-12-03"
  },
  {
   "name": "Santa's Backroom",
@@ -35,10 +35,10 @@
   "area": "Broadway",
   "start": "2026-11-06",
   "end": "2027-01-31",
-  "notes": "Open Wed–Sun; dining reservations accepted",
-  "source": "https://www.visitmusiccity.com/nashville-events/santas-backroom/b2ed998ed7de11f1a7f2",
+  "notes": "Open daily; reservations and walk-ins; 21+ after 8 PM Sun–Thu, 6 PM Fri–Sat",
+  "source": "https://goodnightnashville.com/santas-backroom/",
   "endLabel": "January 2027",
-  "verified": "2026-12-02"
+  "verified": "2026-12-03"
  },
  {
   "name": "Elf'd Up",
@@ -53,12 +53,12 @@
  {
   "name": "Snow Globe Bungalow",
   "host": "Bacco",
-  "area": null,
+  "area": "SoBro",
   "start": "2026-11-14",
-  "end": null,
+  "end": "2026-12-31",
   "notes": "Thu–Sun 5 PM–midnight on Bacco's terrace; all ages, reservations",
-  "source": "https://press.fourseasons.com/nashville/hotel-news/2026/festive-season/",
-  "verified": "2026-12-02"
+  "source": "https://www.visitmusiccity.com/nashville-events/snow-globe-bungalow/7b7fba23e2dc11f1a7f2",
+  "verified": "2026-12-03"
  },
  {
   "name": "Christmas Pop-Up at Honky Tonk Hideaway",
@@ -68,7 +68,7 @@
   "end": "2026-12-28",
   "notes": "All ages (21+ to drink), free entry; tables by email request; closed Dec 1 (private event) and Dec 24–25",
   "source": "https://honkytonkhideawaybar.com/xmas-popup/",
-  "verified": "2026-12-01"
+  "verified": "2026-12-03"
  },
  {
   "name": "Santa's Boondock",
@@ -86,9 +86,9 @@
   "area": "Downtown",
   "start": "2026-11-19",
   "end": "2027-01-24",
-  "notes": "Open daily from 2 PM; no reservations needed",
-  "source": "https://www.noelle-nashville.com/nashville-guide/holidays-in-nashville",
-  "verified": "2026-12-02"
+  "notes": "Open daily: Mon–Thu 2–10 PM, from noon Fri–Sun; no reservations needed",
+  "source": "https://www.noelle-nashville.com/events/alpine-village-rare-bird/",
+  "verified": "2026-12-03"
  },
  {
   "name": "Clark's Cheer Works",
@@ -108,7 +108,7 @@
   "end": "2026-12-30",
   "notes": "All ages, walk-in",
   "source": "https://www.visitmusiccity.com/nashville-events/life-lodge-holiday-pop-experience/b5acbfd9d7de11f1a7f2",
-  "verified": "2026-12-02"
+  "verified": "2026-12-03"
  },
  {
   "name": "Curling Over Broadway",
@@ -116,9 +116,9 @@
   "area": "Downtown",
   "start": "2026-11-20",
   "end": "2027-01-02",
-  "notes": "All ages, reservations",
+  "notes": "All ages (21+ to drink), advance reservations required",
   "source": "https://experiences.hyatt.com/de-DE/experiences/01a1559b-4d68-7238-b821-cc9fd642b49f",
-  "verified": "2026-12-01"
+  "verified": "2026-12-03"
  },
  {
   "name": "Grand & Gilded",
@@ -127,8 +127,8 @@
   "start": "2026-11-20",
   "end": "2026-12-30",
   "notes": "21+, walk-in",
-  "source": "https://www.visitmusiccity.com/local-business/louna",
-  "verified": "2026-12-02"
+  "source": "https://www.visitmusiccity.com/nashville-businesses/louna/7024",
+  "verified": "2026-12-03"
  },
  {
   "name": "Pushing Poinsettias",
@@ -136,9 +136,9 @@
   "area": "Downtown",
   "start": "2026-11-18",
   "end": "2026-12-27",
-  "notes": "21+, reservations",
+  "notes": "21+, reservations; $5 cover at the door; closed Dec 24–25",
   "source": "https://www.visitmusiccity.com/media/press-release/2026/pushing-poinsettias-holiday-pop-brings-a-festive-twist-to-pushing-daisies",
-  "verified": "2026-12-02"
+  "verified": "2026-12-03"
  },
  {
   "name": "Saint Nicky's",
@@ -162,7 +162,7 @@
  {
   "name": "Alpine House",
   "host": "Le Loup",
-  "area": null,
+  "area": "Germantown",
   "start": "2026-12-03",
   "end": "2027-01-03",
   "notes": "21+, reservations; open seven nights",
@@ -186,6 +186,6 @@
   "end": null,
   "notes": "Rooftop igloos; 90-minute reservations for up to 6, $225 food and drink minimum",
   "source": "https://www.opalcollection.com/nashville/elevate-lodge/",
-  "verified": "2026-12-02"
+  "verified": "2026-12-03"
  }
 ]
