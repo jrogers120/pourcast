@@ -432,6 +432,11 @@ def _make(out_dir, today, today_events, bar_label, when, base_url, pydow, picks=
     d.rectangle([0, H - 110, W, H], fill=NAVY)
     ft = "Full list + every happy hour: " + base_url.replace("https://", "")
     d.text((48, H - 82), ft, font=_fit(d, ft, BOLD, 38, W - 96), fill=WHITE)
+    # Optional one-day hidden note from picks.json ("egg": "text"): tiny, low-contrast, footer corner.
+    egg = ((picks or {}).get(today.isoformat()) or {}).get("egg")
+    if egg:
+        fe = FONT(REG, 15)
+        d.text((W - 16 - d.textlength(egg, font=fe), H - 24), egg, font=fe, fill="#5B6E99")
 
     os.makedirs(out_dir, exist_ok=True)
     name = today.isoformat()
