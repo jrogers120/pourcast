@@ -54,6 +54,13 @@ def main():
     user_tags = open(tags_path).read() if os.path.exists(tags_path) else ""
     image_url = f"{BASE}/social/{today}.png"
 
+    # GitHub sometimes fires a delayed scheduled run in the middle of the night,
+    # before that day's picks exist. Skip quietly; a later backup run will post.
+    now = datetime.now(ZoneInfo(CFG.get("timezone", "America/Chicago")))
+    if os.environ.get("SKIP_IF_POSTED") == "1" and (now.hour, now.minute) < (9, 45):
+        print(f"Scheduled run fired early ({now:%H:%M} local); skipping, a later run will post.")
+        return
+
     # the image must already be live on the website for Instagram to fetch it
     for attempt in range(10):
         try:

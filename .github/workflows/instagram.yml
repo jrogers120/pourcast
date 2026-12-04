@@ -2,6 +2,13 @@ name: Post to Instagram and Facebook
 on:
   schedule:
     - cron: "7 16 * * *"   # daily ~10:07 AM Central (11:07 AM during daylight time)
+    # Backup runs: GitHub sometimes drops or delays scheduled runs. Each backup
+    # skips itself if today was already posted (SKIP_IF_POSTED).
+    - cron: "37 16 * * *"
+    - cron: "7 17 * * *"
+    - cron: "7 18 * * *"
+    - cron: "7 19 * * *"
+    - cron: "7 21 * * *"
   workflow_dispatch:
     inputs:
       dry_run:
