@@ -328,3 +328,24 @@ Bars:
 - Skull's Rainbow Room: jazz nightly → Sun–Wed, Fri–Sat 7:30 PM full band (closed Thu); burlesque Fri–Sat → Fri–Sun 11 PM; added solo pianist 5:15 PM (https://www.skullsrainbowroom.com/jazz, /burlesque)
 - Confirmed: Nudie's live bands (nudieshonkytonk.com); Game Terminal happy hour Mon–Fri 4–7 (bar blog; prices not shown there).
 - Still unconfirmed (no bar page found or fetch blocked): Game Terminal trivia + karaoke, Edley's East, Jason Aldean's (2), Living Waters West, Losers, Robert's, Rudy's, Santa's Pub (2), Station Inn, The 5 Spot, Jackalope Wedgewood-Houston, Marble Fox, Harding House, Lonnie's, Ms. Kelli's (3), BoomBozz, Brotherly Love, Lipstick Lounge (6), The Pharmacy.
+
+## 2026-12-04
+
+Pop-ups:
+- Pop-up JW Marriott's Whiskey Wonderland: source Marriott dining page (no longer lists it) → official Visit Music City listing
+- Pop-up Grand & Gilded: notes add "closed Dec 25" (https://www.visitmusiccity.com/nashville-events/grand-gilded/b579c2cdd7de11f1a7f2)
+- Sources moved to host pages: Alpine Village (noelle-nashville.com/events/alpine-lodge-rare-bird), Snow Globe Bungalow (Four Seasons press release, Nov 10 2026).
+- Re-confirmed, no change: Santa Baby, Santa's Backroom, Elf'd Up, Honky Tonk Hideaway, Life at the Lodge, Pushing Poinsettias, Alpine House, Elevate Lodge.
+- Not confirmed (left as is): Geist (host page has no dates), Santa's Boondock, Clark's Cheer Works, Curling Over Broadway, Saint Nicky's, Carols & Barrels, Christmas in Heaven.
+
+Games next 48h: UFC Riyadh, Blue Jackets at Predators, Texas–Georgia (SEC), UCLA–Indiana (Big Ten), Liverpool at Chelsea: all unchanged.
+
+Bars:
+- Rosie's Twin Kegs: Saturday karaoke end 3 AM → 2 AM (https://rosiestwinkegs.com/to-go-info-and-more/)
+- Marsh House: happy hour deals "$1.50 oysters, $9 broiled oysters, $3 High Life ponies, $9 wine, $5 bubbles, $11 cocktail" → "$1.50 oysters, $7 pumpkin arancini, $3 High Life ponies, $9 wine, $5 bubbles, $11 cocktail" (https://www.marshhouserestaurant.com/happyhour)
+- Crow's Nest: trivia confirmed on bar's own specials page; title "Trivia Time Trivia" → "Trivia Tuesday" (host not named by bar) (https://crowsnestnashville.com/specials)
+- crows-nest: added Happy hour (2–6 PM) (https://crowsnestnashville.com/specials)
+- crows-nest: added Wine Wednesday (https://crowsnestnashville.com/specials)
+- sidecar-bar: added DJs (9 PM–close) (https://www.sidecarbarnash.com/lineup)
+- Confirmed on bar's own site: Tootsie's live music, Sidecar happy hour, Rosie's Friday karaoke, Lockeland Table, Sonny's happy hour, Whiskey Row Whiskey Jam, AJ's karaoke, Folk, Tin Roof Broadway (3), Crazy Gnome trivia, Cherries, Standard Proof.
+- Still unconfirmed: Double Dogs (2), Sidecar (4), Aladdin's (2), Xul trivia, New Heights trivia, East Nashville Beer Works trivia, Sonny's (6), Treehouse, Broadcast Brewing trivia, TNT's karaoke, Live Oak (6), Embers (2), Wild Beaver (4), Golden Sound, Never Never, Crazy Gnome happy hour, Southern Grist trivia.
