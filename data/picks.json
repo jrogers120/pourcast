@@ -1,21 +1,4 @@
 {
-  "2026-11-19": {
-    "good": "Rice at Temple",
-    "goodWhy": "Line: Temple -2.5. Twin Owl fronts collide at the Linc.",
-    "goodTime": "18:30",
-    "goodTv": "ESPN",
-    "bad": "Colts at Texans",
-    "badWhy": "Line: Texans -12.5. Gulf Coast gusts sweep through NRG.",
-    "badTime": "19:15",
-    "badTv": "Prime Video",
-    "drink": {
-      "name": "When Did You Get Hot?",
-      "barId": "sidecar-bar",
-      "desc": "Pear vodka, St-Germain, lemon and serrano peppers",
-      "source": "https://www.sidecarbarnash.com/drinks",
-      "verified": "2026-11-19"
-    }
-  },
   "2026-11-20": {
     "good": "Iowa State at UCF",
     "goodWhy": "Line: UCF -1.5. Cyclone spins into the Bounce House.",
@@ -226,5 +209,15 @@
       "source": "https://qedhg-marshhouse.squarespace.com/drink",
       "verified": "2026-12-03"
     }
+  },
+  "2026-12-04": {
+    "good": "Texas Tech vs. Utah",
+    "goodWhy": "Line: Utah -2.5. Red Raider front stalls over Arlington.",
+    "goodTime": "19:00",
+    "goodTv": "ABC",
+    "bad": "San Diego State at Boise State",
+    "badWhy": "Line: Boise St -17. Blue turf blizzard buries the Aztecs.",
+    "badTime": "19:00",
+    "badTv": "CBS"
   }
 }
