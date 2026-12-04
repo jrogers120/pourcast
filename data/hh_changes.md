@@ -334,7 +334,7 @@ Bars:
 Pop-ups:
 - Pop-up JW Marriott's Whiskey Wonderland: source Marriott dining page (no longer lists it) → official Visit Music City listing
 - Pop-up Grand & Gilded: notes add "closed Dec 25" (https://www.visitmusiccity.com/nashville-events/grand-gilded/b579c2cdd7de11f1a7f2)
-- Sources moved to host pages: Alpine Village (noelle-nashville.com/events/alpine-lodge-rare-bird), Snow Globe Bungalow (Four Seasons press release, Nov 10 2026).
+- Sources moved to host/official pages: Alpine House (visitmusiccity listing), Alpine Village (noelle-nashville.com/events/alpine-lodge-rare-bird), Snow Globe Bungalow (Four Seasons press release, Nov 10 2026).
 - Re-confirmed, no change: Santa Baby, Santa's Backroom, Elf'd Up, Honky Tonk Hideaway, Life at the Lodge, Pushing Poinsettias, Alpine House, Elevate Lodge.
 - Not confirmed (left as is): Geist (host page has no dates), Santa's Boondock, Clark's Cheer Works, Curling Over Broadway, Saint Nicky's, Carols & Barrels, Christmas in Heaven.
 
