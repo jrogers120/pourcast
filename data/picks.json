@@ -1,21 +1,4 @@
 {
-  "2026-11-20": {
-    "good": "Iowa State at UCF",
-    "goodWhy": "Line: UCF -1.5. Cyclone spins into the Bounce House.",
-    "goodTime": "17:00",
-    "goodTv": "FS1",
-    "bad": "UTEP at Air Force",
-    "badWhy": "Line: Air Force -21.5. Falcon jet stream over the Rockies.",
-    "badTime": "19:00",
-    "badTv": "The CW",
-    "drink": {
-      "name": "Rule of Thirds",
-      "barId": "rosemary-beauty-queen",
-      "desc": "Mezcal, Aperol, Ancho Reyes, tangerine-orange, agave and lime",
-      "source": "https://www.rosemaryandbeautyqueen.com/cocktails",
-      "verified": "2026-11-20"
-    }
-  },
   "2026-11-21": {
     "good": "LSU at Tennessee",
     "goodWhy": "Line: LSU -1.5. Bayou fog meets Smoky Mountain mist.",
@@ -220,5 +203,20 @@
     "badTime": "19:00",
     "badTv": "CBS",
     "egg": "Trey Cummins “Mr.G” loves Guinness"
+  },
+  "2026-12-05": {
+    "good": "Wake Forest vs. Miami",
+    "goodWhy": "Line: Miami -3. Hurricane meets a Deacon front in Charlotte.",
+    "goodTime": "11:00",
+    "goodTv": "ABC",
+    "bad": "UCLA vs. Indiana",
+    "badWhy": "Line: Indiana -13.5. Hoosier hailstorm over Lucas Oil.",
+    "drink": {
+      "name": "Old Oaxacan",
+      "barId": "the-stillery-midtown",
+      "desc": "Corazón añejo tequila, agave and Aztec chocolate bitters",
+      "source": "https://www.thestillery.com/menu/midtown-nashville/",
+      "verified": "2026-12-05"
+    }
   }
 }
