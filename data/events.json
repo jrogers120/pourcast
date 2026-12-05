@@ -344,7 +344,7 @@
   "barId": "tin-roof",
   "weekly": true,
   "source": "https://theoriginaltinroof.com/food-drinks/",
-  "verified": "2026-11-23"
+  "verified": "2026-12-05"
  },
  {
   "id": "hh-tin-roof-1",
@@ -359,7 +359,7 @@
   "barId": "tin-roof",
   "weekly": true,
   "source": "https://theoriginaltinroof.com/food-drinks/",
-  "verified": "2026-11-23"
+  "verified": "2026-12-05"
  },
  {
   "id": "hh-tin-roof-2",
@@ -374,7 +374,7 @@
   "barId": "tin-roof",
   "weekly": true,
   "source": "https://theoriginaltinroof.com/food-drinks/",
-  "verified": "2026-11-23"
+  "verified": "2026-12-05"
  },
  {
   "id": "hh-tin-roof-3",
@@ -389,7 +389,7 @@
   "barId": "tin-roof",
   "weekly": true,
   "source": "https://theoriginaltinroof.com/food-drinks/",
-  "verified": "2026-11-23"
+  "verified": "2026-12-05"
  },
  {
   "id": "hh-tin-roof-4",
@@ -399,11 +399,11 @@
    4
   ],
   "time": "21:00",
-  "deals": "$3 liquor, 2-for-1 domestic beers & select seltzers",
+  "deals": "$3 liquor refills with $5 reusable cup; 2-for-1 domestic beers & select seltzers",
   "barId": "tin-roof",
   "weekly": true,
-  "source": "https://theoriginaltinroof.com/food-drinks/",
-  "verified": "2026-11-23"
+  "source": "https://theoriginaltinroof.com/featured-event/cup-night-2-4-1-thursdays/",
+  "verified": "2026-12-05"
  },
  {
   "id": "hh-tin-roof-5",
@@ -417,7 +417,7 @@
   "barId": "tin-roof",
   "weekly": true,
   "source": "https://theoriginaltinroof.com/food-drinks/",
-  "verified": "2026-11-23"
+  "verified": "2026-12-05"
  },
  {
   "id": "w-tin-roof-6",
@@ -429,7 +429,8 @@
   "time": "16:00",
   "barId": "tin-roof",
   "weekly": true,
-  "source": "https://theoriginaltinroof.com"
+  "source": "https://theoriginaltinroof.com/food-drinks/",
+  "verified": "2026-12-05"
  },
  {
   "id": "hh2-game-terminal-0",
@@ -774,7 +775,7 @@
   "deals": "$1 off wells, painkillers, mimosas, wine, domestic cans & drafts; weekdays 2–6 PM 30% off apps",
   "type": "happy",
   "source": "https://sliderhousensh.com/",
-  "verified": "2026-12-02"
+  "verified": "2026-12-05"
  },
  {
   "id": "hh2-five-points-pizza-east-0",
@@ -1386,7 +1387,7 @@
   "deals": "$5 domestic beer, $5 wine, $7 house margaritas, $7 Holler & Swaller hard tea, half-off loaded fries",
   "type": "happy",
   "source": "https://www.odiesbar.com/happy-hour",
-  "verified": "2026-11-23"
+  "verified": "2026-12-05"
  },
  {
   "id": "hh2-happy-does-0",
@@ -1403,7 +1404,7 @@
   "deals": "Happy hour drink specials",
   "type": "happy",
   "source": "https://www.happydoesnash.com/specials",
-  "verified": "2026-11-30"
+  "verified": "2026-12-05"
  },
  {
   "id": "hh2-happy-does-1",
@@ -1412,13 +1413,13 @@
   "days": [
    3
   ],
-  "time": "11:00",
+  "time": "17:00",
   "title": "$1 Wing Wednesday",
-  "deals": "$1 wings all day (min. 6); karaoke 8 PM",
+  "deals": "$1 wings all day (min. 6), $20 pitchers of the day; karaoke 8 PM",
   "type": "happy",
   "source": "https://www.happydoesnash.com/specials",
-  "timeLabel": "All day",
-  "verified": "2026-11-30"
+  "timeLabel": "From 5 PM",
+  "verified": "2026-12-05"
  },
  {
   "id": "hh2-happy-does-2",
@@ -1427,20 +1428,19 @@
   "days": [
    4
   ],
-  "time": "11:00",
+  "time": "17:00",
   "title": "Thursday draft deal",
   "deals": "$5 all draft beer + free play games",
   "type": "happy",
   "source": "https://www.happydoesnash.com/specials",
-  "timeLabel": "All day",
-  "verified": "2026-11-30"
+  "timeLabel": "From 5 PM",
+  "verified": "2026-12-05"
  },
  {
   "id": "hh2-happy-does-3",
   "barId": "happy-does",
   "weekly": true,
   "days": [
-   0,
    6
   ],
   "time": "10:00",
@@ -1449,7 +1449,7 @@
   "type": "happy",
   "source": "https://www.happydoesnash.com/specials",
   "timeLabel": "Game days",
-  "verified": "2026-11-30"
+  "verified": "2026-12-05"
  },
  {
   "id": "hh2-neighbors-gulch-0",
@@ -1714,7 +1714,8 @@
   ],
   "time": "19:00",
   "deals": "Prizes: $75 / $50 / $25 gift cards",
-  "source": "https://www.happydoesnash.com/specials"
+  "source": "https://www.happydoesnash.com/specials",
+  "verified": "2026-12-05"
  },
  {
   "id": "hh3-live-oak-1",
@@ -2166,7 +2167,7 @@
  {
   "barId": "bourbon-street-blues-boogie-bar",
   "type": "music",
-  "title": "Sweet Lizzy Project",
+  "title": "The Corey Mac Show",
   "weekly": true,
   "days": [
    0,
@@ -2179,7 +2180,9 @@
   ],
   "time": "22:00",
   "source": "https://www.bourbonstreetbluesandboogiebar.com/",
-  "id": "w2-bourbon-street-blues-boogie-bar-0"
+  "id": "w2-bourbon-street-blues-boogie-bar-0",
+  "timeLabel": "10 PM–2 AM",
+  "verified": "2026-12-05"
  },
  {
   "barId": "lowbar",
@@ -2629,19 +2632,21 @@
   "time": "17:00",
   "source": "https://www.tnbrew.com/taproom",
   "id": "w2-tennessee-brew-works-0",
-  "verified": "2026-12-02"
+  "verified": "2026-12-05"
  },
  {
   "barId": "the-goat-germantown",
   "type": "trivia",
-  "title": "Nerdy Talk Trivia",
+  "title": "Trivia Night",
   "weekly": true,
   "days": [
    0
   ],
   "time": "19:00",
-  "source": "https://nashvilleguru.com/32450/trivia-nights-nashville",
-  "id": "w2-the-goat-germantown-0"
+  "source": "https://www.lcgoat.com/happenings/trivia-night-at-germantown",
+  "id": "w2-the-goat-germantown-0",
+  "deals": "Free to play",
+  "verified": "2026-12-05"
  },
  {
   "barId": "monday-night-brewing-germantown",
@@ -2803,7 +2808,7 @@
   "time": "20:00",
   "source": "https://teddystavern.squarespace.com/entertainment/karaoke",
   "id": "w2-teddys-0",
-  "verified": "2026-12-01"
+  "verified": "2026-12-05"
  },
  {
   "barId": "garage-sale-bar",
@@ -3020,7 +3025,8 @@
    1
   ],
   "time": "18:00",
-  "source": "https://ma.to/event/song-suffragettes-03-aug-2026"
+  "source": "https://www.songsuffragettes.com/",
+  "verified": "2026-12-05"
  },
  {
   "id": "w3-commons-club-0",
@@ -3045,7 +3051,8 @@
    2
   ],
   "time": "18:00",
-  "source": "https://www.tnbrew.com/live-music"
+  "source": "https://www.tnbrew.com/live-music",
+  "verified": "2026-12-05"
  },
  {
   "id": "w3-the-stillery-midtown-0",
@@ -3544,7 +3551,7 @@
   "time": "16:00",
   "deals": "2-for-1 wells",
   "source": "https://bourbonstreetbluesandboogiebar.com/faq/index",
-  "verified": "2026-12-01"
+  "verified": "2026-12-05"
  },
  {
   "id": "hh4-bourbon-street-blues-boogie-bar-1",
@@ -3562,7 +3569,7 @@
   "time": "11:30",
   "deals": "2-for-1 wells",
   "source": "https://bourbonstreetbluesandboogiebar.com/faq/index",
-  "verified": "2026-12-01"
+  "verified": "2026-12-05"
  },
  {
   "id": "hh4-canvas-0",
@@ -3596,7 +3603,7 @@
   "title": "Happy hour (3–6 PM)",
   "deals": "$2 off drafts, house wine & wells; $3 domestics; $7 smashburgers",
   "source": "https://51northtaproom.com/specials",
-  "verified": "2026-12-01"
+  "verified": "2026-12-05"
  },
  {
   "id": "hh4-51-north-taproom-1",
@@ -3611,7 +3618,7 @@
   "title": "Weekend happy hour",
   "deals": "$2 off drafts, house wine & wells, $3 domestics all day; Sun $5 mimosas & $7 Bloody Marys",
   "source": "https://51northtaproom.com/specials",
-  "verified": "2026-12-01",
+  "verified": "2026-12-05",
   "timeLabel": "All day"
  },
  {
@@ -3626,7 +3633,7 @@
   "title": "Half-price Monday",
   "deals": "Half-price drafts, wine & wells",
   "source": "https://51northtaproom.com/specials",
-  "verified": "2026-12-01",
+  "verified": "2026-12-05",
   "timeLabel": "All day"
  },
  {
@@ -3641,7 +3648,7 @@
   "title": "Taco Tuesday",
   "deals": "$2 off all tacos, $5 margaritas",
   "source": "https://51northtaproom.com/specials",
-  "verified": "2026-12-01",
+  "verified": "2026-12-05",
   "timeLabel": "All day"
  },
  {
@@ -3656,7 +3663,7 @@
   "title": "Mule Wednesday",
   "deals": "$5 mules",
   "source": "https://51northtaproom.com/specials",
-  "verified": "2026-12-01",
+  "verified": "2026-12-05",
   "timeLabel": "All day"
  },
  {
@@ -3671,7 +3678,7 @@
   "title": "Thirsty Thursday",
   "deals": "$2 off local beer, $10 off wine bottles",
   "source": "https://51northtaproom.com/specials",
-  "verified": "2026-12-01",
+  "verified": "2026-12-05",
   "timeLabel": "All day"
  },
  {
@@ -3710,7 +3717,7 @@
   "title": "Weekday beer deal",
   "deals": "$2 off all beer",
   "source": "https://brewhousenashville.com/brewhouse-west-nashville-tn/",
-  "verified": "2026-12-01",
+  "verified": "2026-12-05",
   "timeLabel": "All day"
  },
  {
@@ -3729,7 +3736,7 @@
   "title": "Late-night half-price beer (10 PM–close)",
   "deals": "Half-price all beer",
   "source": "https://brewhousenashville.com/brewhouse-west-nashville-tn/",
-  "verified": "2026-12-01"
+  "verified": "2026-12-05"
  },
  {
   "id": "hh4-brewhouse-west-2",
@@ -3744,7 +3751,7 @@
   "title": "Weekend deal",
   "deals": "Half-price all beer, $4 Bloody Marys, $20 mimosa buckets",
   "source": "https://brewhousenashville.com/brewhouse-west-nashville-tn/",
-  "verified": "2026-12-01",
+  "verified": "2026-12-05",
   "timeLabel": "All day"
  },
  {
@@ -3802,7 +3809,7 @@
   "time": "14:00",
   "deals": "2-for-1 beers & well drinks",
   "source": "https://www.driftersnashville.com/",
-  "verified": "2026-12-01"
+  "verified": "2026-12-05"
  },
  {
   "id": "hh4-drifters-1",
@@ -3817,7 +3824,7 @@
   "deals": "2-for-1 beers all day",
   "timeLabel": "All day",
   "source": "https://www.driftersnashville.com/",
-  "verified": "2026-12-01"
+  "verified": "2026-12-05"
  },
  {
   "id": "hh4-drifters-2",
@@ -3832,7 +3839,7 @@
   "deals": "2-for-1 beers all day",
   "timeLabel": "All day",
   "source": "https://www.driftersnashville.com/",
-  "verified": "2026-12-01"
+  "verified": "2026-12-05"
  },
  {
   "id": "hh4-green-light-0",
@@ -4001,7 +4008,7 @@
   "deals": "$5 Music City Light pints, all day every day",
   "timeLabel": "All day",
   "source": "https://teddystavern.squarespace.com/aboutteddys",
-  "verified": "2026-12-01"
+  "verified": "2026-12-05"
  },
  {
   "id": "hh4-commodore-grille-0",
@@ -4019,7 +4026,7 @@
   "time": "16:00",
   "deals": "$5 drafts, $6 house wine, $8 wells; $5–$10 bites",
   "source": "https://www.ihg.com/holidayinn/hotels/us/en/nashville/bnavb/hoteldetail/dining",
-  "verified": "2026-12-01"
+  "verified": "2026-12-05"
  },
  {
   "id": "hh4-loves-alibi-0",
@@ -4057,7 +4064,7 @@
   "time": "15:00",
   "deals": "$5 draft beers (house beers under 7% ABV), $7 house red or white wine, well drink and mocktail specials",
   "source": "https://www.tnbrew.com/wp-content/uploads/2026/11/Nashville-Happy-Hour-Menu-2026.pdf",
-  "verified": "2026-12-02"
+  "verified": "2026-12-05"
  },
  {
   "id": "hh4-tennessee-brew-works-1",
@@ -4071,7 +4078,7 @@
   "time": "11:00",
   "deals": "$5 off pitchers, drink specials",
   "source": "https://www.tnbrew.com/taproom",
-  "verified": "2026-12-02"
+  "verified": "2026-12-05"
  },
  {
   "id": "hh4-tennessee-brew-works-2",
@@ -4083,10 +4090,10 @@
    2
   ],
   "time": "11:00",
-  "deals": "Top-shelf spirits specials",
+  "deals": "Half off spirits over $13",
   "timeLabel": "All day",
-  "source": "https://www.tnbrew.com/taproom",
-  "verified": "2026-12-02"
+  "source": "https://www.tnbrew.com/live-music",
+  "verified": "2026-12-05"
  },
  {
   "id": "hh4-tennessee-brew-works-3",
@@ -4101,7 +4108,7 @@
   "deals": "2-for-1 craft beers",
   "timeLabel": "6–8 PM",
   "source": "https://www.tnbrew.com/taproom",
-  "verified": "2026-12-02"
+  "verified": "2026-12-05"
  },
  {
   "id": "s-2026-11-18-ole-red-cma-after-party",
@@ -4129,9 +4136,9 @@
    6
   ],
   "time": "17:00",
-  "deals": "Daily happy hour (deals not listed online)",
+  "deals": "Daily happy hour; free pool during happy hour",
   "source": "https://www.lowbarnashville.com/",
-  "verified": "2026-11-20"
+  "verified": "2026-12-05"
  },
  {
   "id": "hh4-monday-night-brewing-germantown-0",
@@ -4146,7 +4153,7 @@
   "timeLabel": "All day",
   "deals": "$10 classic margaritas; buy any to-go beer, get a pint free",
   "source": "https://mondaynightbrewing.com/location/preservation-co/",
-  "verified": "2026-12-02"
+  "verified": "2026-12-05"
  },
  {
   "id": "hh4-monday-night-brewing-germantown-1",
@@ -4161,7 +4168,7 @@
   "timeLabel": "All day",
   "deals": "2 beers for the price of 1; buy any to-go beer, get a pint free",
   "source": "https://mondaynightbrewing.com/location/preservation-co/",
-  "verified": "2026-12-02"
+  "verified": "2026-12-05"
  },
  {
   "id": "hh4-monday-night-brewing-germantown-2",
@@ -4176,7 +4183,7 @@
   "timeLabel": "All day",
   "deals": "$5 Yacht Waters, $12 Yacht & a Shot; buy any to-go beer, get a pint free",
   "source": "https://mondaynightbrewing.com/location/preservation-co/",
-  "verified": "2026-12-02"
+  "verified": "2026-12-05"
  },
  {
   "id": "hh4-monday-night-brewing-germantown-3",
@@ -4191,7 +4198,7 @@
   "timeLabel": "All day",
   "deals": "$5 Gasoline Dreams; buy any to-go beer, get a pint free",
   "source": "https://mondaynightbrewing.com/location/preservation-co/",
-  "verified": "2026-12-02"
+  "verified": "2026-12-05"
  },
  {
   "id": "hh4-monday-night-brewing-germantown-4",
@@ -4206,7 +4213,7 @@
   "timeLabel": "All day",
   "deals": "$4 404 Lagers",
   "source": "https://mondaynightbrewing.com/location/preservation-co/",
-  "verified": "2026-12-02"
+  "verified": "2026-12-05"
  },
  {
   "id": "hh4-monday-night-brewing-germantown-5",
@@ -4221,7 +4228,7 @@
   "timeLabel": "All day",
   "deals": "$5 Jell-O shots",
   "source": "https://mondaynightbrewing.com/location/preservation-co/",
-  "verified": "2026-12-02"
+  "verified": "2026-12-05"
  },
  {
   "id": "hh4-monday-night-brewing-germantown-6",
@@ -4236,7 +4243,7 @@
   "timeLabel": "All day",
   "deals": "$5 Dr. Robots, $8 Bloody Marys",
   "source": "https://mondaynightbrewing.com/location/preservation-co/",
-  "verified": "2026-12-02"
+  "verified": "2026-12-05"
  },
  {
   "id": "hh4-listening-room-cafe-0",
@@ -4251,7 +4258,7 @@
   "time": "16:00",
   "deals": "Happy hour deals with free live music in the front bar (prices not listed)",
   "source": "https://www.listeningroomcafe.com/faqs",
-  "verified": "2026-12-02"
+  "verified": "2026-12-05"
  },
  {
   "id": "hh4-the-goat-germantown-0",
@@ -4271,7 +4278,7 @@
   "time": "15:00",
   "deals": "$6 house wines, $7 cocktails, $2 off all drafts",
   "source": "https://www.lcgoat.com/locations/germantown",
-  "verified": "2026-11-22"
+  "verified": "2026-12-05"
  },
  {
   "id": "hh4-nobles-0",
@@ -5808,7 +5815,7 @@
   ],
   "time": "19:30",
   "source": "https://bourbonstreetbluesandboogiebar.com/faq/index",
-  "verified": "2026-12-01",
+  "verified": "2026-12-05",
   "timeLabel": "Sign-up 7:30 PM",
   "deals": "Open jam"
  },
@@ -5824,7 +5831,7 @@
   "time": "19:00",
   "timeLabel": "7–9 PM",
   "source": "https://51northtaproom.com/events",
-  "verified": "2026-12-01"
+  "verified": "2026-12-05"
  },
  {
   "id": "s-lfc-2026-12-02-beyond-the-edge",
@@ -6036,7 +6043,7 @@
   "time": "10:30",
   "deals": "Brunch 10 AM–3 PM with live shows at 10:30 AM and 1 PM",
   "source": "https://www.listeningroomcafe.com/faqs",
-  "verified": "2026-12-02",
+  "verified": "2026-12-05",
   "timeLabel": "10:30 AM & 1 PM"
  },
  {
@@ -6211,5 +6218,87 @@
   "source": "https://www.sidecarbarnash.com/lineup",
   "verified": "2026-12-04",
   "timeLabel": "9 PM–close"
+ },
+ {
+  "id": "wk-bourbon-street-blues-boogie-bar-1",
+  "barId": "bourbon-street-blues-boogie-bar",
+  "type": "music",
+  "title": "Meg Williams",
+  "days": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "time": "18:30",
+  "timeLabel": "6:30–9:30 PM",
+  "source": "https://www.bourbonstreetbluesandboogiebar.com/",
+  "weekly": true,
+  "verified": "2026-12-05"
+ },
+ {
+  "id": "hh4-happy-does-0",
+  "barId": "happy-does",
+  "weekly": true,
+  "days": [
+   0
+  ],
+  "time": "11:00",
+  "title": "Weekend game day specials",
+  "deals": "$30–$35 buckets of 5, $20–$25 pitchers, $9 team spirits, $10 Tito's Bloody Mary",
+  "type": "happy",
+  "source": "https://www.happydoesnash.com/specials",
+  "timeLabel": "Game days",
+  "verified": "2026-12-05"
+ },
+ {
+  "id": "hh4-odies-0",
+  "barId": "odies",
+  "type": "happy",
+  "title": "Power Hour (7–9 PM)",
+  "days": [
+   5
+  ],
+  "time": "19:00",
+  "deals": "Friday power hour (deals not listed on the bar page)",
+  "source": "https://www.odiesbar.com/happy-hour",
+  "weekly": true,
+  "verified": "2026-12-05"
+ },
+ {
+  "id": "wk-slider-house-0",
+  "barId": "slider-house",
+  "type": "special",
+  "title": "Lunch specials (11 AM–2 PM)",
+  "days": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "time": "11:00",
+  "deals": "1 slider & side $10.99; 2 sliders & side $15.99",
+  "source": "https://sliderhousensh.com/",
+  "weekly": true,
+  "verified": "2026-12-05"
+ },
+ {
+  "id": "wk-tin-roof-0",
+  "barId": "tin-roof",
+  "type": "music",
+  "title": "Live band + DJ",
+  "days": [
+   4
+  ],
+  "time": "21:00",
+  "timeLabel": "Band 9 PM–1 AM, DJ 10 PM–2 AM",
+  "deals": "No cover, 21+",
+  "source": "https://theoriginaltinroof.com/featured-event/cup-night-2-4-1-thursdays/",
+  "weekly": true,
+  "verified": "2026-12-05"
  }
 ]

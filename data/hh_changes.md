@@ -349,3 +349,29 @@ Bars:
 - sidecar-bar: added DJs (9 PM–close) (https://www.sidecarbarnash.com/lineup)
 - Confirmed on bar's own site: Tootsie's live music, Sidecar happy hour, Rosie's Friday karaoke, Lockeland Table, Sonny's happy hour, Whiskey Row Whiskey Jam, AJ's karaoke, Folk, Tin Roof Broadway (3), Crazy Gnome trivia, Cherries, Standard Proof.
 - Still unconfirmed: Double Dogs (2), Sidecar (4), Aladdin's (2), Xul trivia, New Heights trivia, East Nashville Beer Works trivia, Sonny's (6), Treehouse, Broadcast Brewing trivia, TNT's karaoke, Live Oak (6), Embers (2), Wild Beaver (4), Golden Sound, Never Never, Crazy Gnome happy hour, Southern Grist trivia.
+
+## 2026-12-05 (Morning check)
+
+Pop-ups:
+- Geist Christmas Pop-Up: end null → 2027-02-01 ("extended through February 1", https://www.geistnashville.com/christmas)
+- Honky Tonk Hideaway: area null → Wedgewood-Houston (https://honkytonkhideawaybar.com/xmas-popup/)
+- Alpine Village: source → https://www.noelle-nashville.com/events/alpine-village-rare-bird/ (old URL gone)
+- Whiskey Wonderland: notes → "Daily 5–10 PM in the hotel lobby; $25 per person, reservations"; source → Marriott dining page
+- Added: Disco at the Summit (Top Note Rooftop, Dec 2–Feb 15) and Bavarian Winter Wonderland (Fogg Street Lawn Club, through Feb 28), both from their Visit Music City official listings
+- Re-confirmed: Santa Baby, Santa's Backroom, Snow Globe Bungalow, Life at the Lodge, Grand & Gilded, Pushing Poinsettias, Elevate Lodge, Elf'd Up, Alpine House, Curling Over Broadway
+- Not confirmed (left as is): Santa's Boondock, Saint Nicky's, Clark's Cheer Works, Christmas in Heaven, Carols & Barrels
+
+Games next 48h: Liverpool at Chelsea, UFC Riyadh, Blue Jackets at Predators, SEC and Big Ten title games, NFL Week 13 Sunday games, Predators at Blues, Cowboys at Seahawks MNF: all unchanged.
+
+Bars:
+- Bourbon Street Blues & Boogie: nightly 10 PM act "Sweet Lizzy Project" → "The Corey Mac Show" (10 PM–2 AM); added Meg Williams daily 6:30–9:30 PM (https://www.bourbonstreetbluesandboogiebar.com/)
+- Happy Does: Wed wing day and Thu draft deal 11 AM → 5 PM (bar opens 5 PM); Wed deals add "$20 pitchers of the day"; weekend game-day specials split into Sat 10 AM and Sun 11 AM (https://www.happydoesnash.com/specials)
+- Odie's: added Friday Power Hour 7–9 PM (https://www.odiesbar.com/happy-hour)
+- Slider House: added weekday lunch specials 11 AM–2 PM (https://sliderhousensh.com/)
+- Tin Roof: Cup Night deals → "$3 liquor refills with $5 reusable cup; 2-for-1 domestic beers & select seltzers"; added Thursday live band + DJ (https://theoriginaltinroof.com/featured-event/cup-night-2-4-1-thursdays/)
+- Lowbar: happy hour deals → "Daily happy hour; free pool during happy hour" (https://www.lowbarnashville.com/)
+- Tennessee Brew Works: Top Shelf Tuesday deals → "Half off spirits over $13" (https://www.tnbrew.com/live-music)
+- The Goat Germantown: trivia "Nerdy Talk Trivia" → "Trivia Night", free to play (https://www.lcgoat.com/happenings/trivia-night-at-germantown)
+- Listening Room: Song Suffragettes source → https://www.songsuffragettes.com/ (show's own site)
+- Confirmed on bar's own site: Bourbon Street (3), Drifters happy hours (3), Teddy's (2), 51 North (7), Brewhouse West (3), Commodore Grille happy hour, Happy Does (2 more), Odie's, Slider House, Tin Roof (6), TN Brew Works (5), Goat happy hour, Monday Night Brewing (7), Listening Room (2).
+- Still unconfirmed: Drifters trivia, Teddy's Bridge Series, 51 North Geeks Who Drink (likely duplicate of Jeopardy league), Brewhouse West karaoke, Commodore Grille songwriter nights (2), Corner Pub Green Hills, Happy Does karaoke (Thu 8 vs 8:30 PM conflict), Odie's writers round, Slider House trivia, Sports & Social happy hour, Tin Roof Buscall round, Lowbar (2), Monday Night Brewing trivia, The Basement New Faces, The Local (13, verified Dec 2), BoomBozz, Brotherly Love, Edley's East trivia.
