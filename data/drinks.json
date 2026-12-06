@@ -202,5 +202,11 @@
   "barId": "the-stillery-midtown",
   "desc": "Corazón añejo tequila, agave and Aztec chocolate bitters",
   "source": "https://www.thestillery.com/menu/midtown-nashville/"
+ },
+ {
+  "name": "Daddy's Tea",
+  "barId": "commons-club",
+  "desc": "Chamomile bourbon, burnt honey cordial and black walnut bitters",
+  "source": "https://virginhotels.com/Nashville/dine-and-drink/the-commons-club"
  }
 ]

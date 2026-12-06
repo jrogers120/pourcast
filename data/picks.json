@@ -1,21 +1,4 @@
 {
-  "2026-11-21": {
-    "good": "LSU at Tennessee",
-    "goodWhy": "Line: LSU -1.5. Bayou fog meets Smoky Mountain mist.",
-    "goodTime": "14:30",
-    "goodTv": "ABC",
-    "bad": "Wofford at Ole Miss",
-    "badWhy": "Line: Ole Miss -49.5. Grove gets a 50-point downpour.",
-    "badTime": "11:00",
-    "badTv": "SEC Network+",
-    "drink": {
-      "name": "Dolly Goes to Cabo",
-      "barId": "happy-does",
-      "desc": "Blanco tequila, Aperol, coconut, lime and agave",
-      "source": "https://www.happydoesnash.com/drink-menu",
-      "verified": "2026-11-21"
-    }
-  },
   "2026-11-22": {
     "good": "Ravens at Panthers",
     "goodWhy": "Line: Panthers -2.5. Purple storm prowls Charlotte skies.",
@@ -217,6 +200,21 @@
       "desc": "Corazón añejo tequila, agave and Aztec chocolate bitters",
       "source": "https://www.thestillery.com/menu/midtown-nashville/",
       "verified": "2026-12-05"
+    }
+  },
+  "2026-12-06": {
+    "good": "Texans at Steelers",
+    "goodWhy": "Line: Texans -2. Steel City fog meets a Houston heat wave.",
+    "goodTime": "19:20",
+    "goodTv": "NBC",
+    "bad": "Dolphins at Broncos",
+    "badWhy": "Line: Broncos -16.5. Rocky Mountain snow squall for Miami.",
+    "drink": {
+      "name": "Daddy's Tea",
+      "barId": "commons-club",
+      "desc": "Chamomile bourbon, burnt honey cordial and black walnut bitters",
+      "source": "https://virginhotels.com/Nashville/dine-and-drink/the-commons-club",
+      "verified": "2026-12-06"
     }
   }
 }
