@@ -131,8 +131,9 @@
    3
   ],
   "time": "18:30",
-  "source": "https://www.eventbrite.cl/d/tn--thompsons-station/trivia/",
-  "id": "w-living-waters-brewing-west-11"
+  "source": "https://www.livingwatersbrewing.com/",
+  "id": "w-living-waters-brewing-west-11",
+  "verified": "2026-12-06"
  },
  {
   "barId": "pearl-diver",
@@ -448,7 +449,7 @@
   "deals": "$4–$5 drafts, $8 canned beer, $9–$11 cocktails, $3 Jell-O shots",
   "type": "happy",
   "source": "https://game-terminal.squarespace.com/blog-page/game-terminal-your-nashville-arcade-bar",
-  "verified": "2026-12-03"
+  "verified": "2026-12-06"
  },
  {
   "id": "hh2-bottle-cap-0",
@@ -2043,19 +2044,22 @@
   ],
   "time": "19:00",
   "source": "https://stationinn.com/events",
-  "id": "w2-station-inn-0"
+  "id": "w2-station-inn-0",
+  "verified": "2026-12-06"
  },
  {
   "barId": "rudy-s-jazz-room",
   "type": "music",
-  "title": "Rudy's Jazz Jam (9–11 PM)",
+  "title": "Rudy's Jazz Jam (9–11:15 PM)",
   "weekly": true,
   "days": [
    0
   ],
   "time": "21:00",
-  "source": "https://www.musiccityreview.com/events/rudys-jazz-jam-9/2026-03-22",
-  "id": "w2-rudy-s-jazz-room-0"
+  "source": "https://www.rudysjazzroom.com/",
+  "id": "w2-rudy-s-jazz-room-0",
+  "deals": "$12 at the door",
+  "verified": "2026-12-06"
  },
  {
   "barId": "losers-bar",
@@ -2095,7 +2099,8 @@
   ],
   "time": "18:30",
   "source": "https://www.robertswesternworld.com/faq",
-  "id": "w2-robert-s-western-world-0"
+  "id": "w2-robert-s-western-world-0",
+  "verified": "2026-12-06"
  },
  {
   "barId": "tootsie-s-orchid-lounge",
@@ -2143,13 +2148,12 @@
   "days": [
    1,
    2,
-   3,
-   4,
-   5
+   3
   ],
   "time": "11:00",
   "source": "https://jasonaldeansbar.com/nashville/music/",
-  "id": "w2-jason-aldean-s-kitchen-rooftop-bar-0"
+  "id": "w2-jason-aldean-s-kitchen-rooftop-bar-0",
+  "verified": "2026-12-06"
  },
  {
   "barId": "jason-aldean-s-kitchen-rooftop-bar",
@@ -2158,11 +2162,14 @@
   "weekly": true,
   "days": [
    0,
+   4,
+   5,
    6
   ],
   "time": "10:00",
   "source": "https://jasonaldeansbar.com/nashville/music/",
-  "id": "w2-jason-aldean-s-kitchen-rooftop-bar-1"
+  "id": "w2-jason-aldean-s-kitchen-rooftop-bar-1",
+  "verified": "2026-12-06"
  },
  {
   "barId": "bourbon-street-blues-boogie-bar",
@@ -2832,8 +2839,9 @@
    4
   ],
   "time": "19:00",
-  "source": "https://nashvillelife.com/Game-Terminal%E2%80%99s-Karaoke-Thursdays/Nashville-Calendar",
-  "id": "w2-game-terminal-1"
+  "source": "https://game-terminal.squarespace.com/blog-page/experience-karaoke-thursdays-at-game-terminal",
+  "id": "w2-game-terminal-1",
+  "verified": "2026-12-06"
  },
  {
   "barId": "lonnies-western-room",
@@ -2846,8 +2854,9 @@
    6
   ],
   "time": "18:00",
-  "source": "http://www.lonnieswesternroom.com",
-  "id": "w2-lonnies-western-room-0"
+  "source": "https://lonnieswesternroom.com/",
+  "id": "w2-lonnies-western-room-0",
+  "verified": "2026-12-06"
  },
  {
   "barId": "ms-kellis-karaoke-bar",
@@ -6300,5 +6309,36 @@
   "source": "https://theoriginaltinroof.com/featured-event/cup-night-2-4-1-thursdays/",
   "weekly": true,
   "verified": "2026-12-05"
+ },
+ {
+  "id": "hh4-rudy-s-jazz-room-0",
+  "barId": "rudy-s-jazz-room",
+  "type": "happy",
+  "title": "Happy hour (5–7 PM)",
+  "weekly": true,
+  "days": [
+   0,
+   1,
+   3,
+   4
+  ],
+  "time": "17:00",
+  "deals": "$8 wells, $8 house wines",
+  "source": "https://www.rudysjazzroom.com/",
+  "verified": "2026-12-06"
+ },
+ {
+  "id": "hh4-rudy-s-jazz-room-1",
+  "barId": "rudy-s-jazz-room",
+  "type": "happy",
+  "title": "Late-night happy hour (9 PM–close)",
+  "weekly": true,
+  "days": [
+   1
+  ],
+  "time": "21:00",
+  "deals": "$8 Cuba Libres; $12 Estrella + Lunazul Blanco shot",
+  "source": "https://www.rudysjazzroom.com/",
+  "verified": "2026-12-06"
  }
 ]

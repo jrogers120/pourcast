@@ -375,3 +375,27 @@ Bars:
 - Listening Room: Song Suffragettes source → https://www.songsuffragettes.com/ (show's own site)
 - Confirmed on bar's own site: Bourbon Street (3), Drifters happy hours (3), Teddy's (2), 51 North (7), Brewhouse West (3), Commodore Grille happy hour, Happy Does (2 more), Odie's, Slider House, Tin Roof (6), TN Brew Works (5), Goat happy hour, Monday Night Brewing (7), Listening Room (2).
 - Still unconfirmed: Drifters trivia, Teddy's Bridge Series, 51 North Geeks Who Drink (likely duplicate of Jeopardy league), Brewhouse West karaoke, Commodore Grille songwriter nights (2), Corner Pub Green Hills, Happy Does karaoke (Thu 8 vs 8:30 PM conflict), Odie's writers round, Slider House trivia, Sports & Social happy hour, Tin Roof Buscall round, Lowbar (2), Monday Night Brewing trivia, The Basement New Faces, The Local (13, verified Dec 2), BoomBozz, Brotherly Love, Edley's East trivia.
+
+## 2026-12-06 (Morning check)
+
+Note: many host/bar sites could not be fetched this run (fetch permission prompts went unanswered), so a lot was left unconfirmed rather than changed.
+
+Pop-ups:
+- Whiskey Wonderland: notes "Daily 5–10 PM in the hotel lobby; $25 per person, reservations" → "Sun–Thu 5–9 PM, Fri–Sat 5–10 PM; closed Christmas Day"; source → https://www.visitmusiccity.com/nashville-events/whiskey-wonderland/b1f1b58ed7de11f1a7f2
+- Santa's Backroom: dropped "Open daily" (official listing says Wed–Sun); source → https://www.visitmusiccity.com/nashville-events/santas-backroom/b2ed998ed7de11f1a7f2
+- Snow Globe Bungalow: dropped "all ages, reservations" (not in the Four Seasons press release)
+- Pushing Poinsettias: notes → "$5 cover at the door; Wed–Thu 5 PM–2 AM, Fri–Sat noon–2 AM, Sun noon–midnight; closed Dec 24–25" (dropped "21+, reservations", not in press release)
+- Grand & Gilded: notes "21+, walk-in; closed Dec 25" → "Walk-in only (no reservations); Sun–Thu 4 PM–midnight, Fri–Sat 3 PM–1 AM; closed Dec 25" (visitmusiccity listing)
+- Bavarian Winter Wonderland: notes → walk-ins welcome if space, kids 10 and under free; source → https://foggstreet.squarespace.com/winter-pop-up
+- Life at the Lodge: source → https://www.unionstationhotelnashville.com/happening/life-at-the-lodge-holiday-pop-up-experience/
+- Re-confirmed: Santa Baby, Alpine Village, Elevate Lodge, Life at the Lodge
+- Not confirmed (left as is): Geist, Christmas in Heaven, Elf'd Up, Honky Tonk Hideaway, Santa's Boondock, Clark's Cheer Works, Curling Over Broadway, Carols & Barrels, Saint Nicky's, Disco at the Summit, Alpine House
+
+Games next 48h: NFL Week 13 Sunday games, Cowboys at Seahawks MNF, Predators at Blues 4 PM: all unchanged (FOX9/CBS Sports schedule, nhl.com Blues preview).
+
+Bars:
+- Jason Aldean's: 11 AM music Mon–Fri → Mon–Wed; 10 AM music Sat–Sun → Thu–Sun (https://jasonaldeansbar.com/nashville/music/)
+- Rudy's Jazz Room: jam "9–11 PM" → "9–11:15 PM", added "$12 at the door"; added happy hour Sun, Mon, Wed, Thu 5–7 PM ($8 wells, $8 house wines) and Monday late-night happy hour 9 PM–close (https://www.rudysjazzroom.com/)
+- Sources moved to bar's own site: Living Waters West trivia (livingwatersbrewing.com), Game Terminal karaoke (bar blog), Lonnie's karaoke (lonnieswesternroom.com)
+- Confirmed on bar's own site: Robert's, Station Inn, Game Terminal happy hour, Lonnie's, Living Waters West, Jason Aldean's (2), Rudy's
+- Still unconfirmed: Losers, Santa's Pub (2), The 5 Spot, Lipstick Lounge (6), The Pharmacy, Game Terminal trivia, Jackalope trivia, Marble Fox trivia, Harding House trivia, Ms. Kelli's (3), Double Dogs (2), East Nashville Beer Works trivia, Golden Sound, Live Oak (6), Sidecar (6), Sonny's (7)
