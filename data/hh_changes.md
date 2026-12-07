@@ -399,3 +399,28 @@ Bars:
 - Sources moved to bar's own site: Living Waters West trivia (livingwatersbrewing.com), Game Terminal karaoke (bar blog), Lonnie's karaoke (lonnieswesternroom.com)
 - Confirmed on bar's own site: Robert's, Station Inn, Game Terminal happy hour, Lonnie's, Living Waters West, Jason Aldean's (2), Rudy's
 - Still unconfirmed: Losers, Santa's Pub (2), The 5 Spot, Lipstick Lounge (6), The Pharmacy, Game Terminal trivia, Jackalope trivia, Marble Fox trivia, Harding House trivia, Ms. Kelli's (3), Double Dogs (2), East Nashville Beer Works trivia, Golden Sound, Live Oak (6), Sidecar (6), Sonny's (7)
+
+## 2026-12-07 (Morning check)
+
+Note: pourcastapp.com and several host/bar URLs could not be fetched this run (fetch permission timeouts); those were left as is.
+
+Pop-ups:
+- Alpine House: end 2027-01-03 → 2026-12-31; notes "21+, reservations; open seven nights" → "Reservations; weekdays 5 PM–midnight, weekends 5 PM–1 AM" (https://www.visitmusiccity.com/nashville-events/alpine-house/7f342b50e2dc11f1a7f2)
+- Alpine Village: source → https://www.noelle-nashville.com/events/alpine-lodge-rare-bird (page moved)
+- Whiskey Wonderland: notes add "reservations recommended" (visitmusiccity listing)
+- Re-confirmed: Santa Baby, Santa's Backroom, Snow Globe Bungalow, Pushing Poinsettias, Grand & Gilded, Elevate Lodge, Disco at the Summit
+- Not confirmed (left as is): Geist, Christmas in Heaven, Elf'd Up (host says "now open", no end date), Honky Tonk Hideaway, Santa's Boondock, Clark's Cheer Works, Curling Over Broadway, Carols & Barrels, Saint Nicky's; Life at the Lodge and Bavarian Winter Wonderland end dates match official listings
+
+Games next 48h:
+- Cowboys at Seahawks (MNF): TV "ESPN/ABC" → "ESPN"; 7:15 PM CT confirmed (seahawks.com, dallascowboys.com)
+
+Bars:
+- Brothers Bar & Grill: added happy hour Mon–Fri 4–6 PM and 7 daily specials (https://www.brothersbar.com/nashville)
+- Green Light Bar: added Fri–Sat karaoke 7 PM (https://thegreenlightbar.com/)
+- Acme Feed & Seed: Happy Days deals add "$10 Dickel & Pickle, $10 Pancho & Lefty"; added Thu vinyl DJs 4:30–6:30 PM (https://www.acmefeedandseed.com/floor-2-happy-hour)
+- Strega: added Mon Mahjong, Magic & MNF 6 PM and Wed half-price wine bottles (https://www.stregabar.com/weekly-events)
+- Barrel Proof: added Monday all-day happy hour (https://www.barrelproofnash.com/happenings)
+- Duke's: added Monday Music Video Request Night 8 PM (https://www.dukesbarnashville.com/)
+- Jasper's: happy hour source → October 2026 menu PDF
+- Confirmed on bar's own site: Jasper's (4), Green Light, L.A. Jackson (3), Martha My Dear, Rosemary & Beauty Queen (2), Love's Alibi, Acme (2), Bastion, Strega, Barrel Proof, Duke's (2)
+- Still unconfirmed: Never Never, Embers (2), Aladdin's (2), Treehouse, Crazy Gnome (2), Wild Beaver (4), Xul trivia, Broadcast Brewing trivia, Black Rabbit, lou/na

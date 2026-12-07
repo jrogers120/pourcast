@@ -274,7 +274,7 @@
   "time": "16:00",
   "deals": "$1 slices, $3 draft beer, $2 off wells",
   "source": "https://www.stregabar.com/menu",
-  "verified": "2026-11-08"
+  "verified": "2026-12-07"
  },
  {
   "id": "k-wild-beaver-5",
@@ -880,8 +880,8 @@
   "title": "Happy hour (3–6 PM)",
   "deals": "$4 draft beers, $5 house wines, $8 draft & frozen cocktails",
   "type": "happy",
-  "source": "https://jaspers.restaurant/wp-content/uploads/2021/04/Jaspers-Menu-8.6.2026.pdf",
-  "verified": "2026-11-06"
+  "source": "https://jaspers.restaurant/wp-content/uploads/2026/10/Jaspers_Menu_10.2026.pdf",
+  "verified": "2026-12-07"
  },
  {
   "id": "hh2-jaspers-1",
@@ -895,7 +895,7 @@
   "deals": "BOGO pizza",
   "type": "happy",
   "source": "https://jaspers.restaurant/specials/",
-  "verified": "2026-11-06"
+  "verified": "2026-12-07"
  },
  {
   "id": "hh2-jaspers-2",
@@ -909,7 +909,7 @@
   "deals": "$10 burgers",
   "type": "happy",
   "source": "https://jaspers.restaurant/specials/",
-  "verified": "2026-11-06"
+  "verified": "2026-12-07"
  },
  {
   "id": "hh2-jaspers-3",
@@ -924,7 +924,7 @@
   "type": "happy",
   "source": "https://jaspers.restaurant/specials/",
   "timeLabel": "All day",
-  "verified": "2026-11-06"
+  "verified": "2026-12-07"
  },
  {
   "id": "hh2-maggie-s-place-0",
@@ -1283,7 +1283,7 @@
   "deals": "$10 cocktails, $2 off wine, $1 off beer",
   "type": "happy",
   "source": "https://www.marthasnashville.com/",
-  "verified": "2026-11-11"
+  "verified": "2026-12-07"
  },
  {
   "id": "hh2-cherries-0",
@@ -3445,7 +3445,7 @@
   "time": "16:30",
   "deals": "Half-price drafts, $10 nachos, $10 hot chicken bites (1st & 2nd floors)",
   "source": "https://www.acmefeedandseed.com/floor-2-happy-hour",
-  "verified": "2026-11-08"
+  "verified": "2026-12-07"
  },
  {
   "id": "hh4-acme-feed-seed-1",
@@ -3463,9 +3463,9 @@
    6
   ],
   "time": "11:00",
-  "deals": "$3 Busch Light & Montucky, $4 Acme lager & Jell-O shots, $5 frosé, $6 signature shots",
+  "deals": "$3 Busch Light & Montucky, $4 Acme lager & Jell-O shots, $5 frosé, $6 signature shots, $10 Dickel & Pickle, $10 Pancho & Lefty",
   "source": "https://www.acmefeedandseed.com/floor-2-happy-hour",
-  "verified": "2026-11-08",
+  "verified": "2026-12-07",
   "timeLabel": "All day"
  },
  {
@@ -3484,7 +3484,7 @@
   "time": "17:00",
   "deals": "Happy hour at the Big Bar (deals not listed)",
   "source": "https://www.bastionnashville.com/bigbar",
-  "verified": "2026-11-08"
+  "verified": "2026-12-07"
  },
  {
   "id": "hh4-beyond-the-edge-0",
@@ -3708,7 +3708,7 @@
   "title": "Happy hour (4–6 PM)",
   "deals": "$7 mini frozen margs, daiquiris, old fashioneds & scotch highballs",
   "source": "https://www.barrelproofnash.com/menu",
-  "verified": "2026-11-09"
+  "verified": "2026-12-07"
  },
  {
   "id": "hh4-brewhouse-west-0",
@@ -3779,7 +3779,7 @@
   "time": "12:00",
   "deals": "$1 off draft beer & well drinks",
   "source": "https://www.dukesbarnashville.com/",
-  "verified": "2026-11-10"
+  "verified": "2026-12-07"
  },
  {
   "id": "hh4-duke-s-1",
@@ -3800,7 +3800,7 @@
   "deals": "$7 beer and a shot, all the time",
   "timeLabel": "All day",
   "source": "https://www.dukesbarnashville.com/",
-  "verified": "2026-11-10"
+  "verified": "2026-12-07"
  },
  {
   "id": "hh4-drifters-0",
@@ -3866,7 +3866,7 @@
   "time": "16:00",
   "deals": "Happy hour specials (deals not listed)",
   "source": "https://thegreenlightbar.com/",
-  "verified": "2026-11-10"
+  "verified": "2026-12-07"
  },
  {
   "id": "hh4-l-a-jackson-0",
@@ -3883,7 +3883,7 @@
   "time": "17:00",
   "deals": "Happy hour (deals not listed)",
   "source": "https://www.lajacksonbar.com/home",
-  "verified": "2026-11-11"
+  "verified": "2026-12-07"
  },
  {
   "id": "hh4-l-a-jackson-1",
@@ -3898,7 +3898,7 @@
   "deals": "Happy hour all day (deals not listed)",
   "timeLabel": "All day",
   "source": "https://www.lajacksonbar.com/home",
-  "verified": "2026-11-11"
+  "verified": "2026-12-07"
  },
  {
   "id": "hh4-l-a-jackson-2",
@@ -3913,7 +3913,7 @@
   "deals": "Half-price full bottles of wine",
   "timeLabel": "All day",
   "source": "https://www.lajacksonbar.com/home",
-  "verified": "2026-11-11"
+  "verified": "2026-12-07"
  },
  {
   "id": "hh4-lou-na-0",
@@ -3981,7 +3981,7 @@
   "time": "17:00",
   "deals": "$7 palomas, $8 Aperol spritz & old fashioned, $9 double cheeseburger, half-off wine bottles",
   "source": "https://www.rosemaryandbeautyqueen.com/happy-hour",
-  "verified": "2026-11-12"
+  "verified": "2026-12-07"
  },
  {
   "id": "hh4-rosemary-beauty-queen-1",
@@ -3996,7 +3996,7 @@
   "time": "17:00",
   "deals": "$7 palomas, $8 Aperol spritz & old fashioned, $9 double cheeseburger, half-off wine bottles",
   "source": "https://www.rosemaryandbeautyqueen.com/happy-hour",
-  "verified": "2026-11-12"
+  "verified": "2026-12-07"
  },
  {
   "id": "hh4-teddys-0",
@@ -4055,7 +4055,7 @@
   "time": "15:00",
   "deals": "$8 select cocktails & wine, $8 smashburger, $6 wings, $5 fries",
   "source": "https://www.lovesalibinashville.com/menu",
-  "verified": "2026-11-14"
+  "verified": "2026-12-07"
  },
  {
   "id": "hh4-tennessee-brew-works-0",
@@ -4686,7 +4686,7 @@
   "weekly": false,
   "date": "2026-12-07",
   "time": "19:15",
-  "tv": "ESPN/ABC"
+  "tv": "ESPN"
  },
  {
   "id": "g-2026-11-30-tin-roof-19",
@@ -6340,5 +6340,210 @@
   "deals": "$8 Cuba Libres; $12 Estrella + Lunazul Blanco shot",
   "source": "https://www.rudysjazzroom.com/",
   "verified": "2026-12-06"
+ },
+ {
+  "id": "wk-green-light-0",
+  "barId": "green-light",
+  "type": "karaoke",
+  "title": "Ultimate Karaoke Party",
+  "weekly": true,
+  "days": [
+   5,
+   6
+  ],
+  "time": "19:00",
+  "deals": "Free entry",
+  "source": "https://thegreenlightbar.com/",
+  "verified": "2026-12-07"
+ },
+ {
+  "id": "hh4-brothers-bar-nashville-0",
+  "barId": "brothers-bar-nashville",
+  "type": "happy",
+  "title": "Happy hour (4–6 PM)",
+  "weekly": true,
+  "days": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "time": "16:00",
+  "deals": "$2 off wells, calls & domestic beer; $3 off appetizers",
+  "source": "https://www.brothersbar.com/nashville",
+  "verified": "2026-12-07"
+ },
+ {
+  "id": "hh4-brothers-bar-nashville-1",
+  "barId": "brothers-bar-nashville",
+  "type": "happy",
+  "title": "Monday late specials (9 PM–close)",
+  "weekly": true,
+  "days": [
+   1
+  ],
+  "time": "21:00",
+  "deals": "$6 double wells, $6 Corona/Modelo bottles, $6 Fireball shots",
+  "source": "https://www.brothersbar.com/nashville",
+  "verified": "2026-12-07"
+ },
+ {
+  "id": "hh4-brothers-bar-nashville-2",
+  "barId": "brothers-bar-nashville",
+  "type": "happy",
+  "title": "$5 burger Tuesday (4–10 PM)",
+  "weekly": true,
+  "days": [
+   2
+  ],
+  "time": "16:00",
+  "deals": "$5 cheeseburgers (dine-in); from 9 PM $5 Mich Ultra, $10 32oz pitchers",
+  "source": "https://www.brothersbar.com/nashville",
+  "verified": "2026-12-07"
+ },
+ {
+  "id": "hh4-brothers-bar-nashville-3",
+  "barId": "brothers-bar-nashville",
+  "type": "happy",
+  "title": "Wing Wednesday (9 PM–close)",
+  "weekly": true,
+  "days": [
+   3
+  ],
+  "time": "21:00",
+  "deals": "50¢ boneless & $1 bone-in wings (10 min, dine-in)",
+  "source": "https://www.brothersbar.com/nashville",
+  "verified": "2026-12-07"
+ },
+ {
+  "id": "hh4-brothers-bar-nashville-4",
+  "barId": "brothers-bar-nashville",
+  "type": "happy",
+  "title": "College Night (9 PM–close)",
+  "weekly": true,
+  "days": [
+   4
+  ],
+  "time": "21:00",
+  "deals": "$3 wells, $3 domestic beer, $6 Vegas Bombs, $10 32oz pitchers",
+  "source": "https://www.brothersbar.com/nashville",
+  "verified": "2026-12-07"
+ },
+ {
+  "id": "hh4-brothers-bar-nashville-5",
+  "barId": "brothers-bar-nashville",
+  "type": "happy",
+  "title": "Weekend shot special (9 PM–close)",
+  "weekly": true,
+  "days": [
+   5,
+   6
+  ],
+  "time": "21:00",
+  "deals": "$5 Fireball shots Fri, $5 Cherry Bomb shots Sat",
+  "source": "https://www.brothersbar.com/nashville",
+  "verified": "2026-12-07"
+ },
+ {
+  "id": "hh4-brothers-bar-nashville-6",
+  "barId": "brothers-bar-nashville",
+  "type": "happy",
+  "title": "Sunday pitchers",
+  "weekly": true,
+  "days": [
+   0
+  ],
+  "time": "11:00",
+  "deals": "$12 32oz pitchers, $25 domestic beer pitchers",
+  "source": "https://www.brothersbar.com/nashville",
+  "verified": "2026-12-07",
+  "timeLabel": "All day"
+ },
+ {
+  "id": "hh4-brothers-bar-nashville-7",
+  "barId": "brothers-bar-nashville",
+  "type": "happy",
+  "title": "SIN Night (9 PM–close)",
+  "weekly": true,
+  "days": [
+   0
+  ],
+  "time": "21:00",
+  "deals": "Half-price call drinks for service industry",
+  "source": "https://www.brothersbar.com/nashville",
+  "verified": "2026-12-07"
+ },
+ {
+  "id": "wk-acme-feed-seed-0",
+  "barId": "acme-feed-seed",
+  "type": "music",
+  "title": "ACME Radio Live vinyl DJs (4:30–6:30 PM)",
+  "weekly": true,
+  "days": [
+   4
+  ],
+  "time": "16:30",
+  "deals": "2nd floor, during happy hour",
+  "source": "https://www.acmefeedandseed.com/floor-2-happy-hour",
+  "verified": "2026-12-07"
+ },
+ {
+  "id": "wk-strega-0",
+  "barId": "strega",
+  "type": "special",
+  "title": "Mahjong, Magic & MNF",
+  "weekly": true,
+  "days": [
+   1
+  ],
+  "time": "18:00",
+  "deals": "Free board games, Magic: The Gathering, Monday Night Football",
+  "source": "https://www.stregabar.com/weekly-events",
+  "verified": "2026-12-07"
+ },
+ {
+  "id": "hh4-strega-0",
+  "barId": "strega",
+  "type": "happy",
+  "title": "Wine Night",
+  "weekly": true,
+  "days": [
+   3
+  ],
+  "time": "16:00",
+  "deals": "Half-price wine bottles",
+  "source": "https://www.stregabar.com/weekly-events",
+  "verified": "2026-12-07",
+  "timeLabel": "All night"
+ },
+ {
+  "id": "hh4-barrel-proof-1",
+  "barId": "barrel-proof",
+  "type": "happy",
+  "title": "All-day happy hour Monday",
+  "weekly": true,
+  "days": [
+   1
+  ],
+  "time": "16:00",
+  "deals": "$7 margs, daiquiris, old fashioneds & scotch highballs",
+  "source": "https://www.barrelproofnash.com/happenings",
+  "verified": "2026-12-07",
+  "timeLabel": "All day"
+ },
+ {
+  "id": "wk-duke-s-0",
+  "barId": "duke-s",
+  "type": "special",
+  "title": "Music Video Request Night",
+  "weekly": true,
+  "days": [
+   1
+  ],
+  "time": "20:00",
+  "deals": "",
+  "source": "https://www.dukesbarnashville.com/",
+  "verified": "2026-12-07"
  }
 ]
