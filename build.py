@@ -36,7 +36,7 @@ FIGHTS = {"UFC"}
 GROUPED = {"Nashville Predators": "Preds Approved"}
 PRO = {"Nashville Predators"}
 # Premier League clubs with an official Nashville supporters-club bar
-SOCCER = {"Arsenal", "Liverpool", "Newcastle United", "Tottenham Hotspur"}
+SOCCER = {"Arsenal", "Chelsea", "Everton", "Liverpool", "Newcastle United", "Tottenham Hotspur"}
 
 e = lambda s: html.escape(str(s or ""), quote=True)
 slug = lambda s: re.sub(r"[^a-z0-9]+", "-", s.lower()).strip("-")
