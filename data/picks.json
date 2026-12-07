@@ -1,21 +1,4 @@
 {
-  "2026-11-22": {
-    "good": "Ravens at Panthers",
-    "goodWhy": "Line: Panthers -2.5. Purple storm prowls Charlotte skies.",
-    "goodTime": "12:00",
-    "goodTv": "FOX",
-    "bad": "Dolphins at Bills",
-    "badWhy": "Line: Bills -16.5. Orchard Park blizzard chills the Fins.",
-    "badTime": "12:00",
-    "badTv": "CBS",
-    "drink": {
-      "name": "Dark Paradise",
-      "barId": "rosemary-beauty-queen",
-      "desc": "Coffee liqueur, coconut rum, cachaça, pineapple, coconut and lime",
-      "source": "https://www.rosemaryandbeautyqueen.com/menu",
-      "verified": "2026-11-22"
-    }
-  },
   "2026-11-23": {
     "good": "Bengals at Commanders",
     "goodWhy": "Line: Bengals -6.5. Tiger storm swirls over the capital.",
@@ -215,6 +198,17 @@
       "desc": "Chamomile bourbon, burnt honey cordial and black walnut bitters",
       "source": "https://virginhotels.com/Nashville/dine-and-drink/the-commons-club",
       "verified": "2026-12-06"
+    }
+  },
+  "2026-12-07": {
+    "good": "Cowboys at Seahawks",
+    "goodWhy": "Line: Seahawks -6.5. Star-studded storm over Lumen Field.",
+    "drink": {
+      "name": "Smoked Old Fashioned",
+      "barId": "the-stillery-midtown",
+      "desc": "Buffalo Trace bourbon, two bitters, brown sugar and cherry smoke",
+      "source": "https://www.thestillery.com/menu/midtown-nashville/",
+      "verified": "2026-12-07"
     }
   }
 }

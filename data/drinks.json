@@ -208,5 +208,11 @@
   "barId": "commons-club",
   "desc": "Chamomile bourbon, burnt honey cordial and black walnut bitters",
   "source": "https://virginhotels.com/Nashville/dine-and-drink/the-commons-club"
+ },
+ {
+  "name": "Smoked Old Fashioned",
+  "barId": "the-stillery-midtown",
+  "desc": "Buffalo Trace bourbon, two bitters, brown sugar and cherry smoke",
+  "source": "https://www.thestillery.com/menu/midtown-nashville/"
  }
 ]
