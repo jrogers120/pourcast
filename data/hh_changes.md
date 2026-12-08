@@ -424,3 +424,27 @@ Bars:
 - Jasper's: happy hour source → October 2026 menu PDF
 - Confirmed on bar's own site: Jasper's (4), Green Light, L.A. Jackson (3), Martha My Dear, Rosemary & Beauty Queen (2), Love's Alibi, Acme (2), Bastion, Strega, Barrel Proof, Duke's (2)
 - Still unconfirmed: Never Never, Embers (2), Aladdin's (2), Treehouse, Crazy Gnome (2), Wild Beaver (4), Xul trivia, Broadcast Brewing trivia, Black Rabbit, lou/na
+
+## 2026-12-08 (Morning check)
+
+Note: pourcastapp.com and several bar/host sites (Drifters, Slider House, Lowbar, The Basement, Geist, Honky Tonk Hideaway, Nicky's, Hyatt, East Nashville Beer Works) could not be fetched this run; those were left as is.
+
+Pop-ups:
+- Elf'd Up: notes "$15 timed tickets (21+) some nights after 8 PM; otherwise open, reservations recommended" → "21+ timed-entry tickets (2 hours, welcome cocktail) 8 PM–1 AM on Dec 11, 12, 18 and 19"; source → https://www.visitmusiccity.com/nashville-events/elfd-after-dark/cdee96afe31e11f1a7f2
+- Santa's Backroom: notes add "Open Wed–Sun" (visitmusiccity listing)
+- Whiskey Wonderland: notes add "$25 per person" (https://www.marriott.com/en-us/hotels/bnajw-jw-marriott-nashville/dining/)
+- Alpine Village: source → https://www.noelle-nashville.com/events/alpine-village-rare-bird/
+- Re-confirmed: Santa Baby, Snow Globe Bungalow, Pushing Poinsettias, Grand & Gilded, Disco at the Summit, Alpine House, Elevate Lodge
+- Not confirmed (left as is): Geist, Christmas in Heaven, Honky Tonk Hideaway, Santa's Boondock, Clark's Cheer Works, Curling Over Broadway, Carols & Barrels (host page no longer mentions it), Saint Nicky's
+
+Games next 48h: Predators at Flames 7 PM CT, Liverpool v Porto and Arsenal v Real Madrid 2 PM CT (Paramount+): unchanged.
+
+Bars:
+- New Heights Brewing: address "28 5th Ave S" → "928 Rep John Lewis Way S" (https://www.newheightsbrewing.com/about-3)
+- Southern Grist: renamed "Xul East Nashville" (southerngristbrewing.com redirects to https://xulbeer.com/location/east-nashville/)
+- Teddy's: Bridge Series source → https://teddystavern.squarespace.com/writers-round-nashville; added Wed open mic comedy 6:30–7:30 PM (https://teddystavern.squarespace.com/teddy-loves-a-laugh)
+- The Local: added Sun John Goolsby 5 PM (https://localnash.com/calendar/)
+- Monday Night Brewing: titles → Wade Into Wednesday, Fuel Up Thursday, Weekend Check-Up Sunday (bar's own names)
+- New Heights + Brotherly Love trivia: source → https://www.nerdytalktrivia.com/locations/ (trivia host)
+- Confirmed on bar's own site: Happy Does (7), Teddy's (3), 51 North (7), Commodore happy hour, Monday Night (7), The Local (11), Odie's (2), Tin Roof (8), Brewhouse West (3), New Heights, Brotherly Love
+- Still unconfirmed: TNTs karaoke, Drifters trivia, Slider House trivia, Lowbar (2), The Basement New Faces, BoomBozz trivia, Edley's East trivia, Sports & Social happy hour, Monday Night trivia, The Local (Porchlight Pickers, Outside the Round), 51 North Geeks Who Drink, Commodore songwriter nights (2, times), Xul East trivia, Corner Pub Wing Wednesday, Odie's writers round, Tin Roof Buscall round, Brewhouse West karaoke, Double Dogs (2)
