@@ -6576,5 +6576,16 @@
   "deals": "Live music",
   "source": "https://localnash.com/calendar/",
   "verified": "2026-12-08"
+ },
+ {
+  "id": "s-2026-12-08-odies-old-dominion",
+  "barId": "odies",
+  "type": "music",
+  "title": "Old Dominion x 103.3 Country pop-up show (21+, bring an unwrapped toy to get in)",
+  "weekly": false,
+  "date": "2026-12-08",
+  "time": "18:00",
+  "timeLabel": "Doors 6 PM, show 8 PM",
+  "source": "https://www.instagram.com/odiesbar/"
  }
 ]
