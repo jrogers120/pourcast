@@ -1,17 +1,4 @@
 {
-  "2026-11-23": {
-    "good": "Bengals at Commanders",
-    "goodWhy": "Line: Bengals -6.5. Tiger storm swirls over the capital.",
-    "goodTime": "19:15",
-    "goodTv": "ESPN",
-    "drink": {
-      "name": "The Alley Ghost",
-      "barId": "skull-s-rainbow-room",
-      "desc": "Mezcal, Chambord and lemon",
-      "source": "https://www.skullsrainbowroom.com/_files/ugd/88a28e_2ef5b8422dc74fa39b05179433999e9a.pdf",
-      "verified": "2026-11-23"
-    }
-  },
   "2026-11-24": {
     "good": "Dancing with the Stars",
     "goodWhy": "Finale forecast: Mirrorball showers and a perfect 10.",
@@ -209,6 +196,21 @@
       "desc": "Buffalo Trace bourbon, two bitters, brown sugar and cherry smoke",
       "source": "https://www.thestillery.com/menu/midtown-nashville/",
       "verified": "2026-12-07"
+    }
+  },
+  "2026-12-08": {
+    "good": "Purdue vs. Wisconsin",
+    "goodWhy": "Line: Wisconsin -2.5. Badger front meets a Boilermaker gust.",
+    "goodTime": "20:00",
+    "bad": "Jackson State at Texas",
+    "badWhy": "Line: Texas -40. Burnt-orange heat dome over Moody Center.",
+    "badTime": "19:00",
+    "drink": {
+      "name": "Cold Brew Martini",
+      "barId": "the-stillery-midtown",
+      "desc": "Mr Black, Wheatley vodka, cold brew and vanilla syrup",
+      "source": "https://www.thestillery.com/menu/midtown-nashville/",
+      "verified": "2026-12-08"
     }
   }
 }

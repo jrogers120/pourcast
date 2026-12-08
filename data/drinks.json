@@ -214,5 +214,11 @@
   "barId": "the-stillery-midtown",
   "desc": "Buffalo Trace bourbon, two bitters, brown sugar and cherry smoke",
   "source": "https://www.thestillery.com/menu/midtown-nashville/"
+ },
+ {
+  "name": "Cold Brew Martini",
+  "barId": "the-stillery-midtown",
+  "desc": "Mr Black, Wheatley vodka, cold brew and vanilla syrup",
+  "source": "https://www.thestillery.com/menu/midtown-nashville/"
  }
 ]
