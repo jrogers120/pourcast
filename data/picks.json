@@ -206,10 +206,10 @@
     "badWhy": "Line: Texas -40. Burnt-orange heat dome over Moody Center.",
     "badTime": "19:00",
     "drink": {
-      "name": "Cold Brew Martini",
-      "barId": "the-stillery-midtown",
-      "desc": "Mr Black, Wheatley vodka, cold brew and vanilla syrup",
-      "source": "https://www.thestillery.com/menu/midtown-nashville/",
+      "name": "Patsy's Paloma",
+      "barId": "listening-room-cafe",
+      "desc": "Camarena blanco tequila, grapefruit soda, lime, vanilla, Tajín rim",
+      "source": "https://listeningroomcafe.com/nashville-menu",
       "verified": "2026-12-08"
     }
   }
