@@ -2678,8 +2678,9 @@
    1
   ],
   "time": "19:00",
-  "source": "https://nashvilleguru.com/32450/trivia-nights-nashville",
-  "id": "w2-xul-beer-0"
+  "source": "https://xulbeer.com/events/",
+  "id": "w2-xul-beer-0",
+  "verified": "2026-12-09"
  },
  {
   "barId": "lowbar",
@@ -2714,8 +2715,9 @@
    2
   ],
   "time": "19:00",
-  "source": "https://nashvilleguru.com/32450/trivia-nights-nashville",
-  "id": "w2-marble-fox-brewing-0"
+  "source": "https://www.nerdytalktrivia.com/locations/",
+  "id": "w2-marble-fox-brewing-0",
+  "verified": "2026-12-09"
  },
  {
   "barId": "51-north-taproom",
@@ -2775,8 +2777,9 @@
    5
   ],
   "time": "20:00",
-  "source": "https://nashvilleguru.com/32450/trivia-nights-nashville",
-  "id": "w2-harding-house-brewing-0"
+  "source": "https://www.nerdytalktrivia.com/locations/",
+  "id": "w2-harding-house-brewing-0",
+  "verified": "2026-12-09"
  },
  {
   "barId": "santa-s-pub",
@@ -6472,6 +6475,19 @@
   "date": "2026-12-12",
   "time": "21:00",
   "tv": "The Spot (Nashville 28)"
+ },
+ {
+  "barId": "marble-fox-brewing",
+  "type": "special",
+  "title": "Ballad Bingo",
+  "weekly": true,
+  "days": [
+   4
+  ],
+  "time": "19:00",
+  "source": "https://www.nerdytalktrivia.com/locations/",
+  "verified": "2026-12-09",
+  "id": "wk-marble-fox-brewing-0"
  },
  {
   "id": "g-2026-12-12-broadcast-brewing-p0",

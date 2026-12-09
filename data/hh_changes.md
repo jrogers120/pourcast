@@ -448,3 +448,21 @@ Bars:
 - New Heights + Brotherly Love trivia: source → https://www.nerdytalktrivia.com/locations/ (trivia host)
 - Confirmed on bar's own site: Happy Does (7), Teddy's (3), 51 North (7), Commodore happy hour, Monday Night (7), The Local (11), Odie's (2), Tin Roof (8), Brewhouse West (3), New Heights, Brotherly Love
 - Still unconfirmed: TNTs karaoke, Drifters trivia, Slider House trivia, Lowbar (2), The Basement New Faces, BoomBozz trivia, Edley's East trivia, Sports & Social happy hour, Monday Night trivia, The Local (Porchlight Pickers, Outside the Round), 51 North Geeks Who Drink, Commodore songwriter nights (2, times), Xul East trivia, Corner Pub Wing Wednesday, Odie's writers round, Tin Roof Buscall round, Brewhouse West karaoke, Double Dogs (2)
+
+## 2026-12-09 (Morning check)
+
+Note: pourcastapp.com and many bar sites (Sidecar, Golden Sound, Sonny's, Lipstick Lounge, Game Terminal, Treehouse, Embers, Aladdin's) could not be fetched this run; those were left as is.
+
+Pop-ups:
+- Bavarian Winter Wonderland: source → https://www.foggstreet.com/winter-pop-up (canonical host page)
+- Life at the Lodge: source → https://www.visitmusiccity.com/nashville-events/life-lodge-holiday-pop-experience/b5acbfd9d7de11f1a7f2
+- Re-confirmed: Whiskey Wonderland, Geist (running; details not on page), Santa Baby, Santa's Backroom, Elf'd Up, Honky Tonk Hideaway, Snow Globe Bungalow, Pushing Poinsettias, Alpine Village, Curling Over Broadway (running; no dates on page), Grand & Gilded, Elevate Lodge, Disco at the Summit, Alpine House
+- Not confirmed (left as is): Christmas in Heaven, Santa's Boondock, Clark's Cheer Works, Carols & Barrels (host page no longer mentions it), Saint Nicky's
+
+Games next 48h: Liverpool v Porto and Arsenal v Real Madrid 2 PM CT (Paramount+), Vikings at Patriots 7:15 PM CT (Prime Video), Predators at Canucks 8 PM CT (The Spot): unchanged.
+
+Bars:
+- Marble Fox: added Thu Ballad Bingo 7 PM; trivia source → https://www.nerdytalktrivia.com/locations/ (trivia host)
+- Harding House: trivia source → https://www.nerdytalktrivia.com/locations/ (trivia host)
+- Xul Beer (Nations): trivia source → https://xulbeer.com/events/
+- Still unconfirmed: East Nashville Beer Works trivia, Golden Sound, Live Oak (6), Losers, Santa's Pub (2), Sidecar (6), Sonny's (7), The 5 Spot, Lipstick Lounge (6), The Pharmacy, Game Terminal (3), Jackalope trivia, Ms. Kelli's (3), Never Never, Embers (2), Aladdin's (2), Treehouse, Crazy Gnome (2), Wild Beaver (4), Broadcast Brewing trivia
