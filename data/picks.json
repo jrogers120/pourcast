@@ -1,21 +1,4 @@
 {
-  "2026-11-24": {
-    "good": "Dancing with the Stars",
-    "goodWhy": "Finale forecast: Mirrorball showers and a perfect 10.",
-    "goodTime": "19:00",
-    "goodTv": "ABC",
-    "bad": "Celtics at Wizards",
-    "badWhy": "Line: Celtics -10. Green nor'easter swamps Capital One.",
-    "badTime": "19:00",
-    "badTv": "Peacock",
-    "drink": {
-      "name": "Apple Ember",
-      "barId": "commons-club",
-      "desc": "Walnut-infused rum, apple brandy, cinnamon apple, lemon and bitters",
-      "source": "https://virginhotels.com/Nashville/dine-and-drink/the-commons-club",
-      "verified": "2026-11-24"
-    }
-  },
   "2026-11-25": {
     "good": "Nets at Bucks",
     "goodWhy": "Line: Bucks -1.5. Lake Michigan squall stalls over Fiserv.",
@@ -211,6 +194,21 @@
       "desc": "Camarena blanco tequila, grapefruit soda, lime, vanilla, Tajín rim",
       "source": "https://listeningroomcafe.com/nashville-menu",
       "verified": "2026-12-08"
+    }
+  },
+  "2026-12-09": {
+    "good": "Kennesaw State at Georgia State",
+    "goodWhy": "Line: Kennesaw St -1.5. Owl-night storm stalls in Atlanta.",
+    "goodTime": "18:00",
+    "bad": "Arkansas-Pine Bluff at Murray State",
+    "badWhy": "Line: Murray St -45.5. Racer-fast flood warning at CFSB.",
+    "badTime": "19:00",
+    "drink": {
+      "name": "Flowering Torch",
+      "barId": "lockeland-table",
+      "desc": "Reposado tequila, Montenegro amaro, apple cider and maple",
+      "source": "https://www.lockelandtable.com/drinks",
+      "verified": "2026-12-09"
     }
   }
 }

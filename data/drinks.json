@@ -226,5 +226,11 @@
   "barId": "listening-room-cafe",
   "desc": "Camarena blanco tequila, grapefruit soda, lime, vanilla, Tajín rim",
   "source": "https://listeningroomcafe.com/nashville-menu"
+ },
+ {
+  "name": "Flowering Torch",
+  "barId": "lockeland-table",
+  "desc": "Reposado tequila, Montenegro amaro, apple cider and maple",
+  "source": "https://www.lockelandtable.com/drinks"
  }
 ]
