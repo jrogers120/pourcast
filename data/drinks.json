@@ -232,5 +232,11 @@
   "barId": "lockeland-table",
   "desc": "Reposado tequila, Montenegro amaro, apple cider and maple",
   "source": "https://www.lockelandtable.com/drinks"
+ },
+ {
+  "name": "El Padrino",
+  "barId": "pearl-diver",
+  "desc": "Blanco tequila, cucumber, serrano chili, agave, lime and black salt",
+  "source": "https://pearldivernashville.com/nashville-east-nashville-pearl-diver-drink-menu"
  }
 ]

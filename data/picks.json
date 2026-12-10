@@ -1,17 +1,4 @@
 {
-  "2026-11-25": {
-    "good": "Nets at Bucks",
-    "goodWhy": "Line: Bucks -1.5. Lake Michigan squall stalls over Fiserv.",
-    "goodTime": "19:00",
-    "goodTv": "Bucks+ / YES",
-    "drink": {
-      "name": "Southern Peach",
-      "barId": "the-stillery-midtown",
-      "desc": "Dixie moonshine, peach liqueur, sweet tea and sour",
-      "source": "https://www.thestillery.com/menu/midtown-nashville/",
-      "verified": "2026-11-25"
-    }
-  },
   "2026-11-26": {
     "good": "Bears at Lions",
     "goodWhy": "Line: Bears -2.5. Windy City front stalls over Ford Field.",
@@ -209,6 +196,18 @@
       "desc": "Reposado tequila, Montenegro amaro, apple cider and maple",
       "source": "https://www.lockelandtable.com/drinks",
       "verified": "2026-12-09"
+    }
+  },
+  "2026-12-10": {
+    "good": "Vikings at Patriots",
+    "goodWhy": "Line: Vikings -4.5. Nor'easter meets a Minnesota clipper.",
+    "goodTv": "Prime Video",
+    "drink": {
+      "name": "El Padrino",
+      "barId": "pearl-diver",
+      "desc": "Blanco tequila, cucumber, serrano chili, agave, lime and black salt",
+      "source": "https://pearldivernashville.com/nashville-east-nashville-pearl-diver-drink-menu",
+      "verified": "2026-12-10"
     }
   }
 }
