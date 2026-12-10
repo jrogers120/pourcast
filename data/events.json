@@ -345,7 +345,7 @@
   "barId": "tin-roof",
   "weekly": true,
   "source": "https://theoriginaltinroof.com/food-drinks/",
-  "verified": "2026-12-08"
+  "verified": "2026-12-10"
  },
  {
   "id": "hh-tin-roof-1",
@@ -360,7 +360,7 @@
   "barId": "tin-roof",
   "weekly": true,
   "source": "https://theoriginaltinroof.com/food-drinks/",
-  "verified": "2026-12-08"
+  "verified": "2026-12-10"
  },
  {
   "id": "hh-tin-roof-2",
@@ -375,7 +375,7 @@
   "barId": "tin-roof",
   "weekly": true,
   "source": "https://theoriginaltinroof.com/food-drinks/",
-  "verified": "2026-12-08"
+  "verified": "2026-12-10"
  },
  {
   "id": "hh-tin-roof-3",
@@ -390,7 +390,7 @@
   "barId": "tin-roof",
   "weekly": true,
   "source": "https://theoriginaltinroof.com/food-drinks/",
-  "verified": "2026-12-08"
+  "verified": "2026-12-10"
  },
  {
   "id": "hh-tin-roof-4",
@@ -404,7 +404,7 @@
   "barId": "tin-roof",
   "weekly": true,
   "source": "https://theoriginaltinroof.com/featured-event/cup-night-2-4-1-thursdays/",
-  "verified": "2026-12-08"
+  "verified": "2026-12-10"
  },
  {
   "id": "hh-tin-roof-5",
@@ -418,7 +418,7 @@
   "barId": "tin-roof",
   "weekly": true,
   "source": "https://theoriginaltinroof.com/food-drinks/",
-  "verified": "2026-12-08"
+  "verified": "2026-12-10"
  },
  {
   "id": "w-tin-roof-6",
@@ -431,7 +431,7 @@
   "barId": "tin-roof",
   "weekly": true,
   "source": "https://theoriginaltinroof.com/food-drinks/",
-  "verified": "2026-12-08"
+  "verified": "2026-12-10"
  },
  {
   "id": "hh2-game-terminal-0",
@@ -773,10 +773,10 @@
   ],
   "time": "11:00",
   "title": "Happy hour (11 AM–7 PM)",
-  "deals": "$1 off wells, painkillers, mimosas, wine, domestic cans & drafts; weekdays 2–6 PM 30% off apps",
+  "deals": "$1 off wells, painkillers, blood orange mimosas, wine, domestic cans & drafts; weekdays 2–6 PM 30% off apps",
   "type": "happy",
   "source": "https://sliderhousensh.com/",
-  "verified": "2026-12-05"
+  "verified": "2026-12-10"
  },
  {
   "id": "hh2-five-points-pizza-east-0",
@@ -1388,7 +1388,7 @@
   "deals": "$5 domestic beer, $5 wine, $7 house margaritas, $7 Holler & Swaller hard tea, half-off loaded fries",
   "type": "happy",
   "source": "https://www.odiesbar.com/happy-hour",
-  "verified": "2026-12-08"
+  "verified": "2026-12-10"
  },
  {
   "id": "hh2-happy-does-0",
@@ -2460,8 +2460,9 @@
    2
   ],
   "time": "19:00",
-  "source": "https://nashvilleguru.com/32450/trivia-nights-nashville",
-  "id": "w2-edleys-east-0"
+  "source": "https://www.nerdytalktrivia.com/locations/",
+  "id": "w2-edleys-east-0",
+  "verified": "2026-12-10"
  },
  {
   "barId": "the-pharmacy-burger-parlor-beer-garden",
@@ -2538,8 +2539,9 @@
    3
   ],
   "time": "19:00",
-  "source": "https://nashvilleguru.com/32450/trivia-nights-nashville",
-  "id": "w2-boombozz-0"
+  "source": "https://www.nerdytalktrivia.com/locations/",
+  "id": "w2-boombozz-0",
+  "verified": "2026-12-10"
  },
  {
   "barId": "streetcar-nations",
@@ -3825,7 +3827,7 @@
   "time": "14:00",
   "deals": "2-for-1 beers & well drinks",
   "source": "https://www.driftersnashville.com/",
-  "verified": "2026-12-05"
+  "verified": "2026-12-10"
  },
  {
   "id": "hh4-drifters-1",
@@ -3840,7 +3842,7 @@
   "deals": "2-for-1 beers all day",
   "timeLabel": "All day",
   "source": "https://www.driftersnashville.com/",
-  "verified": "2026-12-05"
+  "verified": "2026-12-10"
  },
  {
   "id": "hh4-drifters-2",
@@ -3855,7 +3857,7 @@
   "deals": "2-for-1 beers all day",
   "timeLabel": "All day",
   "source": "https://www.driftersnashville.com/",
-  "verified": "2026-12-05"
+  "verified": "2026-12-10"
  },
  {
   "id": "hh4-green-light-0",
@@ -4041,8 +4043,8 @@
   ],
   "time": "16:00",
   "deals": "$5 drafts, $6 house wine, $8 wells; $5–$10 bites",
-  "source": "https://www.ihg.com/holidayinn/hotels/us/en/nashville/bnavb/hoteldetail/dining",
-  "verified": "2026-12-08"
+  "source": "https://ihg.com/holidayinn/hotels/us/en/nashville/bnavb/hoteldetail/dining",
+  "verified": "2026-12-10"
  },
  {
   "id": "hh4-loves-alibi-0",
@@ -4154,7 +4156,7 @@
   "time": "17:00",
   "deals": "Daily happy hour; free pool during happy hour",
   "source": "https://www.lowbarnashville.com/",
-  "verified": "2026-12-05"
+  "verified": "2026-12-10"
  },
  {
   "id": "hh4-monday-night-brewing-germantown-0",
@@ -5050,7 +5052,7 @@
   "deals": "Friday power hour (deals not listed on the bar page)",
   "source": "https://www.odiesbar.com/happy-hour",
   "weekly": true,
-  "verified": "2026-12-08"
+  "verified": "2026-12-10"
  },
  {
   "id": "wk-slider-house-0",
@@ -5068,7 +5070,7 @@
   "deals": "1 slider & side $10.99; 2 sliders & side $15.99",
   "source": "https://sliderhousensh.com/",
   "weekly": true,
-  "verified": "2026-12-05"
+  "verified": "2026-12-10"
  },
  {
   "id": "wk-tin-roof-0",
@@ -5083,7 +5085,7 @@
   "deals": "No cover, 21+",
   "source": "https://theoriginaltinroof.com/featured-event/cup-night-2-4-1-thursdays/",
   "weekly": true,
-  "verified": "2026-12-08"
+  "verified": "2026-12-10"
  },
  {
   "id": "hh4-rudy-s-jazz-room-0",

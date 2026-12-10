@@ -466,3 +466,21 @@ Bars:
 - Harding House: trivia source → https://www.nerdytalktrivia.com/locations/ (trivia host)
 - Xul Beer (Nations): trivia source → https://xulbeer.com/events/
 - Still unconfirmed: East Nashville Beer Works trivia, Golden Sound, Live Oak (6), Losers, Santa's Pub (2), Sidecar (6), Sonny's (7), The 5 Spot, Lipstick Lounge (6), The Pharmacy, Game Terminal (3), Jackalope trivia, Ms. Kelli's (3), Never Never, Embers (2), Aladdin's (2), Treehouse, Crazy Gnome (2), Wild Beaver (4), Broadcast Brewing trivia
+
+## 2026-12-10 (Morning check)
+
+Note: pourcastapp.com and many bar/host sites (The Local, Monday Night, 51 North, Brewhouse West, Golden Sound, Live Oak, BoomBozz, Corner Pub, Edley's, Geist, Honky Tonk Hideaway, Hyatt) could not be fetched this run; those were left as is.
+
+Pop-ups:
+- New: A Jackalope Christmas Pop-Up (Jackalope Brewing, Wedgewood-Houston), Nov 23–Dec 30 (https://www.visitmusiccity.com/media/press-release/2026/jackalope-brewing-company-decks-halls-a-jackalope-christmas-pop-and)
+- Grand & Gilded: notes add "Christmas blues Fridays 8 PM–midnight" (visitmusiccity listing)
+- Re-confirmed: Whiskey Wonderland, Santa Baby, Santa's Backroom, Elf'd Up, Snow Globe Bungalow, Pushing Poinsettias, Alpine Village, Life at the Lodge, Elevate Lodge, Disco at the Summit, Alpine House, Bavarian Winter Wonderland
+- Not confirmed (left as is): Geist, Christmas in Heaven, Honky Tonk Hideaway, Santa's Boondock, Clark's Cheer Works, Curling Over Broadway, Carols & Barrels, Saint Nicky's
+
+Games next 48h: Vikings at Patriots 7:15 PM CT (Prime Video), Predators at Canucks 8 PM CT (The Spot): unchanged. No Preds or Premier League games Fri Dec 11.
+
+Bars:
+- BoomBozz, Edley's East: trivia source → https://www.nerdytalktrivia.com/locations/ (trivia host)
+- Slider House: happy hour "mimosas" → "blood orange mimosas" (https://sliderhousensh.com/)
+- Confirmed on bar's own site: Drifters (3), Odie's (2), Slider House (2), Tin Roof (8), Lowbar happy hour, Commodore happy hour
+- Still unconfirmed: Corner Pub Wing Wednesday, Double Dogs (2), Drifters trivia, Odie's writers round, Slider House trivia, Sports & Social happy hour, Tin Roof Buscall round, Lowbar (2), Monday Night (8), 51 North (7), Xul East trivia, Brewhouse West (4), TNTs karaoke, The Basement New Faces, The Local (14), Commodore songwriter nights (2), East Nashville Beer Works trivia, Golden Sound, Live Oak (6), Losers
