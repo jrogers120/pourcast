@@ -1,17 +1,4 @@
 {
-  "2026-11-26": {
-    "good": "Bears at Lions",
-    "goodWhy": "Line: Bears -2.5. Windy City front stalls over Ford Field.",
-    "goodTime": "12:00",
-    "goodTv": "CBS",
-    "drink": {
-      "name": "Club Aqua",
-      "barId": "marsh-house",
-      "desc": "Blanco tequila, Strega, raspberry, lemon, grapefruit and absinthe",
-      "source": "https://qedhg-marshhouse.squarespace.com/drink",
-      "verified": "2026-11-26"
-    }
-  },
   "2026-11-27": {
     "good": "Tulsa at UTSA",
     "goodWhy": "Line: Tulsa -1.5. Two fronts collide over the Alamodome.",
@@ -209,5 +196,11 @@
       "source": "https://pearldivernashville.com/nashville-east-nashville-pearl-diver-drink-menu",
       "verified": "2026-12-10"
     }
+  },
+  "2026-12-11": {
+    "good": "Mercer at Montana State",
+    "goodWhy": "Line: Montana St -12.5. Bear front meets a Bozeman blizzard.",
+    "goodTime": "20:00",
+    "goodTv": "ESPN"
   }
 }
