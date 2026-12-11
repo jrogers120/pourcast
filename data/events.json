@@ -83,8 +83,9 @@
    1
   ],
   "time": "19:00",
-  "source": "https://www.eventbrite.cl/d/tn--franklin/trivia/",
-  "id": "w-sonny-s-patio-pub-refuge-6"
+  "source": "https://www.sonnysnashville.com/",
+  "id": "w-sonny-s-patio-pub-refuge-6",
+  "verified": "2026-12-11"
  },
  {
   "barId": "sonny-s-patio-pub-refuge",
@@ -176,7 +177,7 @@
   "time": "15:00",
   "deals": "Happy hour specials (bar lists no prices)",
   "source": "https://foggstreet.squarespace.com/",
-  "verified": "2026-11-06"
+  "verified": "2026-12-11"
  },
  {
   "id": "hh-nobles-0",
@@ -438,7 +439,6 @@
   "barId": "game-terminal",
   "weekly": true,
   "days": [
-   1,
    2,
    3,
    4,
@@ -448,8 +448,8 @@
   "title": "Happy hour (4–7 PM)",
   "deals": "$4–$5 drafts, $8 canned beer, $9–$11 cocktails, $3 Jell-O shots",
   "type": "happy",
-  "source": "https://game-terminal.squarespace.com/blog-page/game-terminal-your-nashville-arcade-bar",
-  "verified": "2026-12-06"
+  "source": "https://gameterminal.com/nashvilles-best-arcade-for-adults/",
+  "verified": "2026-12-11"
  },
  {
   "id": "hh2-bottle-cap-0",
@@ -652,7 +652,7 @@
   "deals": "$5 pints from a featured brewery",
   "type": "happy",
   "source": "https://www.hopscrafts.com/specials",
-  "verified": "2026-11-06"
+  "verified": "2026-12-11"
  },
  {
   "id": "hh2-hops-and-crafts-1",
@@ -666,7 +666,7 @@
   "deals": "$6 well shots",
   "type": "happy",
   "source": "https://www.hopscrafts.com/specials",
-  "verified": "2026-11-06"
+  "verified": "2026-12-11"
  },
  {
   "id": "hh2-hops-and-crafts-2",
@@ -680,7 +680,7 @@
   "deals": "$5 select pints until the keg kicks",
   "type": "happy",
   "source": "https://www.hopscrafts.com/specials",
-  "verified": "2026-11-06"
+  "verified": "2026-12-11"
  },
  {
   "id": "hh2-hops-and-crafts-3",
@@ -694,7 +694,7 @@
   "deals": "$9 specialty cocktails, half-off pub grub",
   "type": "happy",
   "source": "https://www.hopscrafts.com/specials",
-  "verified": "2026-11-06"
+  "verified": "2026-12-11"
  },
  {
   "id": "hh2-hops-and-crafts-4",
@@ -709,7 +709,7 @@
   "deals": "$5 wine, $5 cider",
   "type": "happy",
   "source": "https://www.hopscrafts.com/specials",
-  "verified": "2026-11-06"
+  "verified": "2026-12-11"
  },
  {
   "id": "hh2-ottos-bar-0",
@@ -794,7 +794,7 @@
   "deals": "Any slice + any draft $8, or cheese/pepperoni slice + High Life or PBR $5",
   "type": "happy",
   "source": "https://fivepointspizza.com/east-nashville/",
-  "verified": "2026-11-06"
+  "verified": "2026-12-11"
  },
  {
   "id": "hh2-aladdins-0",
@@ -976,7 +976,7 @@
   "deals": "$8–$10 cocktails, $6 wine, $25 bottles, $5 drafts & bottled beer, discounted bites",
   "type": "happy",
   "source": "https://pinewoodsocial.com/pages/social-hour",
-  "verified": "2026-11-06"
+  "verified": "2026-12-11"
  },
  {
   "id": "hh2-pucketts-downtown-0",
@@ -1011,8 +1011,8 @@
   "title": "Happy hour (3–6 PM)",
   "deals": "$6 Sonny's selects, $5 drafts, $4 wine, $5 food",
   "type": "happy",
-  "source": "https://www.sonnysnashville.com/drinks-1-1",
-  "verified": "2026-12-04"
+  "source": "https://www.sonnysnashville.com/drinks",
+  "verified": "2026-12-11"
  },
  {
   "id": "hh2-sonny-s-patio-pub-refuge-1",
@@ -2344,8 +2344,9 @@
    2
   ],
   "time": "19:00",
-  "source": "https://nashvilleguru.com/32450/trivia-nights-nashville",
-  "id": "w2-game-terminal-0"
+  "source": "https://www.nerdytalktrivia.com/locations/",
+  "id": "w2-game-terminal-0",
+  "verified": "2026-12-11"
  },
  {
   "barId": "ml-rose-melrose",
@@ -2473,8 +2474,9 @@
    2
   ],
   "time": "19:00",
-  "source": "https://nashvilleguru.com/32450/trivia-nights-nashville",
-  "id": "w2-the-pharmacy-burger-parlor-beer-garden-0"
+  "source": "https://www.nerdytalktrivia.com/locations/",
+  "id": "w2-the-pharmacy-burger-parlor-beer-garden-0",
+  "verified": "2026-12-11"
  },
  {
   "barId": "von-elrod-s-beer-hall-kitchen",
@@ -2589,9 +2591,9 @@
    4
   ],
   "time": "19:00",
-  "source": "https://www.cgbrewing.com/event-details/nerdy-talk-trivia-2026-11-12-19-00",
+  "source": "https://www.nerdytalktrivia.com/locations/",
   "id": "w2-crazy-gnome-0",
-  "verified": "2026-12-04"
+  "verified": "2026-12-11"
  },
  {
   "barId": "big-machine-distillery",
@@ -4672,7 +4674,8 @@
   "deals": "OLSC Nashville (Liverpool supporters club) watch party",
   "source": "LFC Nashville (OLSC Nashville) Instagram post, sent by Pourcast 2026-12-01",
   "verified": "2026-12-01",
-  "team": "Liverpool"
+  "team": "Liverpool",
+  "tv": "USA Network"
  },
  {
   "id": "s-lfc-2026-12-16-beyond-the-edge",
@@ -6554,7 +6557,8 @@
   "team": "Chelsea",
   "weekly": false,
   "date": "2026-12-12",
-  "time": "11:30"
+  "time": "11:30",
+  "tv": "NBC, Peacock"
  },
  {
   "id": "g-2026-12-14-nobles-s0",
@@ -6605,5 +6609,46 @@
   "time": "18:00",
   "timeLabel": "Doors 6 PM, show 8 PM",
   "source": "https://www.instagram.com/odiesbar/"
+ },
+ {
+  "id": "hh4-sonny-s-patio-pub-refuge-0",
+  "barId": "sonny-s-patio-pub-refuge",
+  "type": "happy",
+  "title": "Nacho Average Monday (all day)",
+  "weekly": true,
+  "days": [
+   1
+  ],
+  "time": "11:00",
+  "timeLabel": "All day",
+  "deals": "$5 mini nachos, $5 classic margaritas, $5 Buena Cerveza drafts, $4 tequila shots",
+  "source": "https://www.sonnysnashville.com/",
+  "verified": "2026-12-11"
+ },
+ {
+  "id": "wk-game-terminal-1",
+  "barId": "game-terminal",
+  "type": "special",
+  "title": "Ballad Bingo",
+  "weekly": true,
+  "days": [
+   3
+  ],
+  "time": "19:00",
+  "source": "https://www.nerdytalktrivia.com/locations/",
+  "verified": "2026-12-11"
+ },
+ {
+  "id": "wk-game-terminal-2",
+  "barId": "game-terminal",
+  "type": "special",
+  "title": "Bingo",
+  "weekly": true,
+  "days": [
+   4
+  ],
+  "time": "19:00",
+  "source": "https://www.nerdytalktrivia.com/locations/",
+  "verified": "2026-12-11"
  }
 ]

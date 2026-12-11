@@ -484,3 +484,33 @@ Bars:
 - Slider House: happy hour "mimosas" → "blood orange mimosas" (https://sliderhousensh.com/)
 - Confirmed on bar's own site: Drifters (3), Odie's (2), Slider House (2), Tin Roof (8), Lowbar happy hour, Commodore happy hour
 - Still unconfirmed: Corner Pub Wing Wednesday, Double Dogs (2), Drifters trivia, Odie's writers round, Slider House trivia, Sports & Social happy hour, Tin Roof Buscall round, Lowbar (2), Monday Night (8), 51 North (7), Xul East trivia, Brewhouse West (4), TNTs karaoke, The Basement New Faces, The Local (14), Commodore songwriter nights (2), East Nashville Beer Works trivia, Golden Sound, Live Oak (6), Losers
+
+## 2026-12-11 (Morning check)
+
+Note: pourcastapp.com and many bar/host sites (Sidecar, Lipstick Lounge, Noble's, Embers, Treehouse, Ms. Kelli's, Broadcast, Nicky's, East Nashville Beer Works, Top Note) could not be fetched this run; those were left as is.
+
+Pop-ups:
+- Whiskey Wonderland: notes drop "$25 per person" (not on any official page)
+- Geist: notes drop "All ages" (not stated by host); source → https://www.geistnashville.com/
+- Santa's Backroom: notes "Open Wed–Sun; reservations and walk-ins" → "Reservations and walk-ins" (host's own pages conflict on days); source → https://goodnightnashville.com/santas-backroom/
+- Elf'd Up: notes → regular pop-up (book a table, closed Christmas Day) plus 21+ After Dark nights Dec 11, 12, 18, 19; source → https://virginhotels.com/nashville/eat-drink/the-pool-club
+- Honky Tonk Hideaway: notes add daily 4–10 PM
+- Alpine Village: weekend hours "from noon Fri–Sun" → "weekend hours vary" (host page conflicts)
+- Life at the Lodge: notes "All ages, walk-in" (guide-sourced) → "At Union Station Hotel"; source → https://www.unionstationhotelnashville.com/happening/life-at-the-lodge-holiday-pop-up-experience/
+- A Jackalope Christmas Pop-Up: closed dates → Dec 11 and 31 (press release)
+- Alpine House: hours → Sun–Thu 5 PM–midnight, Fri–Sat 5 PM–1 AM; source → https://www.leloupnashville.com/
+- Bavarian Winter Wonderland: kids note → "kids 10 and under curl free with a paying adult"
+- Re-confirmed: Santa Baby, Snow Globe Bungalow, Pushing Poinsettias, Grand & Gilded, Elevate Lodge, Disco at the Summit, Curling Over Broadway
+- Not confirmed (left as is): Christmas in Heaven, Santa's Boondock, Clark's Cheer Works, Carols & Barrels (host page no longer mentions it), Saint Nicky's
+
+Games next 48h:
+- Chelsea at Manchester City (Sat 11:30 AM CT): TV none → NBC, Peacock (mancity.com, chelseafc.com, NBC)
+- Liverpool vs. Leeds watch party (Live Oak, Sat 9 AM CT): TV → USA Network (liverpoolfc.com, NBC)
+- Predators at Kraken 9 PM CT and UFC 335 8 PM CT (Paramount+): unchanged
+
+Bars:
+- Game Terminal: happy hour days Mon–Fri → Tue–Fri (bar closed Mondays; https://gameterminal.com/nashvilles-best-arcade-for-adults/); trivia source → nerdytalktrivia.com; added Wed Ballad Bingo 7 PM and Thu Bingo 7 PM (https://www.nerdytalktrivia.com/locations/)
+- Sonny's: added Nacho Average Monday (all day) (https://www.sonnysnashville.com/); trivia source → sonnysnashville.com; happy hour source → https://www.sonnysnashville.com/drinks
+- The Pharmacy, Crazy Gnome: trivia source → https://www.nerdytalktrivia.com/locations/
+- Confirmed on bar's own site: Fogg Street, Hops & Crafts (5), Five Points Pizza East, Pinewood Social (days/time; prices only in image)
+- Still unconfirmed: Santa's Pub (2), The 5 Spot, Never Never, Game Terminal karaoke, Wild Beaver (4), Ms. Kelli's (3), Sidecar (6), Lipstick Lounge (6), Embers (2), Treehouse, Jackalope trivia, Noble's (6), Sonny's (5), Aladdin's (2), Crazy Gnome happy hour, Broadcast trivia, Lakeside Lounge
