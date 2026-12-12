@@ -346,7 +346,7 @@
   "barId": "tin-roof",
   "weekly": true,
   "source": "https://theoriginaltinroof.com/food-drinks/",
-  "verified": "2026-12-10"
+  "verified": "2026-12-12"
  },
  {
   "id": "hh-tin-roof-1",
@@ -361,7 +361,7 @@
   "barId": "tin-roof",
   "weekly": true,
   "source": "https://theoriginaltinroof.com/food-drinks/",
-  "verified": "2026-12-10"
+  "verified": "2026-12-12"
  },
  {
   "id": "hh-tin-roof-2",
@@ -376,7 +376,7 @@
   "barId": "tin-roof",
   "weekly": true,
   "source": "https://theoriginaltinroof.com/food-drinks/",
-  "verified": "2026-12-10"
+  "verified": "2026-12-12"
  },
  {
   "id": "hh-tin-roof-3",
@@ -391,7 +391,7 @@
   "barId": "tin-roof",
   "weekly": true,
   "source": "https://theoriginaltinroof.com/food-drinks/",
-  "verified": "2026-12-10"
+  "verified": "2026-12-12"
  },
  {
   "id": "hh-tin-roof-4",
@@ -405,7 +405,7 @@
   "barId": "tin-roof",
   "weekly": true,
   "source": "https://theoriginaltinroof.com/featured-event/cup-night-2-4-1-thursdays/",
-  "verified": "2026-12-10"
+  "verified": "2026-12-12"
  },
  {
   "id": "hh-tin-roof-5",
@@ -419,7 +419,7 @@
   "barId": "tin-roof",
   "weekly": true,
   "source": "https://theoriginaltinroof.com/food-drinks/",
-  "verified": "2026-12-10"
+  "verified": "2026-12-12"
  },
  {
   "id": "w-tin-roof-6",
@@ -432,7 +432,7 @@
   "barId": "tin-roof",
   "weekly": true,
   "source": "https://theoriginaltinroof.com/food-drinks/",
-  "verified": "2026-12-10"
+  "verified": "2026-12-12"
  },
  {
   "id": "hh2-game-terminal-0",
@@ -776,7 +776,7 @@
   "deals": "$1 off wells, painkillers, blood orange mimosas, wine, domestic cans & drafts; weekdays 2–6 PM 30% off apps",
   "type": "happy",
   "source": "https://sliderhousensh.com/",
-  "verified": "2026-12-10"
+  "verified": "2026-12-12"
  },
  {
   "id": "hh2-five-points-pizza-east-0",
@@ -1164,7 +1164,7 @@
   "deals": "$2 off wine, wells & drafts",
   "type": "happy",
   "source": "https://www.sidecarbarnash.com/drinks",
-  "verified": "2026-12-04"
+  "verified": "2026-12-12"
  },
  {
   "id": "hh2-sidecar-bar-1",
@@ -1388,7 +1388,7 @@
   "deals": "$5 domestic beer, $5 wine, $7 house margaritas, $7 Holler & Swaller hard tea, half-off loaded fries",
   "type": "happy",
   "source": "https://www.odiesbar.com/happy-hour",
-  "verified": "2026-12-10"
+  "verified": "2026-12-12"
  },
  {
   "id": "hh2-happy-does-0",
@@ -2670,8 +2670,9 @@
    1
   ],
   "time": "19:00",
-  "source": "https://nashvilleguru.com/32450/trivia-nights-nashville",
-  "id": "w2-monday-night-brewing-germantown-0"
+  "source": "https://www.nerdytalktrivia.com/locations/",
+  "id": "w2-monday-night-brewing-germantown-0",
+  "verified": "2026-12-12"
  },
  {
   "barId": "xul-beer",
@@ -2695,8 +2696,9 @@
    2
   ],
   "time": "19:00",
-  "source": "https://nashvilleguru.com/32450/trivia-nights-nashville",
-  "id": "w2-lowbar-0"
+  "source": "https://www.nerdytalktrivia.com/locations/",
+  "id": "w2-lowbar-0",
+  "verified": "2026-12-12"
  },
  {
   "barId": "jackalope-brewing-wedgewood-houston",
@@ -2722,18 +2724,6 @@
   "source": "https://www.nerdytalktrivia.com/locations/",
   "id": "w2-marble-fox-brewing-0",
   "verified": "2026-12-09"
- },
- {
-  "barId": "51-north-taproom",
-  "type": "trivia",
-  "title": "Geeks Who Drink Trivia",
-  "weekly": true,
-  "days": [
-   3
-  ],
-  "time": "19:00",
-  "source": "https://nashvilleguru.com/32450/trivia-nights-nashville",
-  "id": "w2-51-north-taproom-0"
  },
  {
   "barId": "broadcast-brewing",
@@ -2769,8 +2759,9 @@
    4
   ],
   "time": "19:00",
-  "source": "https://nashvilleguru.com/32450/trivia-nights-nashville",
-  "id": "w2-southern-grist-brewing-0"
+  "source": "https://www.nerdytalktrivia.com/locations/",
+  "id": "w2-southern-grist-brewing-0",
+  "verified": "2026-12-12"
  },
  {
   "barId": "harding-house-brewing",
@@ -3103,13 +3094,14 @@
   "id": "w3-the-basement-0",
   "barId": "the-basement",
   "type": "music",
-  "title": "New Faces Night showcase (doors 7 PM)",
+  "title": "New Faces Night showcase (doors 6:30 PM, show 7 PM)",
   "weekly": true,
   "days": [
    2
   ],
   "time": "19:00",
-  "source": "https://songkick.com/concerts/42967784-new-faces-night-at-basement"
+  "source": "https://www.thebasementnashville.com/basement",
+  "verified": "2026-12-12"
  },
  {
   "id": "w3-the-local-0",
@@ -3122,7 +3114,7 @@
   ],
   "time": "19:00",
   "source": "https://localnash.com/calendar/",
-  "verified": "2026-12-08"
+  "verified": "2026-12-12"
  },
  {
   "id": "w3-the-local-1",
@@ -3135,7 +3127,7 @@
   ],
   "time": "18:00",
   "source": "https://localnash.com/calendar/",
-  "verified": "2026-12-08"
+  "verified": "2026-12-12"
  },
  {
   "id": "w3-teddys-0",
@@ -3240,32 +3232,6 @@
   "source": "https://www.upstarmusiconline.com/post/get-to-know-the-writers-rounds-and-full-band-showcases-around-nashville",
   "timeLabel": "Evening, time TBA",
   "id": "w4-sonny-s-patio-pub-refuge-0"
- },
- {
-  "barId": "the-local",
-  "type": "music",
-  "title": "Porchlight Pickers",
-  "weekly": true,
-  "days": [
-   2
-  ],
-  "time": "18:00",
-  "source": "https://localnash.com/",
-  "id": "w4-the-local-0",
-  "verified": "2026-12-02"
- },
- {
-  "barId": "the-local",
-  "type": "music",
-  "title": "Outside the Round",
-  "weekly": true,
-  "days": [
-   2
-  ],
-  "time": "18:00",
-  "source": "https://ma.to/event/outside-the-round-nashville-04-aug-2026",
-  "timeLabel": "6 or 7 PM (check with the bar)",
-  "id": "w4-the-local-1"
  },
  {
   "barId": "odies",
@@ -3623,7 +3589,7 @@
   "title": "Happy hour (3–6 PM)",
   "deals": "$2 off drafts, house wine & wells; $3 domestics; $7 smashburgers",
   "source": "https://51northtaproom.com/specials",
-  "verified": "2026-12-08"
+  "verified": "2026-12-12"
  },
  {
   "id": "hh4-51-north-taproom-1",
@@ -3638,7 +3604,7 @@
   "title": "Weekend happy hour",
   "deals": "$2 off drafts, house wine & wells, $3 domestics all day; Sun $5 mimosas & $7 Bloody Marys",
   "source": "https://51northtaproom.com/specials",
-  "verified": "2026-12-08",
+  "verified": "2026-12-12",
   "timeLabel": "All day"
  },
  {
@@ -3653,7 +3619,7 @@
   "title": "Half-price Monday",
   "deals": "Half-price drafts, wine & wells",
   "source": "https://51northtaproom.com/specials",
-  "verified": "2026-12-08",
+  "verified": "2026-12-12",
   "timeLabel": "All day"
  },
  {
@@ -3668,7 +3634,7 @@
   "title": "Taco Tuesday",
   "deals": "$2 off all tacos, $5 margaritas",
   "source": "https://51northtaproom.com/specials",
-  "verified": "2026-12-08",
+  "verified": "2026-12-12",
   "timeLabel": "All day"
  },
  {
@@ -3683,7 +3649,7 @@
   "title": "Mule Wednesday",
   "deals": "$5 mules",
   "source": "https://51northtaproom.com/specials",
-  "verified": "2026-12-08",
+  "verified": "2026-12-12",
   "timeLabel": "All day"
  },
  {
@@ -3698,7 +3664,7 @@
   "title": "Thirsty Thursday",
   "deals": "$2 off local beer, $10 off wine bottles",
   "source": "https://51northtaproom.com/specials",
-  "verified": "2026-12-08",
+  "verified": "2026-12-12",
   "timeLabel": "All day"
  },
  {
@@ -3737,7 +3703,7 @@
   "title": "Weekday beer deal",
   "deals": "$2 off all beer",
   "source": "https://brewhousenashville.com/brewhouse-west-nashville-tn/",
-  "verified": "2026-12-08",
+  "verified": "2026-12-12",
   "timeLabel": "All day"
  },
  {
@@ -3756,7 +3722,7 @@
   "title": "Late-night half-price beer (10 PM–close)",
   "deals": "Half-price all beer",
   "source": "https://brewhousenashville.com/brewhouse-west-nashville-tn/",
-  "verified": "2026-12-08"
+  "verified": "2026-12-12"
  },
  {
   "id": "hh4-brewhouse-west-2",
@@ -3771,7 +3737,7 @@
   "title": "Weekend deal",
   "deals": "Half-price all beer, $4 Bloody Marys, $20 mimosa buckets",
   "source": "https://brewhousenashville.com/brewhouse-west-nashville-tn/",
-  "verified": "2026-12-08",
+  "verified": "2026-12-12",
   "timeLabel": "All day"
  },
  {
@@ -3829,7 +3795,7 @@
   "time": "14:00",
   "deals": "2-for-1 beers & well drinks",
   "source": "https://www.driftersnashville.com/",
-  "verified": "2026-12-10"
+  "verified": "2026-12-12"
  },
  {
   "id": "hh4-drifters-1",
@@ -3844,7 +3810,7 @@
   "deals": "2-for-1 beers all day",
   "timeLabel": "All day",
   "source": "https://www.driftersnashville.com/",
-  "verified": "2026-12-10"
+  "verified": "2026-12-12"
  },
  {
   "id": "hh4-drifters-2",
@@ -3859,7 +3825,7 @@
   "deals": "2-for-1 beers all day",
   "timeLabel": "All day",
   "source": "https://www.driftersnashville.com/",
-  "verified": "2026-12-10"
+  "verified": "2026-12-12"
  },
  {
   "id": "hh4-green-light-0",
@@ -4046,7 +4012,7 @@
   "time": "16:00",
   "deals": "$5 drafts, $6 house wine, $8 wells; $5–$10 bites",
   "source": "https://ihg.com/holidayinn/hotels/us/en/nashville/bnavb/hoteldetail/dining",
-  "verified": "2026-12-10"
+  "verified": "2026-12-12"
  },
  {
   "id": "hh4-loves-alibi-0",
@@ -4156,9 +4122,9 @@
    6
   ],
   "time": "17:00",
-  "deals": "Daily happy hour; free pool during happy hour",
+  "deals": "Daily happy hour",
   "source": "https://www.lowbarnashville.com/",
-  "verified": "2026-12-10"
+  "verified": "2026-12-12"
  },
  {
   "id": "hh4-monday-night-brewing-germantown-0",
@@ -4173,7 +4139,7 @@
   "timeLabel": "All day",
   "deals": "$10 classic margaritas; buy any to-go beer, get a pint free",
   "source": "https://mondaynightbrewing.com/location/preservation-co/",
-  "verified": "2026-12-08"
+  "verified": "2026-12-12"
  },
  {
   "id": "hh4-monday-night-brewing-germantown-1",
@@ -4188,7 +4154,7 @@
   "timeLabel": "All day",
   "deals": "2 beers for the price of 1; buy any to-go beer, get a pint free",
   "source": "https://mondaynightbrewing.com/location/preservation-co/",
-  "verified": "2026-12-08"
+  "verified": "2026-12-12"
  },
  {
   "id": "hh4-monday-night-brewing-germantown-2",
@@ -4203,7 +4169,7 @@
   "timeLabel": "All day",
   "deals": "$5 Yacht Waters, $12 Yacht & a Shot; buy any to-go beer, get a pint free",
   "source": "https://mondaynightbrewing.com/location/preservation-co/",
-  "verified": "2026-12-08"
+  "verified": "2026-12-12"
  },
  {
   "id": "hh4-monday-night-brewing-germantown-3",
@@ -4218,7 +4184,7 @@
   "timeLabel": "All day",
   "deals": "$5 Gasoline Dreams; buy any to-go beer, get a pint free",
   "source": "https://mondaynightbrewing.com/location/preservation-co/",
-  "verified": "2026-12-08"
+  "verified": "2026-12-12"
  },
  {
   "id": "hh4-monday-night-brewing-germantown-4",
@@ -4233,7 +4199,7 @@
   "timeLabel": "All day",
   "deals": "$4 404 Lagers",
   "source": "https://mondaynightbrewing.com/location/preservation-co/",
-  "verified": "2026-12-08"
+  "verified": "2026-12-12"
  },
  {
   "id": "hh4-monday-night-brewing-germantown-5",
@@ -4248,7 +4214,7 @@
   "timeLabel": "All day",
   "deals": "$5 Jell-O shots",
   "source": "https://mondaynightbrewing.com/location/preservation-co/",
-  "verified": "2026-12-08"
+  "verified": "2026-12-12"
  },
  {
   "id": "hh4-monday-night-brewing-germantown-6",
@@ -4263,7 +4229,7 @@
   "timeLabel": "All day",
   "deals": "$5 Dr. Robots, $8 Bloody Marys",
   "source": "https://mondaynightbrewing.com/location/preservation-co/",
-  "verified": "2026-12-08"
+  "verified": "2026-12-12"
  },
  {
   "id": "hh4-listening-room-cafe-0",
@@ -4619,7 +4585,7 @@
   "time": "19:00",
   "timeLabel": "7–9 PM",
   "source": "https://51northtaproom.com/events",
-  "verified": "2026-12-08"
+  "verified": "2026-12-12"
  },
  {
   "id": "s-lfc-2026-12-02-beyond-the-edge",
@@ -4703,7 +4669,7 @@
   "time": "18:00",
   "deals": "Live music",
   "source": "https://localnash.com/calendar/",
-  "verified": "2026-12-08"
+  "verified": "2026-12-12"
  },
  {
   "id": "wk-the-local-1",
@@ -4717,7 +4683,7 @@
   "time": "17:00",
   "deals": "Live music",
   "source": "https://localnash.com/calendar/",
-  "verified": "2026-12-08"
+  "verified": "2026-12-12"
  },
  {
   "id": "wk-the-local-2",
@@ -4731,7 +4697,7 @@
   "time": "22:00",
   "deals": "Live music",
   "source": "https://localnash.com/calendar/",
-  "verified": "2026-12-08"
+  "verified": "2026-12-12"
  },
  {
   "id": "wk-the-local-3",
@@ -4747,7 +4713,7 @@
   "time": "22:30",
   "deals": "Live music",
   "source": "https://localnash.com/calendar/",
-  "verified": "2026-12-08"
+  "verified": "2026-12-12"
  },
  {
   "id": "wk-the-local-4",
@@ -4762,7 +4728,7 @@
   "time": "22:30",
   "deals": "Live music",
   "source": "https://localnash.com/calendar/",
-  "verified": "2026-12-08"
+  "verified": "2026-12-12"
  },
  {
   "id": "wk-the-local-5",
@@ -4776,7 +4742,7 @@
   "time": "16:00",
   "deals": "Live music",
   "source": "https://localnash.com/calendar/",
-  "verified": "2026-12-08"
+  "verified": "2026-12-12"
  },
  {
   "id": "wk-the-local-6",
@@ -4790,7 +4756,7 @@
   "time": "13:00",
   "deals": "Live music",
   "source": "https://localnash.com/calendar/",
-  "verified": "2026-12-08"
+  "verified": "2026-12-12"
  },
  {
   "id": "wk-the-local-7",
@@ -4804,7 +4770,7 @@
   "time": "14:00",
   "deals": "Live music",
   "source": "https://localnash.com/calendar/",
-  "verified": "2026-12-08"
+  "verified": "2026-12-12"
  },
  {
   "id": "wk-the-local-8",
@@ -4818,7 +4784,7 @@
   "time": "20:30",
   "deals": "Live music",
   "source": "https://localnash.com/calendar/",
-  "verified": "2026-12-08"
+  "verified": "2026-12-12"
  },
  {
   "id": "wk-listening-room-cafe-0",
@@ -5005,7 +4971,7 @@
   "time": "21:00",
   "deals": "",
   "source": "https://www.sidecarbarnash.com/lineup",
-  "verified": "2026-12-04",
+  "verified": "2026-12-12",
   "timeLabel": "9 PM–close"
  },
  {
@@ -5055,7 +5021,7 @@
   "deals": "Friday power hour (deals not listed on the bar page)",
   "source": "https://www.odiesbar.com/happy-hour",
   "weekly": true,
-  "verified": "2026-12-10"
+  "verified": "2026-12-12"
  },
  {
   "id": "wk-slider-house-0",
@@ -5073,7 +5039,7 @@
   "deals": "1 slider & side $10.99; 2 sliders & side $15.99",
   "source": "https://sliderhousensh.com/",
   "weekly": true,
-  "verified": "2026-12-10"
+  "verified": "2026-12-12"
  },
  {
   "id": "wk-tin-roof-0",
@@ -5088,7 +5054,7 @@
   "deals": "No cover, 21+",
   "source": "https://theoriginaltinroof.com/featured-event/cup-night-2-4-1-thursdays/",
   "weekly": true,
-  "verified": "2026-12-10"
+  "verified": "2026-12-12"
  },
  {
   "id": "hh4-rudy-s-jazz-room-0",
@@ -6597,7 +6563,7 @@
   "time": "17:00",
   "deals": "Live music",
   "source": "https://localnash.com/calendar/",
-  "verified": "2026-12-08"
+  "verified": "2026-12-12"
  },
  {
   "id": "s-2026-12-08-odies-old-dominion",
@@ -6650,5 +6616,51 @@
   "time": "19:00",
   "source": "https://www.nerdytalktrivia.com/locations/",
   "verified": "2026-12-11"
+ },
+ {
+  "id": "wk-monday-night-brewing-germantown-0",
+  "barId": "monday-night-brewing-germantown",
+  "type": "trivia",
+  "title": "Ballad Bingo",
+  "weekly": true,
+  "days": [
+   4
+  ],
+  "time": "19:00",
+  "source": "https://www.nerdytalktrivia.com/locations/",
+  "verified": "2026-12-12"
+ },
+ {
+  "id": "g-2026-12-12-fogg-street-s0",
+  "barId": "fogg-street",
+  "type": "game",
+  "title": "Newcastle at Ipswich",
+  "team": "Newcastle United",
+  "weekly": false,
+  "date": "2026-12-12",
+  "time": "09:00",
+  "tv": "Peacock, NBCSN"
+ },
+ {
+  "id": "g-2026-12-13-fleet-street-pub-s0",
+  "barId": "fleet-street-pub",
+  "type": "game",
+  "title": "Arsenal vs. Bournemouth",
+  "team": "Arsenal",
+  "weekly": false,
+  "date": "2026-12-13",
+  "time": "08:00",
+  "tv": "Peacock, NBCSN"
+ },
+ {
+  "id": "g-2026-12-13-lost-paddy-s0",
+  "barId": "lost-paddy",
+  "type": "game",
+  "title": "Everton at Brighton",
+  "team": "Everton",
+  "weekly": false,
+  "date": "2026-12-13",
+  "time": "08:00",
+  "tv": "USA Network"
  }
 ]

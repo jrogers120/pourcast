@@ -514,3 +514,31 @@ Bars:
 - The Pharmacy, Crazy Gnome: trivia source → https://www.nerdytalktrivia.com/locations/
 - Confirmed on bar's own site: Fogg Street, Hops & Crafts (5), Five Points Pizza East, Pinewood Social (days/time; prices only in image)
 - Still unconfirmed: Santa's Pub (2), The 5 Spot, Never Never, Game Terminal karaoke, Wild Beaver (4), Ms. Kelli's (3), Sidecar (6), Lipstick Lounge (6), Embers (2), Treehouse, Jackalope trivia, Noble's (6), Sonny's (5), Aladdin's (2), Crazy Gnome happy hour, Broadcast trivia, Lakeside Lounge
+
+## 2026-12-12 (Morning check)
+
+Note: Live Oak's site (server error), Challenge Entertainment and Grindhouse could not be fetched this run; those were left as is.
+
+Pop-ups:
+- Whiskey Wonderland: notes add "21+ to drink"; source → https://jwmarriottnashvilledining.com/whiskeywonderlandgingerbreadbar
+- Santa Baby: notes "21+, walk-in" → walk-in plus hours Sun–Thu 5 PM–midnight, Fri–Sat 5 PM–1 AM (host page states no age rule)
+- Elf'd Up: After Dark nights Dec 11, 12, 18, 19 → Dec 12, 18, 19 (visitmusiccity listing linked from host)
+- Pushing Poinsettias: Wed hours 2 AM → midnight; added Tue Dec 15 and 22, 5 PM–midnight; source → https://www.drinkdaisies.com/
+- A Jackalope Christmas Pop-Up: closed dates → Dec 31 only remaining (press release lists Dec 5, 7, 11, 31)
+- Bavarian Winter Wonderland: endLabel "February 2027" (host says "open through February 2027", no exact day)
+- Re-confirmed: Geist, Santa's Backroom, Honky Tonk Hideaway, Snow Globe Bungalow, Alpine Village, Life at the Lodge, Curling Over Broadway, Grand & Gilded, Elevate Lodge, Disco at the Summit, Alpine House
+- Not confirmed (left as is): Christmas in Heaven, Santa's Boondock, Clark's Cheer Works, Carols & Barrels (host page no longer mentions it), Saint Nicky's
+
+Games next 48h:
+- Added: Newcastle at Ipswich, Sat 9 AM CT, Peacock/NBCSN (Fogg Street); Arsenal vs. Bournemouth, Sun 8 AM CT, Peacock/NBCSN (Fleet Street Pub); Everton at Brighton, Sun 8 AM CT, USA Network (Lost Paddy) (NBC Sports pressbox, sportsmediawatch)
+- Liverpool v Leeds 9 AM, Chelsea at Man City 11:30 AM, UFC 335 8 PM, Predators at Kraken 9 PM, all Sunday NFL: unchanged
+
+Bars:
+- The Basement: New Faces Night title → "doors 6:30 PM, show 7 PM"; source → https://www.thebasementnashville.com/basement
+- The Local: removed Tue Porchlight Pickers and Tue Outside the Round (calendar Nov 30–Jan 1 shows each only once, not weekly; https://localnash.com/calendar/)
+- 51 North: removed Wed Geeks Who Drink trivia (GWD venue page now shows the Jeopardy! Bar League, already listed; https://www.geekswhodrink.com/venues/3105558713/)
+- Monday Night Brewing: added Thu Ballad Bingo 7 PM; trivia source → https://www.nerdytalktrivia.com/locations/
+- Lowbar: happy hour deals drop "free pool" (members-only per bar site); trivia source → nerdytalktrivia.com
+- Xul East Nashville: trivia source → nerdytalktrivia.com
+- Confirmed on bar's own site: Drifters (3), Odie's (2), Slider House (2), Tin Roof (8), Lowbar happy hour, Monday Night (7), 51 North (6), Brewhouse West (3), The Local (12), Commodore happy hour, Sidecar (2)
+- Still unconfirmed: Corner Pub, Double Dogs (2), Drifters trivia, East Nashville Beer Works trivia, Golden Sound, Live Oak (6), Losers (website now a for-sale domain), Odie's writers round, Slider House trivia, Sports & Social, Tin Roof Buscall, Lowbar karaoke, Brewhouse West karaoke, TNTs karaoke, Commodore songwriter nights (2), Santa's Pub (2), Sidecar (4)
