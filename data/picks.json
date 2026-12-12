@@ -1,21 +1,4 @@
 {
-  "2026-11-27": {
-    "good": "Tulsa at UTSA",
-    "goodWhy": "Line: Tulsa -1.5. Two fronts collide over the Alamodome.",
-    "goodTime": "11:00",
-    "goodTv": "ESPN",
-    "bad": "West Virginia at Utah",
-    "badWhy": "Line: Utah -26. Wasatch avalanche buries the Mountaineers.",
-    "badTime": "20:00",
-    "badTv": "FOX",
-    "drink": {
-      "name": "Blood Money",
-      "barId": "nobles-central",
-      "desc": "Jack Daniel's, blood orange liqueur, orange bitters and simple syrup",
-      "source": "https://central.noblesbeerhall.com/nashville-metro-center-noble-s-central-drink-menu",
-      "verified": "2026-11-27"
-    }
-  },
   "2026-11-28": {
     "good": "Oklahoma at Missouri",
     "goodWhy": "Line: Missouri -1.5. Sooner front stalls over Faurot Field.",
@@ -202,5 +185,21 @@
     "goodWhy": "Line: Montana St -12.5. Bear front meets a Bozeman blizzard.",
     "goodTime": "20:00",
     "goodTv": "ESPN"
+  },
+  "2026-12-12": {
+    "good": "Navy vs. Army",
+    "goodWhy": "Line: Navy -3. Navy squall meets a Black Knight front.",
+    "goodTime": "14:00",
+    "goodTv": "CBS",
+    "bad": "Austin Peay at Stephen F. Austin",
+    "badWhy": "Line: SFA -10.5. Timber! Lumberjack gusts in Nacogdoches.",
+    "badTime": "14:00",
+    "badTv": "ESPN+",
+    "drink": {
+      "name": "When Did You Get Hot?",
+      "barId": "sidecar-bar",
+      "desc": "Pear vodka, St-Germain, lemon and serrano peppers",
+      "source": "https://www.sidecarbarnash.com/drinks"
+    }
   }
 }
