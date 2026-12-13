@@ -1,14 +1,4 @@
 {
-  "2026-11-28": {
-    "good": "Oklahoma at Missouri",
-    "goodWhy": "Line: Missouri -1.5. Sooner front stalls over Faurot Field.",
-    "goodTime": "15:15",
-    "goodTv": "SEC Network",
-    "bad": "Georgia Tech at Georgia",
-    "badWhy": "Line: Georgia -35.5. Red tide floods Sanford Stadium.",
-    "badTime": "14:30",
-    "badTv": "ABC"
-  },
   "2026-11-29": {
     "good": "Seahawks at 49ers",
     "goodWhy": "Line: Seahawks -1.5. Bay fog stalls right over Levi's.",
@@ -200,6 +190,18 @@
       "barId": "sidecar-bar",
       "desc": "Pear vodka, St-Germain, lemon and serrano peppers",
       "source": "https://www.sidecarbarnash.com/drinks"
+    }
+  },
+  "2026-12-13": {
+    "good": "Bills at Packers",
+    "goodWhy": "Line: Bills -2.5. Lake-effect snow squall over Lambeau.",
+    "bad": "Bears at Dolphins",
+    "badWhy": "Line: Bears -15.5. Windy City gusts blow through Hard Rock.",
+    "drink": {
+      "name": "You're Hot Honey",
+      "barId": "odies",
+      "desc": "Tequila, grapefruit, hot honey syrup, lime and soda, Tajín rim",
+      "source": "https://www.odiesbar.com/drink-menu"
     }
   }
 }
