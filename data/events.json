@@ -6534,7 +6534,8 @@
   "team": "Tottenham Hotspur",
   "weekly": false,
   "date": "2026-12-14",
-  "time": "14:00"
+  "time": "14:00",
+  "tv": "USA Network"
  },
  {
   "id": "wk-teddys-1",
@@ -6662,5 +6663,31 @@
   "date": "2026-12-13",
   "time": "08:00",
   "tv": "USA Network"
+ },
+ {
+  "id": "wk-scoreboard-1",
+  "barId": "scoreboard",
+  "type": "music",
+  "title": "Jennifer Wrinkle live",
+  "weekly": true,
+  "days": [
+   1
+  ],
+  "time": "14:00",
+  "source": "https://www.scoreboardopry.com/event-list",
+  "verified": "2026-12-13"
+ },
+ {
+  "id": "wk-scoreboard-2",
+  "barId": "scoreboard",
+  "type": "music",
+  "title": "Wes Cook live",
+  "weekly": true,
+  "days": [
+   4
+  ],
+  "time": "14:00",
+  "source": "https://www.scoreboardopry.com/event-list",
+  "verified": "2026-12-13"
  }
 ]

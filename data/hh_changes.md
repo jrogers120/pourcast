@@ -542,3 +542,25 @@ Bars:
 - Xul East Nashville: trivia source → nerdytalktrivia.com
 - Confirmed on bar's own site: Drifters (3), Odie's (2), Slider House (2), Tin Roof (8), Lowbar happy hour, Monday Night (7), 51 North (6), Brewhouse West (3), The Local (12), Commodore happy hour, Sidecar (2)
 - Still unconfirmed: Corner Pub, Double Dogs (2), Drifters trivia, East Nashville Beer Works trivia, Golden Sound, Live Oak (6), Losers (website now a for-sale domain), Odie's writers round, Slider House trivia, Sports & Social, Tin Roof Buscall, Lowbar karaoke, Brewhouse West karaoke, TNTs karaoke, Commodore songwriter nights (2), Santa's Pub (2), Sidecar (4)
+
+## 2026-12-13 (Morning check)
+
+Note: many host pages could not be fetched directly this run; facts were taken only from host pages or official listings that did load.
+
+Pop-ups:
+- Santa Baby: Fri–Sat close 1 AM → 1:30 AM; added "21+"; source → https://www.noelle-nashville.com/nashville-guide/holidays-in-nashville
+- Elf'd Up: After Dark nights Dec 12, 18, 19 → Dec 18, 19 (Dec 12 passed)
+- Bavarian Winter Wonderland: added hours Mon–Thu 3–10 PM, Fri 11 AM–midnight, Sat 10 AM–midnight, Sun 10 AM–10 PM (https://www.foggstreet.com/winter-pop-up)
+- Life at the Lodge: source → https://www.visitmusiccity.com/nashville-events/life-lodge-holiday-pop-experience/b5acbfd9d7de11f1a7f2
+- Alpine House: source → https://www.visitmusiccity.com/nashville-events/alpine-house/7f342b50e2dc11f1a7f2
+- Re-confirmed: Santa's Backroom, Honky Tonk Hideaway, Snow Globe Bungalow, Pushing Poinsettias, Grand & Gilded, Jackalope, Elevate Lodge, Disco at the Summit
+- Not confirmed (left as is): Whiskey Wonderland (host page blocked; visitmusiccity matches dates/hours), Geist, Christmas in Heaven, Santa's Boondock, Clark's Cheer Works, Carols & Barrels, Saint Nicky's, Curling Over Broadway, Alpine Village hours
+
+Games next 48h:
+- Tottenham at Hull (Mon 2 PM CT): added TV USA Network (NBC Sports MW15 schedule; Flashscore date)
+- Sunday NFL, Arsenal v Bournemouth, Brighton v Everton, Steelers at Jaguars MNF: unchanged (Programming Insider, CBS, jaguars.com, NBC Sports)
+
+Bars:
+- Scoreboard: added Mon 2 PM "Jennifer Wrinkle live" and Thu 2 PM "Wes Cook live" (https://www.scoreboardopry.com/event-list)
+- Noble's Central: address 2292 Rosa L Parks Blvd confirmed on bar's own locations page
+- Checked, nothing new/confirmable: Streetcar Germantown, Otto's, Puckett's (sites blocked), Fleet Street, Bobby's Garage, Honky Tonk Central, John Daly's, Kid Rock's, Legends Corner, Lost Paddy, Luke's 32 Bridge, Mickey's (no times on deals), Old Glory, Ole Red, Red Door, Rippy's, Roy's, Springwater, Tee Line, Basement East
