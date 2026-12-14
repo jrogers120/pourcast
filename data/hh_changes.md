@@ -564,3 +564,19 @@ Bars:
 - Scoreboard: added Mon 2 PM "Jennifer Wrinkle live" and Thu 2 PM "Wes Cook live" (https://www.scoreboardopry.com/event-list)
 - Noble's Central: address 2292 Rosa L Parks Blvd confirmed on bar's own locations page
 - Checked, nothing new/confirmable: Streetcar Germantown, Otto's, Puckett's (sites blocked), Fleet Street, Bobby's Garage, Honky Tonk Central, John Daly's, Kid Rock's, Legends Corner, Lost Paddy, Luke's 32 Bridge, Mickey's (no times on deals), Old Glory, Ole Red, Red Door, Rippy's, Roy's, Springwater, Tee Line, Basement East
+
+## 2026-12-14 (Morning check)
+
+Note: most host and bar websites (and pourcastapp.com) could not be fetched this run (fetch permission timed out); only pages returned by search on official listings loaded. Nothing was changed on guide-site evidence.
+
+Pop-ups:
+- Added: Nowhere for the Holidays at Nowhere Special (Hillsboro Village), Dec 1–29; Tue–Thu 5 PM–1 AM, Fri 5 PM–3 AM, Sat 11 AM–3 AM, Sun 11 AM–1 AM; OpenTable reservations; open Christmas Day (https://www.visitmusiccity.com/media/press-release/2026/nowhere-special-unveils-nowhere-holidays-christmas-pop)
+- Re-confirmed (verified → today): Santa Baby, Snow Globe Bungalow, Life at the Lodge, Grand & Gilded, Jackalope, Elevate Lodge, Disco at the Summit, Alpine House
+- Matched official listing, host page blocked (left as is): Whiskey Wonderland, Alpine Village, Santa's Backroom, Elf'd Up, Pushing Poinsettias, Bavarian Winter Wonderland
+- Not confirmed (left as is): Geist, Christmas in Heaven, Honky Tonk Hideaway, Santa's Boondock, Clark's Cheer Works, Curling Over Broadway, Carols & Barrels, Saint Nicky's
+
+Games next 48h:
+- Steelers at Jaguars (Mon 7:15 PM CT, ESPN) and Hull v Tottenham (Mon 2 PM CT, USA Network): unchanged (jaguars.com, foxsports; tottenhamhotspur.com, sportsmediawatch)
+
+Bars (22 checked, no changes):
+- Still unconfirmed (bar sites blocked): Sonny's, The 5 Spot, Lipstick Lounge, Never Never, Embers, Aladdin's, Treehouse, Crazy Gnome, Wild Beaver, Jackalope trivia, Broadcast trivia, Ms. Kelli's, Corner Pub, Double Dogs, Drifters, East Nashville Beer Works trivia, Golden Sound, Live Oak, Losers, Odie's, Santa's Pub, Sidecar
