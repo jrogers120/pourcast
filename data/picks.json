@@ -1,21 +1,4 @@
 {
-  "2026-11-29": {
-    "good": "Seahawks at 49ers",
-    "goodWhy": "Line: Seahawks -1.5. Bay fog stalls right over Levi's.",
-    "goodTime": "15:25",
-    "goodTv": "FOX",
-    "bad": "Titans at Jaguars",
-    "badWhy": "Line: Jaguars -13.5. Heavy Duval downpour expected.",
-    "badTime": "12:00",
-    "badTv": "FOX",
-    "drink": {
-      "name": "El Bandito",
-      "barId": "standard-proof-whiskey-co",
-      "desc": "Habanero-infused rye, strawberry, lime and bourbon salt",
-      "source": "https://www.standardproofwhiskey.com/menu",
-      "verified": "2026-11-29"
-    }
-  },
   "2026-11-30": {
     "good": "Panthers at Buccaneers",
     "goodWhy": "Line: Bucs -2.5. Panther squall stalls over Raymond James.",
@@ -202,6 +185,17 @@
       "barId": "odies",
       "desc": "Tequila, grapefruit, hot honey syrup, lime and soda, Tajín rim",
       "source": "https://www.odiesbar.com/drink-menu"
+    }
+  },
+  "2026-12-14": {
+    "good": "Steelers at Jaguars",
+    "goodWhy": "Line: Jaguars -6.5. Steel front rolls into a Duval swamp.",
+    "drink": {
+      "name": "Prairie Flower",
+      "barId": "ottos-bar",
+      "desc": "Reposado tequila, hibiscus, cardamom, lime and cava",
+      "source": "https://www.ottosnashville.com/drinks",
+      "verified": "2026-12-14"
     }
   }
 }
