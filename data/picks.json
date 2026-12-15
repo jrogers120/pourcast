@@ -1,17 +1,4 @@
 {
-  "2026-11-30": {
-    "good": "Panthers at Buccaneers",
-    "goodWhy": "Line: Bucs -2.5. Panther squall stalls over Raymond James.",
-    "goodTime": "19:15",
-    "goodTv": "ESPN",
-    "drink": {
-      "name": "Blackberry Cobbler",
-      "barId": "loves-alibi",
-      "desc": "Tennessee whiskey, blackberry, lemon, génépy and Twisted Tea",
-      "source": "https://www.lovesalibinashville.com/menu",
-      "verified": "2026-11-30"
-    }
-  },
   "2026-12-01": {
     "good": "Dancing with the Stars",
     "goodWhy": "Tinsel flurries sweep the ballroom; sequins by 7.",
@@ -196,6 +183,22 @@
       "desc": "Reposado tequila, hibiscus, cardamom, lime and cava",
       "source": "https://www.ottosnashville.com/drinks",
       "verified": "2026-12-14"
+    }
+  },
+  "2026-12-15": {
+    "good": "Nuggets at Trail Blazers",
+    "goodWhy": "Line: Nuggets -1.5. Mile High front stalls over Rip City.",
+    "goodTime": "22:00",
+    "bad": "Delaware St at UConn",
+    "badWhy": "Line: UConn -42.5. Husky blizzard buries Hartford early.",
+    "badTime": "18:00",
+    "badTv": "truTV",
+    "drink": {
+      "name": "Long Time Listener",
+      "barId": "the-treehouse",
+      "desc": "Vodka, green tea Choya, pomegranate, lemon and soda",
+      "source": "https://www.treehousenashville.com/drink",
+      "verified": "2026-12-15"
     }
   }
 }
