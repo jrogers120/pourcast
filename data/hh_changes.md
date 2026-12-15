@@ -580,3 +580,22 @@ Games next 48h:
 
 Bars (22 checked, no changes):
 - Still unconfirmed (bar sites blocked): Sonny's, The 5 Spot, Lipstick Lounge, Never Never, Embers, Aladdin's, Treehouse, Crazy Gnome, Wild Beaver, Jackalope trivia, Broadcast trivia, Ms. Kelli's, Corner Pub, Double Dogs, Drifters, East Nashville Beer Works trivia, Golden Sound, Live Oak, Losers, Odie's, Santa's Pub, Sidecar
+
+## 2026-12-15 (Morning check)
+
+Note: most bar and host websites (and pourcastapp.com) could not be fetched this run (fetch permission timed out); only pages returned by search loaded. Nothing was changed on guide-site evidence.
+
+Pop-ups:
+- Whiskey Wonderland: source → https://www.visitmusiccity.com/nashville-events/whiskey-wonderland/b1f1b58ed7de11f1a7f2 (dates/hours match)
+- Alpine Village: source → https://www.visitmusiccity.com/nashville-events/alpine-village/7c5e22c5e2dc11f1a7f2 (dates, Mon–Thu hours, no reservations match)
+- Re-confirmed (verified → today): Snow Globe Bungalow, Life at the Lodge, Grand & Gilded, Jackalope, Elevate Lodge, Nowhere for the Holidays, Disco at the Summit, Alpine House
+- Conflicts left as is (host page newer than listing): Santa Baby Fri–Sat hours (visitmusiccity says 4 PM–1 AM), Pushing Poinsettias Wed hours (Nov 5 press release says Wed–Thu 5 PM–2 AM)
+- Not confirmed (left as is): Geist, Christmas in Heaven, Santa's Backroom (partial), Elf'd Up (partial), Honky Tonk Hideaway, Santa's Boondock, Clark's Cheer Works, Curling Over Broadway, Carols & Barrels, Saint Nicky's, Bavarian Winter Wonderland (dates only)
+
+Games next 48h:
+- Kraken at Predators (Tue 7 PM CT) and Liverpool v Bournemouth EFL Cup watch party (Wed 2 PM CT, Paramount+): unchanged (tickpick, foxsports, sportbusy; liverpoolfc.com, paramountplus.com)
+
+Bars (22 checked, no changes):
+- Confirmed on bar's own site: Odie's happy hour + Power Hour (https://www.odiesbar.com/happy-hour), Sidecar happy hour (https://www.sidecarbarnash.com/drinks) and DJs Wed–Sun (https://www.sidecarbarnash.com/lineup)
+- Commodore Grille: IHG dining page (gb/en, id/in) now says "Happy Hour daily from 3pm to 5pm", listed as Mon–Fri 4–6 PM; left as is pending the us/en page
+- Still unconfirmed (bar sites blocked or no schedule listed): Slider House, Sports & Social, Tin Roof, Lowbar, Brewhouse West, TNTs, Commodore songwriter nights, Corner Pub, Double Dogs, Drifters, East Nashville Beer Works trivia, Golden Sound, Live Oak, Losers, Odie's Heavy Hitters, Santa's Pub, Sidecar (4), Sonny's, The 5 Spot, Lipstick Lounge, Never Never, Embers

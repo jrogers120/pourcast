@@ -1164,7 +1164,7 @@
   "deals": "$2 off wine, wells & drafts",
   "type": "happy",
   "source": "https://www.sidecarbarnash.com/drinks",
-  "verified": "2026-12-12"
+  "verified": "2026-12-15"
  },
  {
   "id": "hh2-sidecar-bar-1",
@@ -1388,7 +1388,7 @@
   "deals": "$5 domestic beer, $5 wine, $7 house margaritas, $7 Holler & Swaller hard tea, half-off loaded fries",
   "type": "happy",
   "source": "https://www.odiesbar.com/happy-hour",
-  "verified": "2026-12-12"
+  "verified": "2026-12-15"
  },
  {
   "id": "hh2-happy-does-0",
@@ -4960,7 +4960,7 @@
   "time": "21:00",
   "deals": "",
   "source": "https://www.sidecarbarnash.com/lineup",
-  "verified": "2026-12-12",
+  "verified": "2026-12-15",
   "timeLabel": "9 PM–close"
  },
  {
@@ -5010,7 +5010,7 @@
   "deals": "Friday power hour (deals not listed on the bar page)",
   "source": "https://www.odiesbar.com/happy-hour",
   "weekly": true,
-  "verified": "2026-12-12"
+  "verified": "2026-12-15"
  },
  {
   "id": "wk-slider-house-0",
