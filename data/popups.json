@@ -44,10 +44,10 @@
   "area": "Broadway",
   "start": "2026-11-06",
   "end": "2027-01-31",
-  "notes": "Reservations and walk-ins; 21+ after 8 PM Sun–Thu, 6 PM Fri–Sat",
-  "source": "https://goodnightnashville.com/santas-backroom/",
+  "notes": "Open Wed–Sun; reservations and walk-ins; 21+ after 8 PM Sun–Thu, 6 PM Fri–Sat",
+  "source": "https://www.visitmusiccity.com/nashville-events/santas-backroom/b2ed998ed7de11f1a7f2",
   "endLabel": "January 2027",
-  "verified": "2026-12-13"
+  "verified": "2026-12-16"
  },
  {
   "name": "Elf'd Up",
@@ -106,8 +106,8 @@
   "start": "2026-11-19",
   "end": "2027-01-24",
   "notes": "Open daily: Mon–Thu 2–10 PM, weekend hours vary; no reservations needed",
-  "source": "https://www.visitmusiccity.com/nashville-events/alpine-village/7c5e22c5e2dc11f1a7f2",
-  "verified": "2026-12-15"
+  "source": "https://www.noelle-nashville.com/events/alpine-lodge-rare-bird",
+  "verified": "2026-12-16"
  },
  {
   "name": "Clark's Cheer Works",
@@ -127,7 +127,7 @@
   "end": "2026-12-30",
   "notes": "At Union Station Hotel",
   "source": "https://www.visitmusiccity.com/nashville-events/life-lodge-holiday-pop-experience/b5acbfd9d7de11f1a7f2",
-  "verified": "2026-12-15"
+  "verified": "2026-12-16"
  },
  {
   "name": "Curling Over Broadway",
@@ -167,7 +167,7 @@
   "end": "2026-12-30",
   "notes": "Family-friendly; Santa photos Sundays noon–3 PM; closed to the public Dec 31 (private event)",
   "source": "https://www.visitmusiccity.com/media/press-release/2026/jackalope-brewing-company-decks-halls-a-jackalope-christmas-pop-and",
-  "verified": "2026-12-15"
+  "verified": "2026-12-16"
  },
  {
   "name": "Saint Nicky's",
@@ -186,7 +186,7 @@
   "end": null,
   "notes": "Rooftop igloos; 90-minute reservations for up to 6, $225 food and drink minimum",
   "source": "https://www.opalcollection.com/nashville/elevate-lodge/",
-  "verified": "2026-12-15"
+  "verified": "2026-12-16"
  },
  {
   "name": "Nowhere for the Holidays",
@@ -196,7 +196,7 @@
   "end": "2026-12-29",
   "notes": "Tue–Thu 5 PM–1 AM, Fri 5 PM–3 AM, Sat 11 AM–3 AM, Sun 11 AM–1 AM; weekend brunch 11 AM–4 PM; reservations on OpenTable; open Christmas Day",
   "source": "https://www.visitmusiccity.com/media/press-release/2026/nowhere-special-unveils-nowhere-holidays-christmas-pop",
-  "verified": "2026-12-15"
+  "verified": "2026-12-16"
  },
  {
   "name": "Disco at the Summit",
@@ -228,5 +228,15 @@
   "source": "https://www.foggstreet.com/winter-pop-up",
   "verified": "2026-12-13",
   "endLabel": "February 2027"
+ },
+ {
+  "name": "The Jingle Barrel",
+  "host": "Silverbelly Whiskey Distillery",
+  "area": "SoBro",
+  "start": "2026-12-18",
+  "end": null,
+  "notes": "Fri–Sat 5–10 PM; holiday cocktails",
+  "source": "https://www.visitmusiccity.com/nashville-events/jingle-barrel/80541b97f03711f1a7f2",
+  "verified": "2026-12-16"
  }
 ]

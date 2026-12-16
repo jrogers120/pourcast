@@ -599,3 +599,26 @@ Bars (22 checked, no changes):
 - Confirmed on bar's own site: Odie's happy hour + Power Hour (https://www.odiesbar.com/happy-hour), Sidecar happy hour (https://www.sidecarbarnash.com/drinks) and DJs Wed–Sun (https://www.sidecarbarnash.com/lineup)
 - Commodore Grille: IHG dining page (gb/en, id/in) now says "Happy Hour daily from 3pm to 5pm", listed as Mon–Fri 4–6 PM; left as is pending the us/en page
 - Still unconfirmed (bar sites blocked or no schedule listed): Slider House, Sports & Social, Tin Roof, Lowbar, Brewhouse West, TNTs, Commodore songwriter nights, Corner Pub, Double Dogs, Drifters, East Nashville Beer Works trivia, Golden Sound, Live Oak, Losers, Odie's Heavy Hitters, Santa's Pub, Sidecar (4), Sonny's, The 5 Spot, Lipstick Lounge, Never Never, Embers
+
+## 2026-12-16 (Morning check)
+
+Note: many bar and host websites (and pourcastapp.com) could not be fetched this run (fetch permission timed out); pages returned by search mostly loaded. Nothing was changed on guide-site evidence.
+
+Pop-ups:
+- Santa's Backroom: notes now say "Open Wed–Sun"; source → https://www.visitmusiccity.com/nashville-events/santas-backroom/b2ed998ed7de11f1a7f2 (dates, reservations match)
+- Alpine Village: source → https://www.noelle-nashville.com/events/alpine-lodge-rare-bird (host page; dates, Mon–Thu hours, no reservations match)
+- Added: The Jingle Barrel at Silverbelly Whiskey Distillery (SoBro), from Dec 18, Fri–Sat 5–10 PM, end not given (https://www.visitmusiccity.com/nashville-events/jingle-barrel/80541b97f03711f1a7f2)
+- Re-confirmed (verified → today): Nowhere for the Holidays, Jackalope, Elevate Lodge, Life at the Lodge
+- Conflicts left as is: Santa Baby Fri–Sat hours (visitmusiccity: 4 PM–1 AM), Pushing Poinsettias Wed hours (Nov 5 release: 5 PM–2 AM; extra Tuesdays not in release), Elf'd Up (Virgin's holiday page names "The Merry Moose" cabin at The Pool Club; no end date on host page)
+- Not confirmed (left as is): Whiskey Wonderland, Geist, Christmas in Heaven, Honky Tonk Hideaway, Snow Globe Bungalow, Santa's Boondock, Clark's Cheer Works, Curling Over Broadway, Grand & Gilded, Carols & Barrels, Saint Nicky's, Disco at the Summit, Alpine House, Bavarian Winter Wonderland (dates confirmed only)
+
+Games next 48h:
+- Liverpool v Bournemouth EFL Cup watch party (Wed 2 PM CT, Paramount+) and Fleetwood v Everton (Thu 2 PM CT, Paramount+): unchanged (liverpoolfc.com, paramountplus.com, readeverton.com)
+
+Bars:
+- Jackalope (Wedgewood-Houston): removed Tue 7:30 PM Geeks Who Drink trivia; Jackalope's release says the Jeopardy! Bar League ran 16 weeks from July 7 (ended Oct), not on its site now (https://www.visitmusiccity.com/media/press-release/2026/jackalope-brewing-company-brings-official-jeopardy-bar-league-to-nashville)
+- The 5 Spot: Motown Monday source → https://the5spotnashville.com/shows/27119/; added Sun 8:30 PM karaoke (free), Mon 6 PM Blue Monday with The Tiger Beats ($5), Fri 6 PM Tim Carroll Rock'n Roll Happy Hour (free) (https://the5spotnashville.com/)
+- Sonny's: happy hour confirmed (https://www.sonnysnashville.com/drinks); Mon trivia and Tue Pub Poll source → Challenge Entertainment show pages
+- Slider House: Wed trivia source → https://challengeentertainment.com/show/the-slider-house-midtown-live-trivia/
+- Sidecar: DJs Wed–Sun confirmed (https://www.sidecarbarnash.com/lineup)
+- Still unconfirmed (bar sites blocked or no schedule listed): Aladdin's, Treehouse, Crazy Gnome, Wild Beaver, Broadcast, Ms. Kelli's, Corner Pub, Double Dogs, Drifters, East Nashville Beer Works, Golden Sound, Live Oak, Losers, Odie's, Santa's Pub, Sidecar (5 deals), Slider House (happy hour, lunch), Sonny's (5), Sports & Social, Lipstick Lounge

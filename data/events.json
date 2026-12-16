@@ -83,9 +83,9 @@
    1
   ],
   "time": "19:00",
-  "source": "https://www.sonnysnashville.com/",
+  "source": "https://challengeentertainment.com/show/sonnys-patio-pub-and-refuge-nashville-live-trivia/",
   "id": "w-sonny-s-patio-pub-refuge-6",
-  "verified": "2026-12-11"
+  "verified": "2026-12-16"
  },
  {
   "barId": "sonny-s-patio-pub-refuge",
@@ -96,8 +96,9 @@
    2
   ],
   "time": "19:00",
-  "source": "https://amp.eventbrite.sg/d/tn--franklin/trivia",
-  "id": "w-sonny-s-patio-pub-refuge-7"
+  "source": "https://challengeentertainment.com/show/sonnys-patio-pub-and-refuge-nashville-pub-poll/",
+  "id": "w-sonny-s-patio-pub-refuge-7",
+  "verified": "2026-12-16"
  },
  {
   "barId": "east-nashville-beer-works",
@@ -1012,7 +1013,7 @@
   "deals": "$6 Sonny's selects, $5 drafts, $4 wine, $5 food",
   "type": "happy",
   "source": "https://www.sonnysnashville.com/drinks",
-  "verified": "2026-12-11"
+  "verified": "2026-12-16"
  },
  {
   "id": "hh2-sonny-s-patio-pub-refuge-1",
@@ -2032,8 +2033,9 @@
    1
   ],
   "time": "21:00",
-  "source": "https://ma.to/event/motown-monday-14-sep-2026",
-  "id": "w2-the-5-spot-0"
+  "source": "https://the5spotnashville.com/shows/27119/",
+  "id": "w2-the-5-spot-0",
+  "verified": "2026-12-16"
  },
  {
   "barId": "station-inn",
@@ -2579,8 +2581,9 @@
    3
   ],
   "time": "19:00",
-  "source": "https://nashvilleguru.com/32450/trivia-nights-nashville",
-  "id": "w2-slider-house-0"
+  "source": "https://challengeentertainment.com/show/the-slider-house-midtown-live-trivia/",
+  "id": "w2-slider-house-0",
+  "verified": "2026-12-16"
  },
  {
   "barId": "crazy-gnome",
@@ -2699,18 +2702,6 @@
   "source": "https://www.nerdytalktrivia.com/locations/",
   "id": "w2-lowbar-0",
   "verified": "2026-12-12"
- },
- {
-  "barId": "jackalope-brewing-wedgewood-houston",
-  "type": "trivia",
-  "title": "Geeks Who Drink Trivia",
-  "weekly": true,
-  "days": [
-   2
-  ],
-  "time": "19:30",
-  "source": "https://nashvilleguru.com/32450/trivia-nights-nashville",
-  "id": "w2-jackalope-brewing-wedgewood-houston-0"
  },
  {
   "barId": "marble-fox-brewing",
@@ -4960,7 +4951,7 @@
   "time": "21:00",
   "deals": "",
   "source": "https://www.sidecarbarnash.com/lineup",
-  "verified": "2026-12-15",
+  "verified": "2026-12-16",
   "timeLabel": "9 PM–close"
  },
  {
@@ -6744,5 +6735,47 @@
   "date": "2026-12-21",
   "time": "14:00",
   "tv": "USA Network"
+ },
+ {
+  "id": "wk-the-5-spot-0",
+  "barId": "the-5-spot",
+  "type": "karaoke",
+  "title": "Sunday Karaoke",
+  "weekly": true,
+  "days": [
+   0
+  ],
+  "time": "20:30",
+  "deals": "Free",
+  "source": "https://the5spotnashville.com/shows/27748/",
+  "verified": "2026-12-16"
+ },
+ {
+  "id": "wk-the-5-spot-1",
+  "barId": "the-5-spot",
+  "type": "music",
+  "title": "Blue Monday with The Tiger Beats",
+  "weekly": true,
+  "days": [
+   1
+  ],
+  "time": "18:00",
+  "deals": "$5 cover",
+  "source": "https://the5spotnashville.com/shows/27701/",
+  "verified": "2026-12-16"
+ },
+ {
+  "id": "wk-the-5-spot-2",
+  "barId": "the-5-spot",
+  "type": "music",
+  "title": "Tim Carroll Rock'n Roll Happy Hour",
+  "weekly": true,
+  "days": [
+   5
+  ],
+  "time": "18:00",
+  "deals": "Free show",
+  "source": "https://the5spotnashville.com/shows/27683/",
+  "verified": "2026-12-16"
  }
 ]
