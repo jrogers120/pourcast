@@ -250,5 +250,11 @@
   "barId": "the-treehouse",
   "desc": "Vodka, green tea Choya, pomegranate, lemon and soda",
   "source": "https://www.treehousenashville.com/drink"
+ },
+ {
+  "name": "Cherry Pimm's Cup",
+  "barId": "loves-alibi",
+  "desc": "Pimm's, cherry, sloe gin, lemon and Cheerwine",
+  "source": "https://www.lovesalibinashville.com/menu"
  }
 ]

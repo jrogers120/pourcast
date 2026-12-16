@@ -1,21 +1,4 @@
 {
-  "2026-12-01": {
-    "good": "Dancing with the Stars",
-    "goodWhy": "Tinsel flurries sweep the ballroom; sequins by 7.",
-    "goodTime": "19:00",
-    "goodTv": "ABC",
-    "bad": "Miss. Valley St. at Michigan",
-    "badWhy": "Line: Michigan -41.5. Ann Arbor blizzard buries the Delta.",
-    "badTime": "18:00",
-    "badTv": "BTN",
-    "drink": {
-      "name": "The Velvet Matador",
-      "barId": "commons-club",
-      "desc": "Código Rosa tequila, mulled wine cordial, lemon and orange",
-      "source": "https://virginhotels.com/Nashville/dine-and-drink/the-commons-club",
-      "verified": "2026-12-01"
-    }
-  },
   "2026-12-02": {
     "good": "Vanderbilt at Notre Dame",
     "goodWhy": "Line: Vanderbilt -6. Gold front stalls over South Bend.",
@@ -199,6 +182,22 @@
       "desc": "Vodka, green tea Choya, pomegranate, lemon and soda",
       "source": "https://www.treehousenashville.com/drink",
       "verified": "2026-12-15"
+    }
+  },
+  "2026-12-16": {
+    "good": "Jazz at Bulls",
+    "goodWhy": "Line: Bulls -1.5. Utah front stalls over the Windy City.",
+    "goodTime": "19:00",
+    "goodTv": "CHSN",
+    "bad": "Alcorn St at Miami",
+    "badWhy": "Line: Miami -46.5. Hurricane warning for the Braves.",
+    "badTime": "18:00",
+    "drink": {
+      "name": "Cherry Pimm's Cup",
+      "barId": "loves-alibi",
+      "desc": "Pimm's, cherry, sloe gin, lemon and Cheerwine",
+      "source": "https://www.lovesalibinashville.com/menu",
+      "verified": "2026-12-16"
     }
   }
 }
