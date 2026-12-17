@@ -1,21 +1,4 @@
 {
-  "2026-12-02": {
-    "good": "Vanderbilt at Notre Dame",
-    "goodWhy": "Line: Vanderbilt -6. Gold front stalls over South Bend.",
-    "goodTime": "18:15",
-    "goodTv": "ACC Network",
-    "bad": "Kentucky at Virginia",
-    "badWhy": "Line: Virginia -13.5. Cavalier gusts sweep Charlottesville.",
-    "badTime": "18:15",
-    "badTv": "ESPN",
-    "drink": {
-      "name": "Spiced Pear Mule",
-      "barId": "happy-does",
-      "desc": "Pear-infused vodka, ginger beer and lime",
-      "source": "https://www.happydoesnash.com/drink-menu",
-      "verified": "2026-12-02"
-    }
-  },
   "2026-12-03": {
     "good": "Chiefs at Rams",
     "goodWhy": "Line: Chiefs -1.5. Arrowhead front stalls over SoFi.",
@@ -198,6 +181,30 @@
       "desc": "Pimm's, cherry, sloe gin, lemon and Cheerwine",
       "source": "https://www.lovesalibinashville.com/menu",
       "verified": "2026-12-16"
+    }
+  },
+  "2026-12-17": {
+    "good": "49ers at Chargers",
+    "goodWhy": "Line: 49ers -10.5. Bay Area fog rolls south over SoFi.",
+    "goodTime": "19:15",
+    "goodTv": "Prime Video",
+    "drink": {
+      "name": "Thyme To Fly",
+      "barId": "cherries",
+      "desc": "Vodka, lemon, lime, lavender, rosemary, thyme and bubbles",
+      "source": "https://cherriesnashville.com/menu",
+      "verified": "2026-12-17"
+    },
+    "special": {
+      "caption": [
+        "🍸 Skip the couch tonight: Nashville bars are pouring deals all over town, and we picked the best ones to hit.",
+        "👯 Tag the friend you're dragging out tonight.",
+        "",
+        "📺 On the bar TVs: 49ers at Chargers, 7:15 PM on Prime Video (Line: 49ers -10.5)"
+      ],
+      "hashtags": "#NashvilleCocktails #ThingsToDoInNashville #EastNashville #NashvilleDrinks",
+      "banner": "WHERE NASHVILLE IS POURING  ·  THU, DEC 17",
+      "tag": "ON THE BAR TVs TONIGHT"
     }
   }
 }

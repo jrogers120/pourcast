@@ -256,5 +256,11 @@
   "barId": "loves-alibi",
   "desc": "Pimm's, cherry, sloe gin, lemon and Cheerwine",
   "source": "https://www.lovesalibinashville.com/menu"
+ },
+ {
+  "name": "Thyme To Fly",
+  "barId": "cherries",
+  "desc": "Vodka, lemon, lime, lavender, rosemary, thyme and bubbles",
+  "source": "https://cherriesnashville.com/menu"
  }
 ]
