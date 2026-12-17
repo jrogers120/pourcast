@@ -622,3 +622,23 @@ Bars:
 - Slider House: Wed trivia source → https://challengeentertainment.com/show/the-slider-house-midtown-live-trivia/
 - Sidecar: DJs Wed–Sun confirmed (https://www.sidecarbarnash.com/lineup)
 - Still unconfirmed (bar sites blocked or no schedule listed): Aladdin's, Treehouse, Crazy Gnome, Wild Beaver, Broadcast, Ms. Kelli's, Corner Pub, Double Dogs, Drifters, East Nashville Beer Works, Golden Sound, Live Oak, Losers, Odie's, Santa's Pub, Sidecar (5 deals), Slider House (happy hour, lunch), Sonny's (5), Sports & Social, Lipstick Lounge
+
+## 2026-12-17 (Morning check)
+
+Note: pourcastapp.com could not be fetched this run (fetch permission timed out); deploy workflow runs are all green. Rotation mixed 7 bars from the guide-sourced group (all rechecked in the last 2 days) with the 15 oldest-checked bars so every bar gets checked weekly.
+
+Pop-ups:
+- Santa's Backroom: "Open Wed–Sun" → "Open daily"; source → https://goodnightnashville.com/santas-backroom/
+- Elf'd Up: After Dark "Dec 18 and 19, 8 PM–1 AM" → "Fri–Sat 8 PM–close ($15 minimum drink spend)"; source → https://virginhotels.com/nashville/entertainment/elfd-up/
+- Honky Tonk Hideaway: source → https://honkytonkhideawaybar.com/pop-ups/christmas/ (old URL wrong; dates/hours/ages match)
+- Whiskey Wonderland: source → https://www.jwmarriottnashvilledining.com/whiskeywonderlandgingerbreadbar (all details match)
+- Re-confirmed (verified → today): Geist, Santa Baby, Snow Globe Bungalow, Alpine Village, Life at the Lodge, Grand & Gilded, Jackalope, Elevate Lodge, Nowhere for the Holidays, Disco at the Summit, Jingle Barrel
+- Conflicts left as is: Alpine House end (Le Loup's OpenTable: Jan 3, 2027; visitmusiccity: Dec 31); Pushing Poinsettias Wed close (Nov 5 release: 2 AM)
+- Not confirmed on host sources: Christmas in Heaven, Santa's Boondock, Clark's Cheer Works, Curling Over Broadway, Carols & Barrels, Saint Nicky's (end), Bavarian Winter Wonderland (hours)
+
+Games next 48h: Everton at Fleetwood, Gasparilla Bowl, Indiana at BYU, Predators at Rangers all unchanged (paramountplus.com, gasparillabowl.com, byucougars.com, espn.com, nhl.com)
+
+Bars (22 checked, no adds/removals):
+- Confirmed on bar's own source (source/verified updated): Tin Roof (8), Lowbar (happy hour, trivia), Brewhouse West (3), Commodore Grille happy hour, Beyond the Edge (5), Canvas (2), Maggie's Place (3), Neighbors Gulch/Germantown/Sylvan Park (6 each), Pearl Diver (3), Von Elrod's (3)
+- No weekly events listed on own site (unchanged): Attaboy, Bobby's Idle Hour, Bringle's, Nashville Palace, Patterson House, The Stage, Dino's
+- Still unconfirmed: Tin Roof Buscall writers round (MusicRow says it left Tin Roof in June 2024), Never Never happy hour, Embers (2; site unreachable), Lowbar karaoke, Brewhouse West karaoke, TNTs karaoke, Commodore songwriter nights (2)

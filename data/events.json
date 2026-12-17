@@ -59,7 +59,7 @@
   "time": "21:00",
   "source": "https://www.canvasnash.com/",
   "id": "w-canvas-4",
-  "verified": "2026-12-01"
+  "verified": "2026-12-17"
  },
  {
   "barId": "frankie-j-s",
@@ -148,7 +148,7 @@
   "time": "19:00",
   "source": "https://pearldivernashville.com/nashville-east-nashville-pearl-diver-events",
   "id": "w-pearl-diver-12",
-  "verified": "2026-12-01"
+  "verified": "2026-12-17"
  },
  {
   "barId": "maggie-s-place",
@@ -159,9 +159,9 @@
    2
   ],
   "time": "19:00",
-  "source": "https://www.maggiesplacenashville.com/calendarmaggiesplace/trivianight-kn8b4-txtgc-46z7p-mhh7y-pdejg-dmekn-s72ba-8f84h-4h3jc",
+  "source": "https://www.maggiesplacenashville.com/calendarmaggiesplace/trivianight-kn8b4-txtgc-46z7p-mhh7y-pdejg-dmekn-s72ba-8f84h-4h3jc-8b5y2",
   "id": "w-maggie-s-place-14",
-  "verified": "2026-12-01"
+  "verified": "2026-12-17"
  },
  {
   "id": "hh-fogg-street-0",
@@ -346,8 +346,8 @@
   "deals": "$3 domestics, $4 wells, $5 Green Tea/White Tea/Lemon Drop/Fireball shots, $6 calls, $6 chicken & jack quesadillas",
   "barId": "tin-roof",
   "weekly": true,
-  "source": "https://theoriginaltinroof.com/food-drinks/",
-  "verified": "2026-12-12"
+  "source": "https://theoriginaltinroof.com/featured-event/happy-hour-nashville/",
+  "verified": "2026-12-17"
  },
  {
   "id": "hh-tin-roof-1",
@@ -362,7 +362,7 @@
   "barId": "tin-roof",
   "weekly": true,
   "source": "https://theoriginaltinroof.com/food-drinks/",
-  "verified": "2026-12-12"
+  "verified": "2026-12-17"
  },
  {
   "id": "hh-tin-roof-2",
@@ -377,7 +377,7 @@
   "barId": "tin-roof",
   "weekly": true,
   "source": "https://theoriginaltinroof.com/food-drinks/",
-  "verified": "2026-12-12"
+  "verified": "2026-12-17"
  },
  {
   "id": "hh-tin-roof-3",
@@ -392,7 +392,7 @@
   "barId": "tin-roof",
   "weekly": true,
   "source": "https://theoriginaltinroof.com/food-drinks/",
-  "verified": "2026-12-12"
+  "verified": "2026-12-17"
  },
  {
   "id": "hh-tin-roof-4",
@@ -406,7 +406,7 @@
   "barId": "tin-roof",
   "weekly": true,
   "source": "https://theoriginaltinroof.com/featured-event/cup-night-2-4-1-thursdays/",
-  "verified": "2026-12-12"
+  "verified": "2026-12-17"
  },
  {
   "id": "hh-tin-roof-5",
@@ -420,7 +420,7 @@
   "barId": "tin-roof",
   "weekly": true,
   "source": "https://theoriginaltinroof.com/food-drinks/",
-  "verified": "2026-12-12"
+  "verified": "2026-12-17"
  },
  {
   "id": "w-tin-roof-6",
@@ -433,7 +433,7 @@
   "barId": "tin-roof",
   "weekly": true,
   "source": "https://theoriginaltinroof.com/food-drinks/",
-  "verified": "2026-12-12"
+  "verified": "2026-12-17"
  },
  {
   "id": "hh2-game-terminal-0",
@@ -942,7 +942,7 @@
   "deals": "$2 off drafts, $5 16oz Montucky, $20/$36 margarita pitchers, select wines, mini tacos",
   "type": "happy",
   "source": "https://www.maggiesplacenashville.com/menu",
-  "verified": "2026-12-01"
+  "verified": "2026-12-17"
  },
  {
   "id": "hh2-maggie-s-place-1",
@@ -955,9 +955,9 @@
   "title": "Taco Tuesday",
   "deals": "Buy-one-get-one tacos all day, $6 margaritas, $4 Taco Tuesday drafts",
   "type": "happy",
-  "source": "https://www.maggiesplacenashville.com/calendarmaggiesplace/trivianight-kn8b4-txtgc-46z7p-mhh7y-pdejg-dmekn-s72ba-8f84h-4h3jc",
+  "source": "https://www.maggiesplacenashville.com/calendarmaggiesplace/trivianight-kn8b4-txtgc-46z7p-mhh7y-pdejg-dmekn-s72ba-8f84h-4h3jc-8b5y2",
   "timeLabel": "All day",
-  "verified": "2026-12-01"
+  "verified": "2026-12-17"
  },
  {
   "id": "hh2-pinewood-social-0",
@@ -1320,8 +1320,8 @@
   "title": "Happy hour (3–6 PM)",
   "deals": "$5 half-liter steins, $5 wine, $5 Big Ass Cocktails, $5 select food",
   "type": "happy",
-  "source": "https://vonelrods.com/",
-  "verified": "2026-12-01"
+  "source": "https://vonelrods.com/happenings/",
+  "verified": "2026-12-17"
  },
  {
   "id": "hh2-tin-roof-broadway-0",
@@ -1469,7 +1469,7 @@
   "deals": "Half off bottles, pints, pillers, well drinks, seltzers & house wine",
   "type": "happy",
   "source": "https://neighborsnashville.com/gulch-location/",
-  "verified": "2026-12-01"
+  "verified": "2026-12-17"
  },
  {
   "id": "hh2-neighbors-germantown-0",
@@ -1487,7 +1487,7 @@
   "deals": "Half off bottles, pints, pillers, well drinks, seltzers & house wine",
   "type": "happy",
   "source": "https://neighborsnashville.com/german-town/",
-  "verified": "2026-12-01"
+  "verified": "2026-12-17"
  },
  {
   "id": "hh2-neighbors-sylvan-park-0",
@@ -1505,7 +1505,7 @@
   "deals": "Half off bottles, pints, pillers, well drinks, seltzers & house wine",
   "type": "happy",
   "source": "https://neighborsnashville.com/sylvan-park/",
-  "verified": "2026-12-01"
+  "verified": "2026-12-17"
  },
  {
   "id": "hh2-ml-rose-inglewood-0",
@@ -2413,7 +2413,7 @@
   "time": "19:00",
   "source": "https://www.nerdytalktrivia.com/locations/",
   "id": "w2-neighbors-germantown-0",
-  "verified": "2026-12-01"
+  "verified": "2026-12-17"
  },
  {
   "barId": "crows-nest",
@@ -2439,7 +2439,7 @@
   "time": "19:00",
   "source": "https://www.beyondtheedge.net/",
   "id": "w2-beyond-the-edge-0",
-  "verified": "2026-12-01"
+  "verified": "2026-12-17"
  },
  {
   "barId": "tailgate-east",
@@ -2491,7 +2491,7 @@
   "time": "19:00",
   "source": "https://vonelrods.com/happenings/",
   "id": "w2-von-elrod-s-beer-hall-kitchen-0",
-  "verified": "2026-12-01"
+  "verified": "2026-12-17"
  },
  {
   "barId": "germantown-pub",
@@ -2519,7 +2519,7 @@
   "time": "19:00",
   "source": "https://www.nerdytalktrivia.com/locations/",
   "id": "w2-neighbors-sylvan-park-0",
-  "verified": "2026-12-01"
+  "verified": "2026-12-17"
  },
  {
   "barId": "neighbors-gulch",
@@ -2532,7 +2532,7 @@
   "time": "19:00",
   "source": "https://www.nerdytalktrivia.com/locations/",
   "id": "w2-neighbors-gulch-0",
-  "verified": "2026-12-01"
+  "verified": "2026-12-17"
  },
  {
   "barId": "boombozz",
@@ -2701,7 +2701,7 @@
   "time": "19:00",
   "source": "https://www.nerdytalktrivia.com/locations/",
   "id": "w2-lowbar-0",
-  "verified": "2026-12-12"
+  "verified": "2026-12-17"
  },
  {
   "barId": "marble-fox-brewing",
@@ -3312,7 +3312,7 @@
   "title": "Late-night happy hour (10 PM–close)",
   "deals": "Half off pints & pillers",
   "source": "https://neighborsnashville.com/gulch-location/",
-  "verified": "2026-12-01"
+  "verified": "2026-12-17"
  },
  {
   "id": "hh4-neighbors-gulch-1",
@@ -3327,7 +3327,7 @@
   "deals": "Half-price wine bottles",
   "timeLabel": "All day",
   "source": "https://neighborsnashville.com/gulch-location/",
-  "verified": "2026-12-01"
+  "verified": "2026-12-17"
  },
  {
   "id": "hh4-neighbors-germantown-0",
@@ -3347,7 +3347,7 @@
   "title": "Late-night happy hour (10 PM–close)",
   "deals": "Half off pints & pillers",
   "source": "https://neighborsnashville.com/german-town/",
-  "verified": "2026-12-01"
+  "verified": "2026-12-17"
  },
  {
   "id": "hh4-neighbors-sylvan-park-0",
@@ -3367,7 +3367,7 @@
   "title": "Late-night happy hour (10 PM–1 AM)",
   "deals": "Half off pints & pillers",
   "source": "https://neighborsnashville.com/sylvan-park/",
-  "verified": "2026-12-01"
+  "verified": "2026-12-17"
  },
  {
   "id": "hh4-neighbors-sylvan-park-1",
@@ -3382,7 +3382,7 @@
   "deals": "Half-price wine bottles",
   "timeLabel": "All day",
   "source": "https://neighborsnashville.com/sylvan-park/",
-  "verified": "2026-12-01"
+  "verified": "2026-12-17"
  },
  {
   "id": "hh4-von-elrod-s-beer-hall-kitchen-0",
@@ -3395,8 +3395,8 @@
   "time": "16:00",
   "title": "Big Stein Thursday (4 PM–close)",
   "deals": "Any big stein $10",
-  "source": "https://vonelrods.com/",
-  "verified": "2026-12-01"
+  "source": "https://vonelrods.com/happenings/",
+  "verified": "2026-12-17"
  },
  {
   "id": "hh4-acme-feed-seed-0",
@@ -3470,7 +3470,7 @@
   "time": "14:00",
   "deals": "Happy hour specials (deals not listed)",
   "source": "https://www.beyondtheedge.net/",
-  "verified": "2026-12-01"
+  "verified": "2026-12-17"
  },
  {
   "id": "hh4-beyond-the-edge-1",
@@ -3484,7 +3484,7 @@
   "time": "18:00",
   "deals": "2-for-1 Yazoo beers; trivia at 7",
   "source": "https://www.beyondtheedge.net/",
-  "verified": "2026-12-01"
+  "verified": "2026-12-17"
  },
  {
   "id": "hh4-beyond-the-edge-2",
@@ -3498,7 +3498,7 @@
   "time": "18:00",
   "deals": "2-for-1 drafts",
   "source": "https://www.beyondtheedge.net/",
-  "verified": "2026-12-01"
+  "verified": "2026-12-17"
  },
  {
   "id": "hh4-beyond-the-edge-3",
@@ -3512,7 +3512,7 @@
   "time": "11:00",
   "deals": "2-for-1 beer all day",
   "source": "https://www.beyondtheedge.net/",
-  "verified": "2026-12-01",
+  "verified": "2026-12-17",
   "timeLabel": "All day"
  },
  {
@@ -3564,7 +3564,7 @@
   "time": "16:00",
   "deals": "50% off wine, wells & domestics",
   "source": "https://www.canvasnash.com/",
-  "verified": "2026-12-01"
+  "verified": "2026-12-17"
  },
  {
   "id": "hh4-51-north-taproom-0",
@@ -3694,7 +3694,7 @@
   "title": "Weekday beer deal",
   "deals": "$2 off all beer",
   "source": "https://brewhousenashville.com/brewhouse-west-nashville-tn/",
-  "verified": "2026-12-12",
+  "verified": "2026-12-17",
   "timeLabel": "All day"
  },
  {
@@ -3713,7 +3713,7 @@
   "title": "Late-night half-price beer (10 PM–close)",
   "deals": "Half-price all beer",
   "source": "https://brewhousenashville.com/brewhouse-west-nashville-tn/",
-  "verified": "2026-12-12"
+  "verified": "2026-12-17"
  },
  {
   "id": "hh4-brewhouse-west-2",
@@ -3728,7 +3728,7 @@
   "title": "Weekend deal",
   "deals": "Half-price all beer, $4 Bloody Marys, $20 mimosa buckets",
   "source": "https://brewhousenashville.com/brewhouse-west-nashville-tn/",
-  "verified": "2026-12-12",
+  "verified": "2026-12-17",
   "timeLabel": "All day"
  },
  {
@@ -3916,7 +3916,7 @@
   "time": "16:00",
   "deals": "Half-price menu cocktails, $3 drafts, $20 pitchers; $6–$10 food",
   "source": "https://pearldivernashville.com/nashville-east-nashville-pearl-diver-happy-hours-specials",
-  "verified": "2026-12-01"
+  "verified": "2026-12-17"
  },
  {
   "id": "hh4-pearl-diver-1",
@@ -3931,7 +3931,7 @@
   "deals": "75¢ wings (six-wing minimum)",
   "timeLabel": "All day",
   "source": "https://pearldivernashville.com/nashville-east-nashville-pearl-diver-happy-hours-specials",
-  "verified": "2026-12-01"
+  "verified": "2026-12-17"
  },
  {
   "id": "hh4-rosemary-beauty-queen-0",
@@ -4002,8 +4002,8 @@
   ],
   "time": "16:00",
   "deals": "$5 drafts, $6 house wine, $8 wells; $5–$10 bites",
-  "source": "https://ihg.com/holidayinn/hotels/us/en/nashville/bnavb/hoteldetail/dining",
-  "verified": "2026-12-12"
+  "source": "https://www.ihg.com/holidayinn/hotels/us/en/nashville/bnavb/hoteldetail/dining",
+  "verified": "2026-12-17"
  },
  {
   "id": "hh4-loves-alibi-0",
@@ -4115,7 +4115,7 @@
   "time": "17:00",
   "deals": "Daily happy hour",
   "source": "https://www.lowbarnashville.com/",
-  "verified": "2026-12-12"
+  "verified": "2026-12-17"
  },
  {
   "id": "hh4-monday-night-brewing-germantown-0",
@@ -4454,7 +4454,7 @@
   "time": "11:00",
   "timeLabel": "All day",
   "source": "https://neighborsnashville.com/gulch-location/",
-  "verified": "2026-12-01"
+  "verified": "2026-12-17"
  },
  {
   "id": "wk-neighbors-gulch-1",
@@ -4467,7 +4467,7 @@
   ],
   "time": "19:00",
   "source": "https://neighborsnashville.com/gulch-location/",
-  "verified": "2026-12-01"
+  "verified": "2026-12-17"
  },
  {
   "id": "hh4-neighbors-germantown-1",
@@ -4482,7 +4482,7 @@
   "timeLabel": "All day",
   "deals": "Half-price wine bottles",
   "source": "https://neighborsnashville.com/german-town/",
-  "verified": "2026-12-01"
+  "verified": "2026-12-17"
  },
  {
   "id": "wk-neighbors-germantown-0",
@@ -4496,7 +4496,7 @@
   "time": "11:00",
   "timeLabel": "All day",
   "source": "https://neighborsnashville.com/german-town/",
-  "verified": "2026-12-01"
+  "verified": "2026-12-17"
  },
  {
   "id": "wk-neighbors-germantown-1",
@@ -4509,7 +4509,7 @@
   ],
   "time": "19:00",
   "source": "https://neighborsnashville.com/german-town/",
-  "verified": "2026-12-01"
+  "verified": "2026-12-17"
  },
  {
   "id": "wk-neighbors-sylvan-park-0",
@@ -4523,7 +4523,7 @@
   "time": "11:00",
   "timeLabel": "All day",
   "source": "https://neighborsnashville.com/sylvan-park/",
-  "verified": "2026-12-01"
+  "verified": "2026-12-17"
  },
  {
   "id": "wk-neighbors-sylvan-park-1",
@@ -4536,7 +4536,7 @@
   ],
   "time": "19:00",
   "source": "https://neighborsnashville.com/sylvan-park/",
-  "verified": "2026-12-01"
+  "verified": "2026-12-17"
  },
  {
   "id": "wk-bourbon-street-blues-boogie-bar-0",
@@ -5034,7 +5034,7 @@
   "deals": "No cover, 21+",
   "source": "https://theoriginaltinroof.com/featured-event/cup-night-2-4-1-thursdays/",
   "weekly": true,
-  "verified": "2026-12-12"
+  "verified": "2026-12-17"
  },
  {
   "id": "hh4-rudy-s-jazz-room-0",
