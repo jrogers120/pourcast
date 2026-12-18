@@ -835,18 +835,20 @@
   "barId": "commons-club",
   "weekly": true,
   "days": [
+   0,
    1,
    2,
    3,
    4,
-   5
+   5,
+   6
   ],
-  "time": "17:00",
-  "title": "Local Love Happy Hour (5–7 PM)",
-  "deals": "$1 oysters, $7 house wine, and more",
+  "time": "15:00",
+  "title": "Local Love Happy Hour (3–6 PM)",
+  "deals": "$2 oysters, $8 house wine, and more",
   "type": "happy",
   "source": "https://virginhotels.com/nashville/entertainment",
-  "verified": "2026-12-01"
+  "verified": "2026-12-18"
  },
  {
   "id": "hh2-garage-sale-bar-0",
@@ -1854,7 +1856,7 @@
   "source": "https://www.tailgatebeer.com/specials",
   "deals": "Half-priced pizzas, dine-in only",
   "timeLabel": "All day",
-  "verified": "2026-12-02"
+  "verified": "2026-12-18"
  },
  {
   "id": "hh3-tailgate-east-0",
@@ -1869,7 +1871,7 @@
   "source": "https://www.tailgatebeer.com/specials",
   "deals": "Half-priced pizzas, dine-in only",
   "timeLabel": "All day",
-  "verified": "2026-12-02"
+  "verified": "2026-12-18"
  },
  {
   "id": "hh3-tailgate-germantown-0",
@@ -1884,7 +1886,7 @@
   "source": "https://www.tailgatebeer.com/specials",
   "deals": "Half-priced pizzas, dine-in only",
   "timeLabel": "All day",
-  "verified": "2026-12-02"
+  "verified": "2026-12-18"
  },
  {
   "id": "s-live-oak-fall-2026-11-05",
@@ -2085,9 +2087,9 @@
    1
   ],
   "time": "18:00",
-  "source": "https://virginhotels.com/nashville/events",
+  "source": "https://virginhotels.com/nashville/entertainment",
   "id": "w2-commons-club-0",
-  "verified": "2026-12-01"
+  "verified": "2026-12-18"
  },
  {
   "barId": "robert-s-western-world",
@@ -2236,7 +2238,7 @@
   "source": "https://updownarcadebar.com/nashville/",
   "deals": "$1 off Tennessee beer on tap",
   "timeLabel": "All day",
-  "verified": "2026-12-01",
+  "verified": "2026-12-18",
   "id": "w2-up-down-nashville-0"
  },
  {
@@ -2251,7 +2253,7 @@
   "source": "https://updownarcadebar.com/nashville/",
   "deals": "$3 domestic tallboys",
   "timeLabel": "All day",
-  "verified": "2026-12-01",
+  "verified": "2026-12-18",
   "id": "w2-up-down-nashville-1"
  },
  {
@@ -2267,7 +2269,7 @@
   "deals": "10-cent game tokens all night",
   "timeLabel": "All night",
   "id": "w2-up-down-nashville-2",
-  "verified": "2026-12-01"
+  "verified": "2026-12-18"
  },
  {
   "barId": "up-down-nashville",
@@ -2280,7 +2282,7 @@
   "time": "15:00",
   "source": "https://updownarcadebar.com/nashville/",
   "deals": "$2 pizza slices; 20 free tokens for the first 100 people",
-  "verified": "2026-12-01",
+  "verified": "2026-12-18",
   "id": "w2-up-down-nashville-3"
  },
  {
@@ -2294,7 +2296,7 @@
   "time": "11:00",
   "source": "https://updownarcadebar.com/nashville/",
   "id": "w2-up-down-nashville-4",
-  "verified": "2026-12-01"
+  "verified": "2026-12-18"
  },
  {
   "barId": "up-down-nashville",
@@ -2308,7 +2310,7 @@
   "source": "https://updownarcadebar.com/nashville/",
   "deals": "$30 six-pack of domestic cans",
   "timeLabel": "All day",
-  "verified": "2026-12-01",
+  "verified": "2026-12-18",
   "id": "w2-up-down-nashville-5"
  },
  {
@@ -2607,9 +2609,9 @@
    4
   ],
   "time": "19:00",
-  "source": "https://borchettaspirits.com/pages/berry-hill",
+  "source": "https://www.visitmusiccity.com/nashville-businesses/big-machine-distillery-tavern/13008",
   "id": "w2-big-machine-distillery-0",
-  "verified": "2026-12-02"
+  "verified": "2026-12-18"
  },
  {
   "barId": "tailgate-demonbreun",
@@ -2987,8 +2989,8 @@
    6
   ],
   "time": "18:00",
-  "source": "https://bluebirdcafe.com/about/hours/",
-  "verified": "2026-12-02"
+  "source": "https://bluebirdcafe.com/About",
+  "verified": "2026-12-18"
  },
  {
   "id": "w3-bluebird-cafe-1",
@@ -3000,8 +3002,8 @@
    0
   ],
   "time": "20:00",
-  "source": "https://bluebirdcafe.com/about/hours/",
-  "verified": "2026-12-02"
+  "source": "https://bluebirdcafe.com/About",
+  "verified": "2026-12-18"
  },
  {
   "id": "w3-bluebird-cafe-2",
@@ -3013,8 +3015,8 @@
    1
   ],
   "time": "18:00",
-  "source": "https://bluebirdcafe.com/about/hours/",
-  "verified": "2026-12-02"
+  "source": "https://bluebirdcafe.com/About",
+  "verified": "2026-12-18"
  },
  {
   "id": "w3-listening-room-cafe-0",
@@ -3066,7 +3068,7 @@
   ],
   "time": "19:00",
   "source": "https://www.thestillery.com/locations/midtown-nashville",
-  "verified": "2026-12-02"
+  "verified": "2026-12-18"
  },
  {
   "id": "w3-the-stillery-midtown-1",
@@ -3079,7 +3081,7 @@
   ],
   "time": "18:00",
   "source": "https://www.thestillery.com/locations/midtown-nashville",
-  "verified": "2026-12-02"
+  "verified": "2026-12-18"
  },
  {
   "id": "w3-the-basement-0",
@@ -4345,7 +4347,7 @@
   "time": "11:00",
   "deals": "$7.99 small cheese pizza, $8.99 small pepperoni, $9.99 sandwiches (dine-in)",
   "source": "https://www.tailgatebeer.com/specials",
-  "verified": "2026-12-02"
+  "verified": "2026-12-18"
  },
  {
   "id": "hh4-tailgate-east-0",
@@ -4363,7 +4365,7 @@
   "time": "11:00",
   "deals": "$7.99 small cheese pizza, $8.99 small pepperoni, $9.99 sandwiches (dine-in)",
   "source": "https://www.tailgatebeer.com/specials",
-  "verified": "2026-12-02"
+  "verified": "2026-12-18"
  },
  {
   "id": "hh4-tailgate-germantown-0",
@@ -4381,7 +4383,7 @@
   "time": "11:00",
   "deals": "$7.99 small cheese pizza, $8.99 small pepperoni, $9.99 sandwiches (dine-in)",
   "source": "https://www.tailgatebeer.com/specials",
-  "verified": "2026-12-02"
+  "verified": "2026-12-18"
  },
  {
   "id": "hh4-the-lipstick-lounge-0",
@@ -4424,9 +4426,9 @@
    6
   ],
   "time": "11:00",
-  "source": "https://virginhotels.com/nashville/events",
-  "verified": "2026-12-01",
-  "timeLabel": "11 AM–4 PM"
+  "source": "https://virginhotels.com/nashville/entertainment",
+  "verified": "2026-12-18",
+  "timeLabel": "11 AM–3 PM"
  },
  {
   "id": "wk-garage-sale-bar-0",
@@ -4799,15 +4801,15 @@
   "id": "wk-bluebird-cafe-1",
   "barId": "bluebird-cafe",
   "type": "music",
-  "title": "Blue Monday (late show)",
+  "title": "Monday Blues show (late show)",
   "weekly": true,
   "days": [
    1
   ],
   "time": "21:00",
   "deals": "Blues show; doors 8:30 PM",
-  "source": "https://bluebirdcafe.com/about/hours/",
-  "verified": "2026-12-02"
+  "source": "https://bluebirdcafe.com/faq",
+  "verified": "2026-12-18"
  },
  {
   "id": "hh4-the-stillery-midtown-0",
@@ -4839,14 +4841,14 @@
   "time": "12:00",
   "deals": "Rotating performers",
   "source": "https://www.thestillery.com/locations/midtown-nashville",
-  "verified": "2026-12-02",
+  "verified": "2026-12-18",
   "timeLabel": "Noon–10 PM"
  },
  {
   "id": "wk-the-stillery-midtown-1",
   "barId": "the-stillery-midtown",
   "type": "music",
-  "title": "Sunday live music (3 sets)",
+  "title": "Sunday live music (2 sets)",
   "weekly": true,
   "days": [
    0
@@ -4854,8 +4856,8 @@
   "time": "12:00",
   "deals": "Rotating performers",
   "source": "https://www.thestillery.com/locations/midtown-nashville",
-  "verified": "2026-12-02",
-  "timeLabel": "Noon–9 PM"
+  "verified": "2026-12-18",
+  "timeLabel": "Noon–6 PM"
  },
  {
   "id": "wk-bottle-cap-0",
@@ -4898,8 +4900,8 @@
   ],
   "time": "09:00",
   "deals": "Brunch with live music",
-  "source": "https://borchettaspirits.com/pages/berry-hill",
-  "verified": "2026-12-02",
+  "source": "https://www.visitmusiccity.com/nashville-businesses/big-machine-distillery-tavern/13008",
+  "verified": "2026-12-18",
   "timeLabel": "9 AM–3 PM"
  },
  {
@@ -6777,5 +6779,19 @@
   "deals": "Free show",
   "source": "https://the5spotnashville.com/shows/27683/",
   "verified": "2026-12-16"
+ },
+ {
+  "id": "wk-commons-club-1",
+  "barId": "commons-club",
+  "type": "music",
+  "title": "Friday Sounds (6–9 PM)",
+  "weekly": true,
+  "days": [
+   5
+  ],
+  "time": "18:00",
+  "deals": "Live sets from up-and-coming artists",
+  "source": "https://virginhotels.com/nashville/entertainment",
+  "verified": "2026-12-18"
  }
 ]

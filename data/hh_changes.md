@@ -642,3 +642,27 @@ Bars (22 checked, no adds/removals):
 - Confirmed on bar's own source (source/verified updated): Tin Roof (8), Lowbar (happy hour, trivia), Brewhouse West (3), Commodore Grille happy hour, Beyond the Edge (5), Canvas (2), Maggie's Place (3), Neighbors Gulch/Germantown/Sylvan Park (6 each), Pearl Diver (3), Von Elrod's (3)
 - No weekly events listed on own site (unchanged): Attaboy, Bobby's Idle Hour, Bringle's, Nashville Palace, Patterson House, The Stage, Dino's
 - Still unconfirmed: Tin Roof Buscall writers round (MusicRow says it left Tin Roof in June 2024), Never Never happy hour, Embers (2; site unreachable), Lowbar karaoke, Brewhouse West karaoke, TNTs karaoke, Commodore songwriter nights (2)
+
+## 2026-12-18 (Morning check)
+
+Note: pourcastapp.com and most bar/host websites could not be fetched this run (fetch permission timed out; the site host is also outside the shell's allowed network). Deploy workflow runs are green. Only pages returned by web search loaded. Rotation took the 22 oldest-checked bars (Nov 30–Dec 4), since the guide-sourced group was all rechecked Dec 16–17.
+
+Pop-ups:
+- Whiskey Wonderland: source → https://www.visitmusiccity.com/nashville-events/whiskey-wonderland/b1f1b58ed7de11f1a7f2 (dates, hours, Christmas closure, reservations match)
+- Alpine Village: source → https://www.noelle-nashville.com/events/alpine-village-rare-bird/ (canonical URL; dates, Mon–Thu hours, no reservations match)
+- Elevate Lodge: source → https://www.visitmusiccity.com/media/press-release/2026/nashvilles-rooftop-igloos-return-nov-27-nash-debuts-elevate-lodge (all details match)
+- Pushing Poinsettias: source → Nov 5, 2026 press release (dates, $5 cover, Dec 24–25 closure match; Wed close conflict still open)
+- Re-confirmed (verified → today): Santa Baby, Snow Globe Bungalow, Grand & Gilded, Nowhere for the Holidays, Disco at the Summit, Life at the Lodge, Jackalope, Alpine House, Bavarian Winter Wonderland
+- Conflicts left as is: Santa's Backroom days (visitmusiccity: Wed–Sun; goodnightnashville.com yesterday: daily); Elf'd Up After Dark days (Virgin's After Dark page: "event dates vary"; Elf'd Up page: Fri–Sat); Santa Baby Fri–Sat hours (visitmusiccity 4 PM–1 AM vs Noelle 5 PM–1:30 AM); Alpine House "weekdays/weekends" wording
+- Not confirmed: Geist, Christmas in Heaven, Honky Tonk Hideaway, Santa's Boondock, Clark's Cheer Works, Curling Over Broadway, Carols & Barrels, Saint Nicky's, Jingle Barrel
+
+Games next 48h: all unchanged — Gasparilla Bowl 1:30 PM ESPN, Indiana at BYU 7 PM ESPN, Iowa at Tennessee 11 AM ABC/ESPN, Boise State at Texas 2:30 PM TNT (espnpressroom.com, gasparillabowl.com); Predators at Rangers 6 PM CT (sportbusy, surprisesports); Seahawks at Eagles 4 PM FOX, Bears at Bills 7:20 PM CBS (programminginsider.com, seatgeek); Liverpool v Tottenham 11:30 AM CT (liverpoolfc.com 5:30 PM GMT; theScore NBC)
+
+Bars:
+- Commons Club: Local Love Happy Hour Mon–Fri 5–7 PM, $1 oysters/$7 wine → daily 3–6 PM, $2 oysters/$8 house wine; Funky Brunch 11 AM–4 PM → 11 AM–3 PM; added Fri 6–9 PM Friday Sounds; Lucky Money Monday confirmed (https://virginhotels.com/nashville/entertainment)
+- Bluebird Cafe: "Blue Monday" → "Monday Blues show" (9 PM); In the Round Tue–Sat, Sunday Writers Night 8 PM, Monday Open Mic 6 PM confirmed (https://bluebirdcafe.com/About, https://bluebirdcafe.com/faq)
+- Stillery Midtown: Sunday live music noon–9 PM (3 sets) → noon–6 PM (2 sets); Write My Wrongs Tue, The Get Up Wed, Fri–Sat sets confirmed (https://www.thestillery.com/locations/midtown-nashville)
+- Up-Down: all 6 daily specials confirmed (https://updownarcadebar.com/nashville/)
+- TailGate (3 taprooms): Wed half-price pizza and weekday lunch deal confirmed (https://www.tailgatebeer.com/specials)
+- Big Machine Distillery: Thu trivia and weekend brunch confirmed on its Visit Music City business listing
+- Still unconfirmed (bar sites blocked): Streetcar Taps, Garage Sale Bar, M.L.Rose (4), Germantown Pub, Bottle Cap, Frankie J's, Nudie's, Skull's, Whiskey Row, Commons Club Tue Sam's Jams, Bluebird Sunday Spotlight, TailGate trivia (3), Big Machine happy hour, Stillery happy hour; Duck Blind and 3rd & Lindsley have no weekly events and no own-site schedule found
