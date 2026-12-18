@@ -1,17 +1,4 @@
 {
-  "2026-12-03": {
-    "good": "Chiefs at Rams",
-    "goodWhy": "Line: Chiefs -1.5. Arrowhead front stalls over SoFi.",
-    "goodTime": "19:15",
-    "goodTv": "Prime Video",
-    "drink": {
-      "name": "Close Talker",
-      "barId": "marsh-house",
-      "desc": "Chamomile vodka, espresso, cranberry, ginger and bitters",
-      "source": "https://qedhg-marshhouse.squarespace.com/drink",
-      "verified": "2026-12-03"
-    }
-  },
   "2026-12-04": {
     "good": "Texas Tech vs. Utah",
     "goodWhy": "Line: Utah -2.5. Red Raider front stalls over Arlington.",
@@ -205,6 +192,18 @@
       "hashtags": "#NashvilleCocktails #ThingsToDoInNashville #EastNashville #NashvilleDrinks",
       "banner": "WHERE NASHVILLE IS POURING  ·  THU, DEC 17",
       "tag": "ON THE BAR TVs TONIGHT"
+    }
+  },
+  "2026-12-18": {
+    "good": "Indiana at BYU (CFP First Round)",
+    "goodWhy": "Line: BYU -1.5. Hoosier front meets a Provo cold snap.",
+    "bad": "Cincinnati vs. Alabama (Gasparilla Bowl)",
+    "badWhy": "Line: Bama -16. Crimson Tide surge floods Tampa Bay.",
+    "drink": {
+      "name": "Spiced Pear Mule",
+      "barId": "happy-does",
+      "desc": "Pear-infused vodka, ginger beer and lime",
+      "source": "https://www.happydoesnash.com/drink-menu"
     }
   }
 }
