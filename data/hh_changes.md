@@ -666,3 +666,7 @@ Bars:
 - TailGate (3 taprooms): Wed half-price pizza and weekday lunch deal confirmed (https://www.tailgatebeer.com/specials)
 - Big Machine Distillery: Thu trivia and weekend brunch confirmed on its Visit Music City business listing
 - Still unconfirmed (bar sites blocked): Streetcar Taps, Garage Sale Bar, M.L.Rose (4), Germantown Pub, Bottle Cap, Frankie J's, Nudie's, Skull's, Whiskey Row, Commons Club Tue Sam's Jams, Bluebird Sunday Spotlight, TailGate trivia (3), Big Machine happy hour, Stillery happy hour; Duck Blind and 3rd & Lindsley have no weekly events and no own-site schedule found
+
+## 2026-12-19 (Morning check)
+
+No changes. Web page fetching was blocked this run (permission prompt timed out), and pourcastapp.com is outside the shell's allowed network, so no pop-up, game or bar page could be read. Nothing was verified and lastChecked was not advanced. Health: games listed through Dec 21; Weekly games (Dec 14), Picks (Dec 18) and Morning check (Dec 18) commits fresh; latest deploy and social runs succeeded.
