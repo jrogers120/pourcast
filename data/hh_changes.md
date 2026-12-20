@@ -670,3 +670,23 @@ Bars:
 ## 2026-12-19 (Morning check)
 
 No changes. Web page fetching was blocked this run (permission prompt timed out), and pourcastapp.com is outside the shell's allowed network, so no pop-up, game or bar page could be read. Nothing was verified and lastChecked was not advanced. Health: games listed through Dec 21; Weekly games (Dec 14), Picks (Dec 18) and Morning check (Dec 18) commits fresh; latest deploy and social runs succeeded.
+
+## 2026-12-20 (Morning check)
+
+Note: pourcastapp.com could not be fetched (permission prompt unanswered, 2nd day); deploy and social runs are green. Bar and host pages loaded only when they came up in web search. Rotation took the 22 oldest-checked bars (Dec 4–7), since the guide-sourced group was all rechecked Dec 16–17.
+
+Pop-ups:
+- Re-confirmed (verified → today): Whiskey Wonderland, Santa Baby, Alpine Village, Grand & Gilded, Jackalope, Elevate Lodge, Nowhere for the Holidays, Disco at the Summit, Life at the Lodge (dates), Jingle Barrel (hours)
+- Conflicts left as is: Bavarian Winter Wonderland start (Fogg Street site: Nov 16; file: Dec 5); Alpine House end (OpenTable Jan 3 vs visitmusiccity Dec 31); Santa's Backroom days (visitmusiccity Wed–Sun); Santa Baby Fri–Sat hours; Pushing Poinsettias Wed close (release: 2 AM); Saint Nicky's reservations (guide says walk-in only)
+- Not confirmed on host sources: Geist, Christmas in Heaven, Honky Tonk Hideaway, Santa's Boondock, Clark's Cheer Works (stored source looks unrelated), Curling Over Broadway, Carols & Barrels (Whiskey Trail names Old Forge Distillery as host), Saint Nicky's, Snow Globe Bungalow end date, Elf'd Up end date
+
+Games next 48h: no changes. NFL Week 15 times match programminginsider.com; Arsenal v Man Utd 10:30 AM CT NBC/Peacock and Chelsea v Aston Villa Mon 2 PM CT USA (nbcsports, chelseafc.com); Predators at Devils 6 PM CT (ESPN, sportbusy). Falcons at Commanders network conflict: listed FOX, programminginsider says CBS — left as is.
+
+Bars (22 checked):
+- Marsh House happy hour deals: "$7 pumpkin arancini" → "$9 broiled oysters, $8 fried halloumi" (https://www.marshhouserestaurant.com/happyhour)
+- Folk Apéro Hour deals: "$10 wine by the glass, $40 bottles…" → "$4 drafts, $10 cocktails, natural wine, $4–$12 snacks" (https://www.goodasfolk.com/happy-hour-east-nashville)
+- Acme Feed & Seed: "ACME Radio Live vinyl DJs" → "ACME Radio Live DJs" (https://www.acmefeedandseed.com/floor-2-happy-hour)
+- Added Crow's Nest weekend beer specials Fri–Sun (https://crowsnestnashville.com/specials)
+- Added Tennessee Brew Works Open Mic Mondays 6–8 PM (https://www.tnbrew.com/live-music)
+- Confirmed on bar's own source: Tootsie's, Rosie's (2), Cherries, Crow's Nest (3), Lockeland Table, Standard Proof, Tin Roof Broadway (3), Bourbon Street (3), Tennessee Brew Works (5), The Goat (2), Listening Room (2), Jason Aldean's (2), Living Waters West, Robert's, Station Inn, Lonnie's, Rudy's (2 happy hours), Acme (3), Bastion
+- Still unconfirmed: AJ's karaoke start time, Bourbon Street nightly Corey Mac 10 PM and Meg Williams 6:30 PM sets (not on current calendar), TN Brew Works writer's showcase time, Song Suffragettes (Listening Room), Rudy's Sunday jazz jam (holiday show this week)

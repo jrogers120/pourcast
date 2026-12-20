@@ -133,9 +133,9 @@
    3
   ],
   "time": "18:30",
-  "source": "https://www.livingwatersbrewing.com/",
+  "source": "https://livingwatersbrewing.com/",
   "id": "w-living-waters-brewing-west-11",
-  "verified": "2026-12-06"
+  "verified": "2026-12-20"
  },
  {
   "barId": "pearl-diver",
@@ -1132,7 +1132,7 @@
   "deals": "$8 cocktails, wine & beer, $8 snacks; proceeds help local school PTOs",
   "type": "happy",
   "source": "https://www.lockelandtable.com/community",
-  "verified": "2026-12-04"
+  "verified": "2026-12-20"
  },
  {
   "id": "hh2-never-never-0",
@@ -1211,7 +1211,7 @@
   "deals": "$17 whiskey flights (reg. $27); $10 off a bottle with a flight",
   "type": "happy",
   "source": "https://www.standardproofwhiskey.com/nashville",
-  "verified": "2026-12-04"
+  "verified": "2026-12-20"
  },
  {
   "id": "hh2-the-treehouse-0",
@@ -1245,10 +1245,10 @@
   ],
   "time": "17:00",
   "title": "Apéro Hour (5–6 PM)",
-  "deals": "$10 wine by the glass, $40 bottles, $10 cocktails, $4 drafts, $4–$12 food",
+  "deals": "$4 drafts, $10 cocktails, natural wine, $4–$12 snacks",
   "type": "happy",
-  "source": "https://www.goodasfolk.com/menu",
-  "verified": "2026-12-04"
+  "source": "https://www.goodasfolk.com/happy-hour-east-nashville",
+  "verified": "2026-12-20"
  },
  {
   "id": "hh2-marsh-house-0",
@@ -1263,10 +1263,10 @@
   ],
   "time": "17:00",
   "title": "Happy hour (5–7 PM)",
-  "deals": "$1.50 oysters, $7 pumpkin arancini, $3 High Life ponies, $9 wine, $5 bubbles, $11 cocktail",
+  "deals": "$1.50 oysters, $9 broiled oysters, $8 fried halloumi, $3 High Life ponies, $9 wine, $5 bubbles, $11 cocktail",
   "type": "happy",
   "source": "https://www.marshhouserestaurant.com/happyhour",
-  "verified": "2026-12-04"
+  "verified": "2026-12-20"
  },
  {
   "id": "hh2-martha-my-dear-0",
@@ -1307,7 +1307,7 @@
   "type": "happy",
   "source": "https://cherriesnashville.com/menu",
   "timeLabel": "Open–8 PM",
-  "verified": "2026-12-04"
+  "verified": "2026-12-20"
  },
  {
   "id": "hh2-von-elrod-s-beer-hall-kitchen-0",
@@ -1341,7 +1341,7 @@
   "deals": "50% off appetizers, beers, well & call liquor",
   "type": "happy",
   "source": "https://tinroofbroadway.com/food-drinks/",
-  "verified": "2026-12-04"
+  "verified": "2026-12-20"
  },
  {
   "id": "hh2-tin-roof-broadway-1",
@@ -1359,7 +1359,7 @@
   "deals": "$5 house liquors, $5 domestic beers, $5 Sun Cruisers",
   "type": "happy",
   "source": "https://tinroofbroadway.com/food-drinks/",
-  "verified": "2026-12-04"
+  "verified": "2026-12-20"
  },
  {
   "id": "hh2-tin-roof-broadway-2",
@@ -1374,7 +1374,7 @@
   "deals": "$20 mimosa buckets; Sunday 2-for-1 Bloody Marys & screwdrivers",
   "type": "happy",
   "source": "https://tinroofbroadway.com/food-drinks/",
-  "verified": "2026-12-04"
+  "verified": "2026-12-20"
  },
  {
   "id": "hh2-odies-0",
@@ -2048,9 +2048,9 @@
    0
   ],
   "time": "19:00",
-  "source": "https://stationinn.com/events",
+  "source": "https://stationinn.com/events/",
   "id": "w2-station-inn-0",
-  "verified": "2026-12-06"
+  "verified": "2026-12-20"
  },
  {
   "barId": "rudy-s-jazz-room",
@@ -2105,7 +2105,7 @@
   "time": "18:30",
   "source": "https://www.robertswesternworld.com/faq",
   "id": "w2-robert-s-western-world-0",
-  "verified": "2026-12-06"
+  "verified": "2026-12-20"
  },
  {
   "barId": "tootsie-s-orchid-lounge",
@@ -2124,7 +2124,7 @@
   "time": "09:30",
   "source": "https://www.tootsies.net/faq",
   "id": "w2-tootsie-s-orchid-lounge-0",
-  "verified": "2026-12-04"
+  "verified": "2026-12-20"
  },
  {
   "barId": "nudie-s-honky-tonk",
@@ -2158,7 +2158,7 @@
   "time": "11:00",
   "source": "https://jasonaldeansbar.com/nashville/music/",
   "id": "w2-jason-aldean-s-kitchen-rooftop-bar-0",
-  "verified": "2026-12-06"
+  "verified": "2026-12-20"
  },
  {
   "barId": "jason-aldean-s-kitchen-rooftop-bar",
@@ -2174,7 +2174,7 @@
   "time": "10:00",
   "source": "https://jasonaldeansbar.com/nashville/music/",
   "id": "w2-jason-aldean-s-kitchen-rooftop-bar-1",
-  "verified": "2026-12-06"
+  "verified": "2026-12-20"
  },
  {
   "barId": "bourbon-street-blues-boogie-bar",
@@ -2428,7 +2428,7 @@
   "time": "20:00",
   "source": "https://crowsnestnashville.com/specials",
   "id": "w2-crows-nest-0",
-  "verified": "2026-12-04"
+  "verified": "2026-12-20"
  },
  {
   "barId": "beyond-the-edge",
@@ -2650,7 +2650,7 @@
   "time": "17:00",
   "source": "https://www.tnbrew.com/taproom",
   "id": "w2-tennessee-brew-works-0",
-  "verified": "2026-12-05"
+  "verified": "2026-12-20"
  },
  {
   "barId": "the-goat-germantown",
@@ -2661,10 +2661,10 @@
    0
   ],
   "time": "19:00",
-  "source": "https://www.lcgoat.com/happenings/trivia-night-at-germantown",
+  "source": "https://www.lcgoat.com/happenings/rs3r8752cllkr9s-cajwf-fz3nt",
   "id": "w2-the-goat-germantown-0",
   "deals": "Free to play",
-  "verified": "2026-12-05"
+  "verified": "2026-12-20"
  },
  {
   "barId": "monday-night-brewing-germantown",
@@ -2850,7 +2850,7 @@
   "time": "18:00",
   "source": "https://lonnieswesternroom.com/",
   "id": "w2-lonnies-western-room-0",
-  "verified": "2026-12-06"
+  "verified": "2026-12-20"
  },
  {
   "barId": "ms-kellis-karaoke-bar",
@@ -2922,7 +2922,7 @@
   "time": "21:00",
   "source": "https://rosiestwinkegs.com/to-go-info-and-more/",
   "id": "w2-rosies-twin-kegs-0",
-  "verified": "2026-12-04"
+  "verified": "2026-12-20"
  },
  {
   "barId": "rosies-twin-kegs",
@@ -2935,7 +2935,7 @@
   "time": "21:00",
   "source": "https://rosiestwinkegs.com/to-go-info-and-more/",
   "id": "w2-rosies-twin-kegs-1",
-  "verified": "2026-12-04"
+  "verified": "2026-12-20"
  },
  {
   "barId": "brewhouse-west",
@@ -3415,7 +3415,7 @@
   "time": "16:30",
   "deals": "Half-price drafts, $10 nachos, $10 hot chicken bites (1st & 2nd floors)",
   "source": "https://www.acmefeedandseed.com/floor-2-happy-hour",
-  "verified": "2026-12-07"
+  "verified": "2026-12-20"
  },
  {
   "id": "hh4-acme-feed-seed-1",
@@ -3435,7 +3435,7 @@
   "time": "11:00",
   "deals": "$3 Busch Light & Montucky, $4 Acme lager & Jell-O shots, $5 frosé, $6 signature shots, $10 Dickel & Pickle, $10 Pancho & Lefty",
   "source": "https://www.acmefeedandseed.com/floor-2-happy-hour",
-  "verified": "2026-12-07",
+  "verified": "2026-12-20",
   "timeLabel": "All day"
  },
  {
@@ -3454,7 +3454,7 @@
   "time": "17:00",
   "deals": "Happy hour at the Big Bar (deals not listed)",
   "source": "https://www.bastionnashville.com/bigbar",
-  "verified": "2026-12-07"
+  "verified": "2026-12-20"
  },
  {
   "id": "hh4-beyond-the-edge-0",
@@ -3530,7 +3530,7 @@
   "time": "16:00",
   "deals": "2-for-1 wells",
   "source": "https://bourbonstreetbluesandboogiebar.com/faq/index",
-  "verified": "2026-12-05"
+  "verified": "2026-12-20"
  },
  {
   "id": "hh4-bourbon-street-blues-boogie-bar-1",
@@ -3548,7 +3548,7 @@
   "time": "11:30",
   "deals": "2-for-1 wells",
   "source": "https://bourbonstreetbluesandboogiebar.com/faq/index",
-  "verified": "2026-12-05"
+  "verified": "2026-12-20"
  },
  {
   "id": "hh4-canvas-0",
@@ -4043,7 +4043,7 @@
   "time": "15:00",
   "deals": "$5 draft beers (house beers under 7% ABV), $7 house red or white wine, well drink and mocktail specials",
   "source": "https://www.tnbrew.com/wp-content/uploads/2026/11/Nashville-Happy-Hour-Menu-2026.pdf",
-  "verified": "2026-12-05"
+  "verified": "2026-12-20"
  },
  {
   "id": "hh4-tennessee-brew-works-1",
@@ -4057,7 +4057,7 @@
   "time": "11:00",
   "deals": "$5 off pitchers, drink specials",
   "source": "https://www.tnbrew.com/taproom",
-  "verified": "2026-12-05"
+  "verified": "2026-12-20"
  },
  {
   "id": "hh4-tennessee-brew-works-2",
@@ -4072,7 +4072,7 @@
   "deals": "Half off spirits over $13",
   "timeLabel": "All day",
   "source": "https://www.tnbrew.com/live-music",
-  "verified": "2026-12-05"
+  "verified": "2026-12-20"
  },
  {
   "id": "hh4-tennessee-brew-works-3",
@@ -4087,7 +4087,7 @@
   "deals": "2-for-1 craft beers",
   "timeLabel": "6–8 PM",
   "source": "https://www.tnbrew.com/taproom",
-  "verified": "2026-12-05"
+  "verified": "2026-12-20"
  },
  {
   "id": "s-2026-11-18-ole-red-cma-after-party",
@@ -4237,7 +4237,7 @@
   "time": "16:00",
   "deals": "Happy hour deals with free live music in the front bar (prices not listed)",
   "source": "https://www.listeningroomcafe.com/faqs",
-  "verified": "2026-12-05"
+  "verified": "2026-12-20"
  },
  {
   "id": "hh4-the-goat-germantown-0",
@@ -4257,7 +4257,7 @@
   "time": "15:00",
   "deals": "$6 house wines, $7 cocktails, $2 off all drafts",
   "source": "https://www.lcgoat.com/locations/germantown",
-  "verified": "2026-12-05"
+  "verified": "2026-12-20"
  },
  {
   "id": "hh4-nobles-0",
@@ -4551,7 +4551,7 @@
   ],
   "time": "19:30",
   "source": "https://bourbonstreetbluesandboogiebar.com/faq/index",
-  "verified": "2026-12-05",
+  "verified": "2026-12-20",
   "timeLabel": "Sign-up 7:30 PM",
   "deals": "Open jam"
  },
@@ -4780,7 +4780,7 @@
   "time": "10:30",
   "deals": "Brunch 10 AM–3 PM with live shows at 10:30 AM and 1 PM",
   "source": "https://www.listeningroomcafe.com/faqs",
-  "verified": "2026-12-05",
+  "verified": "2026-12-20",
   "timeLabel": "10:30 AM & 1 PM"
  },
  {
@@ -4920,7 +4920,7 @@
   "time": "14:00",
   "deals": "$1 off drafts and cocktails, $5 wells, $6 house wine",
   "source": "https://crowsnestnashville.com/specials",
-  "verified": "2026-12-04"
+  "verified": "2026-12-20"
  },
  {
   "id": "wk-crows-nest-0",
@@ -4934,7 +4934,7 @@
   "time": "",
   "deals": "BOGO wine and draft beer",
   "source": "https://crowsnestnashville.com/specials",
-  "verified": "2026-12-04",
+  "verified": "2026-12-20",
   "timeLabel": "All day"
  },
  {
@@ -5052,8 +5052,8 @@
   ],
   "time": "17:00",
   "deals": "$8 wells, $8 house wines",
-  "source": "https://www.rudysjazzroom.com/",
-  "verified": "2026-12-06"
+  "source": "https://rudysjazzroom.com/",
+  "verified": "2026-12-20"
  },
  {
   "id": "hh4-rudy-s-jazz-room-1",
@@ -5066,8 +5066,8 @@
   ],
   "time": "21:00",
   "deals": "$8 Cuba Libres; $12 Estrella + Lunazul Blanco shot",
-  "source": "https://www.rudysjazzroom.com/",
-  "verified": "2026-12-06"
+  "source": "https://rudysjazzroom.com/",
+  "verified": "2026-12-20"
  },
  {
   "id": "wk-green-light-0",
@@ -5206,7 +5206,7 @@
   "id": "wk-acme-feed-seed-0",
   "barId": "acme-feed-seed",
   "type": "music",
-  "title": "ACME Radio Live vinyl DJs (4:30–6:30 PM)",
+  "title": "ACME Radio Live DJs (4:30–6:30 PM)",
   "weekly": true,
   "days": [
    4
@@ -5214,7 +5214,7 @@
   "time": "16:30",
   "deals": "2nd floor, during happy hour",
   "source": "https://www.acmefeedandseed.com/floor-2-happy-hour",
-  "verified": "2026-12-07"
+  "verified": "2026-12-20"
  },
  {
   "id": "wk-strega-0",
@@ -6793,5 +6793,36 @@
   "deals": "Live sets from up-and-coming artists",
   "source": "https://virginhotels.com/nashville/entertainment",
   "verified": "2026-12-18"
+ },
+ {
+  "id": "wk-crows-nest-1",
+  "barId": "crows-nest",
+  "type": "special",
+  "title": "Weekend beer specials",
+  "weekly": true,
+  "days": [
+   0,
+   5,
+   6
+  ],
+  "time": "",
+  "timeLabel": "All day",
+  "deals": "$26 domestic and $28 import buckets, $14 pitchers, $25 mimosa deal",
+  "source": "https://crowsnestnashville.com/specials",
+  "verified": "2026-12-20"
+ },
+ {
+  "id": "wk-tennessee-brew-works-0",
+  "barId": "tennessee-brew-works",
+  "type": "music",
+  "title": "Open Mic Mondays (6–8 PM)",
+  "weekly": true,
+  "days": [
+   1
+  ],
+  "time": "18:00",
+  "deals": "Sign-ups 5:30 PM, free",
+  "source": "https://www.tnbrew.com/live-music",
+  "verified": "2026-12-20"
  }
 ]
