@@ -268,5 +268,11 @@
   "barId": "barrel-proof",
   "desc": "Rum, peach amaro, blanc vermouth and eucalyptus",
   "source": "https://www.barrelproofnash.com/menu"
+ },
+ {
+  "name": "Spicy Saddle",
+  "barId": "garage-sale-bar",
+  "desc": "Jalapeño-pineapple tequila, lime, triple sec and simple syrup",
+  "source": "https://www.garagesalebar.com/menu"
  }
 ]
