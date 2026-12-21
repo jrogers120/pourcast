@@ -276,7 +276,7 @@
   "time": "16:00",
   "deals": "$1 slices, $3 draft beer, $2 off wells",
   "source": "https://www.stregabar.com/menu",
-  "verified": "2026-12-07"
+  "verified": "2026-12-21"
  },
  {
   "id": "k-wild-beaver-5",
@@ -883,8 +883,8 @@
   "title": "Happy hour (3–6 PM)",
   "deals": "$4 draft beers, $5 house wines, $8 draft & frozen cocktails",
   "type": "happy",
-  "source": "https://jaspers.restaurant/wp-content/uploads/2026/10/Jaspers_Menu_10.2026.pdf",
-  "verified": "2026-12-07"
+  "source": "https://jaspers.restaurant/wp-content/uploads/2021/04/Jaspers-Menu-8.6.2026.pdf",
+  "verified": "2026-12-21"
  },
  {
   "id": "hh2-jaspers-1",
@@ -898,7 +898,7 @@
   "deals": "BOGO pizza",
   "type": "happy",
   "source": "https://jaspers.restaurant/specials/",
-  "verified": "2026-12-07"
+  "verified": "2026-12-21"
  },
  {
   "id": "hh2-jaspers-2",
@@ -912,7 +912,7 @@
   "deals": "$10 burgers",
   "type": "happy",
   "source": "https://jaspers.restaurant/specials/",
-  "verified": "2026-12-07"
+  "verified": "2026-12-21"
  },
  {
   "id": "hh2-jaspers-3",
@@ -927,7 +927,7 @@
   "type": "happy",
   "source": "https://jaspers.restaurant/specials/",
   "timeLabel": "All day",
-  "verified": "2026-12-07"
+  "verified": "2026-12-21"
  },
  {
   "id": "hh2-maggie-s-place-0",
@@ -1286,7 +1286,7 @@
   "deals": "$10 cocktails, $2 off wine, $1 off beer",
   "type": "happy",
   "source": "https://www.marthasnashville.com/",
-  "verified": "2026-12-07"
+  "verified": "2026-12-21"
  },
  {
   "id": "hh2-cherries-0",
@@ -1408,7 +1408,7 @@
   "deals": "Happy hour drink specials",
   "type": "happy",
   "source": "https://www.happydoesnash.com/specials",
-  "verified": "2026-12-08"
+  "verified": "2026-12-21"
  },
  {
   "id": "hh2-happy-does-1",
@@ -1423,7 +1423,7 @@
   "type": "happy",
   "source": "https://www.happydoesnash.com/specials",
   "timeLabel": "From 5 PM",
-  "verified": "2026-12-08"
+  "verified": "2026-12-21"
  },
  {
   "id": "hh2-happy-does-2",
@@ -1438,7 +1438,7 @@
   "type": "happy",
   "source": "https://www.happydoesnash.com/specials",
   "timeLabel": "From 5 PM",
-  "verified": "2026-12-08"
+  "verified": "2026-12-21"
  },
  {
   "id": "hh2-happy-does-3",
@@ -1453,7 +1453,7 @@
   "type": "happy",
   "source": "https://www.happydoesnash.com/specials",
   "timeLabel": "Game days",
-  "verified": "2026-12-08"
+  "verified": "2026-12-21"
  },
  {
   "id": "hh2-neighbors-gulch-0",
@@ -1706,7 +1706,7 @@
   ],
   "time": "20:00",
   "source": "https://www.happydoesnash.com/specials",
-  "verified": "2026-12-08"
+  "verified": "2026-12-21"
  },
  {
   "barId": "happy-does",
@@ -1719,8 +1719,8 @@
   ],
   "time": "19:00",
   "deals": "Prizes: $75 / $50 / $25 gift cards",
-  "source": "https://www.happydoesnash.com/specials",
-  "verified": "2026-12-08"
+  "source": "https://www.nerdytalktrivia.com/locations/",
+  "verified": "2026-12-21"
  },
  {
   "id": "hh3-live-oak-1",
@@ -2467,7 +2467,7 @@
   "time": "19:00",
   "source": "https://www.nerdytalktrivia.com/locations/",
   "id": "w2-edleys-east-0",
-  "verified": "2026-12-10"
+  "verified": "2026-12-21"
  },
  {
   "barId": "the-pharmacy-burger-parlor-beer-garden",
@@ -2480,7 +2480,7 @@
   "time": "19:00",
   "source": "https://www.nerdytalktrivia.com/locations/",
   "id": "w2-the-pharmacy-burger-parlor-beer-garden-0",
-  "verified": "2026-12-11"
+  "verified": "2026-12-21"
  },
  {
   "barId": "von-elrod-s-beer-hall-kitchen",
@@ -2547,7 +2547,7 @@
   "time": "19:00",
   "source": "https://www.nerdytalktrivia.com/locations/",
   "id": "w2-boombozz-0",
-  "verified": "2026-12-10"
+  "verified": "2026-12-21"
  },
  {
   "barId": "streetcar-nations",
@@ -2637,7 +2637,7 @@
   "time": "19:00",
   "source": "https://www.nerdytalktrivia.com/locations/",
   "id": "w2-brotherly-love-0",
-  "verified": "2026-12-08"
+  "verified": "2026-12-21"
  },
  {
   "barId": "tennessee-brew-works",
@@ -2688,9 +2688,9 @@
    1
   ],
   "time": "19:00",
-  "source": "https://xulbeer.com/events/",
+  "source": "https://www.nerdytalktrivia.com/locations/",
   "id": "w2-xul-beer-0",
-  "verified": "2026-12-09"
+  "verified": "2026-12-21"
  },
  {
   "barId": "lowbar",
@@ -2716,7 +2716,7 @@
   "time": "19:00",
   "source": "https://www.nerdytalktrivia.com/locations/",
   "id": "w2-marble-fox-brewing-0",
-  "verified": "2026-12-09"
+  "verified": "2026-12-21"
  },
  {
   "barId": "broadcast-brewing",
@@ -2741,7 +2741,7 @@
   "time": "19:00",
   "source": "https://www.nerdytalktrivia.com/locations/",
   "id": "w2-new-heights-brewing-0",
-  "verified": "2026-12-08"
+  "verified": "2026-12-21"
  },
  {
   "barId": "southern-grist-brewing",
@@ -2767,7 +2767,7 @@
   "time": "20:00",
   "source": "https://www.nerdytalktrivia.com/locations/",
   "id": "w2-harding-house-brewing-0",
-  "verified": "2026-12-09"
+  "verified": "2026-12-21"
  },
  {
   "barId": "santa-s-pub",
@@ -2809,7 +2809,7 @@
   "time": "20:00",
   "source": "https://teddystavern.squarespace.com/entertainment/karaoke",
   "id": "w2-teddys-0",
-  "verified": "2026-12-08"
+  "verified": "2026-12-21"
  },
  {
   "barId": "garage-sale-bar",
@@ -3678,7 +3678,7 @@
   "title": "Happy hour (4–6 PM)",
   "deals": "$7 mini frozen margs, daiquiris, old fashioneds & scotch highballs",
   "source": "https://www.barrelproofnash.com/menu",
-  "verified": "2026-12-07"
+  "verified": "2026-12-21"
  },
  {
   "id": "hh4-brewhouse-west-0",
@@ -3749,7 +3749,7 @@
   "time": "12:00",
   "deals": "$1 off draft beer & well drinks",
   "source": "https://www.dukesbarnashville.com/",
-  "verified": "2026-12-07"
+  "verified": "2026-12-21"
  },
  {
   "id": "hh4-duke-s-1",
@@ -3770,7 +3770,7 @@
   "deals": "$7 beer and a shot, all the time",
   "timeLabel": "All day",
   "source": "https://www.dukesbarnashville.com/",
-  "verified": "2026-12-07"
+  "verified": "2026-12-21"
  },
  {
   "id": "hh4-drifters-0",
@@ -3836,7 +3836,7 @@
   "time": "16:00",
   "deals": "Happy hour specials (deals not listed)",
   "source": "https://thegreenlightbar.com/",
-  "verified": "2026-12-07"
+  "verified": "2026-12-21"
  },
  {
   "id": "hh4-l-a-jackson-0",
@@ -3851,9 +3851,9 @@
    4
   ],
   "time": "17:00",
-  "deals": "Happy hour (deals not listed)",
-  "source": "https://www.lajacksonbar.com/home",
-  "verified": "2026-12-07"
+  "deals": "$8 margarita, gimlet or daiquiri, $9 house wine, $8 boilermaker",
+  "source": "https://www.lajacksonbar.com/happy-hour",
+  "verified": "2026-12-21"
  },
  {
   "id": "hh4-l-a-jackson-1",
@@ -3867,8 +3867,8 @@
   "time": "14:00",
   "deals": "Happy hour all day (deals not listed)",
   "timeLabel": "All day",
-  "source": "https://www.lajacksonbar.com/home",
-  "verified": "2026-12-07"
+  "source": "https://www.lajacksonbar.com/happy-hour",
+  "verified": "2026-12-21"
  },
  {
   "id": "hh4-l-a-jackson-2",
@@ -3951,7 +3951,7 @@
   "time": "17:00",
   "deals": "$7 palomas, $8 Aperol spritz & old fashioned, $9 double cheeseburger, half-off wine bottles",
   "source": "https://www.rosemaryandbeautyqueen.com/happy-hour",
-  "verified": "2026-12-07"
+  "verified": "2026-12-21"
  },
  {
   "id": "hh4-rosemary-beauty-queen-1",
@@ -3966,7 +3966,7 @@
   "time": "17:00",
   "deals": "$7 palomas, $8 Aperol spritz & old fashioned, $9 double cheeseburger, half-off wine bottles",
   "source": "https://www.rosemaryandbeautyqueen.com/happy-hour",
-  "verified": "2026-12-07"
+  "verified": "2026-12-21"
  },
  {
   "id": "hh4-teddys-0",
@@ -4025,7 +4025,7 @@
   "time": "15:00",
   "deals": "$8 select cocktails & wine, $8 smashburger, $6 wings, $5 fries",
   "source": "https://www.lovesalibinashville.com/menu",
-  "verified": "2026-12-07"
+  "verified": "2026-12-21"
  },
  {
   "id": "hh4-tennessee-brew-works-0",
@@ -4989,7 +4989,7 @@
   "type": "happy",
   "source": "https://www.happydoesnash.com/specials",
   "timeLabel": "Game days",
-  "verified": "2026-12-08"
+  "verified": "2026-12-21"
  },
  {
   "id": "hh4-odies-0",
@@ -5082,7 +5082,7 @@
   "time": "19:00",
   "deals": "Free entry",
   "source": "https://thegreenlightbar.com/",
-  "verified": "2026-12-07"
+  "verified": "2026-12-21"
  },
  {
   "id": "hh4-brothers-bar-nashville-0",
@@ -5100,7 +5100,7 @@
   "time": "16:00",
   "deals": "$2 off wells, calls & domestic beer; $3 off appetizers",
   "source": "https://www.brothersbar.com/nashville",
-  "verified": "2026-12-07"
+  "verified": "2026-12-21"
  },
  {
   "id": "hh4-brothers-bar-nashville-1",
@@ -5114,7 +5114,7 @@
   "time": "21:00",
   "deals": "$6 double wells, $6 Corona/Modelo bottles, $6 Fireball shots",
   "source": "https://www.brothersbar.com/nashville",
-  "verified": "2026-12-07"
+  "verified": "2026-12-21"
  },
  {
   "id": "hh4-brothers-bar-nashville-2",
@@ -5128,7 +5128,7 @@
   "time": "16:00",
   "deals": "$5 cheeseburgers (dine-in); from 9 PM $5 Mich Ultra, $10 32oz pitchers",
   "source": "https://www.brothersbar.com/nashville",
-  "verified": "2026-12-07"
+  "verified": "2026-12-21"
  },
  {
   "id": "hh4-brothers-bar-nashville-3",
@@ -5142,7 +5142,7 @@
   "time": "21:00",
   "deals": "50¢ boneless & $1 bone-in wings (10 min, dine-in)",
   "source": "https://www.brothersbar.com/nashville",
-  "verified": "2026-12-07"
+  "verified": "2026-12-21"
  },
  {
   "id": "hh4-brothers-bar-nashville-4",
@@ -5154,9 +5154,9 @@
    4
   ],
   "time": "21:00",
-  "deals": "$3 wells, $3 domestic beer, $6 Vegas Bombs, $10 32oz pitchers",
+  "deals": "$4 wells, $4 domestic beer, $6 Vegas Bombs, $10 32oz pitchers",
   "source": "https://www.brothersbar.com/nashville",
-  "verified": "2026-12-07"
+  "verified": "2026-12-21"
  },
  {
   "id": "hh4-brothers-bar-nashville-5",
@@ -5171,7 +5171,7 @@
   "time": "21:00",
   "deals": "$5 Fireball shots Fri, $5 Cherry Bomb shots Sat",
   "source": "https://www.brothersbar.com/nashville",
-  "verified": "2026-12-07"
+  "verified": "2026-12-21"
  },
  {
   "id": "hh4-brothers-bar-nashville-6",
@@ -5183,9 +5183,9 @@
    0
   ],
   "time": "11:00",
-  "deals": "$12 32oz pitchers, $25 domestic beer pitchers",
+  "deals": "$12 32oz pitchers, $25 domestic beer buckets (5)",
   "source": "https://www.brothersbar.com/nashville",
-  "verified": "2026-12-07",
+  "verified": "2026-12-21",
   "timeLabel": "All day"
  },
  {
@@ -5200,7 +5200,7 @@
   "time": "21:00",
   "deals": "Half-price call drinks for service industry",
   "source": "https://www.brothersbar.com/nashville",
-  "verified": "2026-12-07"
+  "verified": "2026-12-21"
  },
  {
   "id": "wk-acme-feed-seed-0",
@@ -5228,7 +5228,7 @@
   "time": "18:00",
   "deals": "Free board games, Magic: The Gathering, Monday Night Football",
   "source": "https://www.stregabar.com/weekly-events",
-  "verified": "2026-12-07"
+  "verified": "2026-12-21"
  },
  {
   "id": "hh4-strega-0",
@@ -5242,7 +5242,7 @@
   "time": "16:00",
   "deals": "Half-price wine bottles",
   "source": "https://www.stregabar.com/weekly-events",
-  "verified": "2026-12-07",
+  "verified": "2026-12-21",
   "timeLabel": "All night"
  },
  {
@@ -5257,7 +5257,7 @@
   "time": "16:00",
   "deals": "$7 margs, daiquiris, old fashioneds & scotch highballs",
   "source": "https://www.barrelproofnash.com/happenings",
-  "verified": "2026-12-07",
+  "verified": "2026-12-21",
   "timeLabel": "All day"
  },
  {
@@ -5272,7 +5272,7 @@
   "time": "20:00",
   "deals": "",
   "source": "https://www.dukesbarnashville.com/",
-  "verified": "2026-12-07"
+  "verified": "2026-12-21"
  },
  {
   "id": "g-2026-12-14-john-dalys-0",
@@ -5295,7 +5295,7 @@
   ],
   "time": "19:00",
   "source": "https://www.nerdytalktrivia.com/locations/",
-  "verified": "2026-12-09",
+  "verified": "2026-12-21",
   "id": "wk-marble-fox-brewing-0"
  },
  {
@@ -6824,5 +6824,65 @@
   "deals": "Sign-ups 5:30 PM, free",
   "source": "https://www.tnbrew.com/live-music",
   "verified": "2026-12-20"
+ },
+ {
+  "barId": "strega",
+  "type": "happy",
+  "title": "Slice Night",
+  "weekly": true,
+  "days": [
+   2
+  ],
+  "time": "16:00",
+  "timeLabel": "All night",
+  "deals": "Free slice with any drink",
+  "source": "https://www.stregabar.com/weekly-events",
+  "id": "hh4-strega-1",
+  "verified": "2026-12-21"
+ },
+ {
+  "barId": "barrel-proof",
+  "type": "happy",
+  "title": "Tuesday scotch highballs",
+  "weekly": true,
+  "days": [
+   2
+  ],
+  "time": "16:00",
+  "timeLabel": "All day",
+  "deals": "$7 scotch highballs",
+  "source": "https://www.barrelproofnash.com/happenings",
+  "id": "hh4-barrel-proof-2",
+  "verified": "2026-12-21"
+ },
+ {
+  "barId": "barrel-proof",
+  "type": "happy",
+  "title": "Wednesday specials",
+  "weekly": true,
+  "days": [
+   3
+  ],
+  "time": "16:00",
+  "timeLabel": "All day",
+  "deals": "$7 batangas; Wing Wednesday: wings, fries and High Life pony for $15",
+  "source": "https://www.barrelproofnash.com/happenings",
+  "id": "hh4-barrel-proof-3",
+  "verified": "2026-12-21"
+ },
+ {
+  "barId": "barrel-proof",
+  "type": "happy",
+  "title": "Sunday daiquiris",
+  "weekly": true,
+  "days": [
+   0
+  ],
+  "time": "11:00",
+  "timeLabel": "All day",
+  "deals": "$7 Diplomático daiquiris",
+  "source": "https://www.barrelproofnash.com/happenings",
+  "id": "hh4-barrel-proof-4",
+  "verified": "2026-12-21"
  }
 ]

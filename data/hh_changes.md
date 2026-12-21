@@ -690,3 +690,27 @@ Bars (22 checked):
 - Added Tennessee Brew Works Open Mic Mondays 6–8 PM (https://www.tnbrew.com/live-music)
 - Confirmed on bar's own source: Tootsie's, Rosie's (2), Cherries, Crow's Nest (3), Lockeland Table, Standard Proof, Tin Roof Broadway (3), Bourbon Street (3), Tennessee Brew Works (5), The Goat (2), Listening Room (2), Jason Aldean's (2), Living Waters West, Robert's, Station Inn, Lonnie's, Rudy's (2 happy hours), Acme (3), Bastion
 - Still unconfirmed: AJ's karaoke start time, Bourbon Street nightly Corey Mac 10 PM and Meg Williams 6:30 PM sets (not on current calendar), TN Brew Works writer's showcase time, Song Suffragettes (Listening Room), Rudy's Sunday jazz jam (holiday show this week)
+
+## 2026-12-21 (Morning check)
+
+Note: pourcastapp.com could not be fetched (permission prompt unanswered, 3rd day; host also outside the shell's allowed network). Deploy and social runs are green. Only pages returned by web search could be read. Rotation took the 22 oldest-checked bars (Dec 7–11); the guide-sourced group was rechecked Dec 16–17. No games listed after today; the weekly games task normally adds them Monday afternoon.
+
+Pop-ups:
+- Santa's Backroom: notes + "closed Dec 24, Christmas Day 6 PM–3 AM" (https://goodnightnashville.com/santas-backroom/)
+- Elf'd Up: notes + hours "Mon–Thu 2–11 PM, Fri 2 PM–1 AM, Sat 11 AM–1 AM, Sun 11 AM–11 PM", "Book a table" → "reservations strongly encouraged, walk-ins welcome" (https://virginhotels.com/nashville/entertainment/elfd-up/)
+- Santa Baby, Alpine Village: source → https://www.noelle-nashville.com/events/ (through Jan 2 / Jan 24 confirmed)
+- Snow Globe Bungalow: source → https://www.visitmusiccity.com/nashville-events/snow-globe-bungalow/7b7fba23e2dc11f1a7f2 (through Dec 31 confirmed)
+- Re-confirmed (verified → today): Whiskey Wonderland, Honky Tonk Hideaway, Bavarian Winter Wonderland, Pushing Poinsettias
+- Not added: Holston for the Holidays at Bar TENN (visitmusiccity listing only, through Dec 31; Holston House's own pages don't mention it)
+- Conflicts left as is: Pushing Poinsettias Wed close (release: Wed–Thu 5 PM–2 AM); Santa's Backroom days (visitmusiccity Wed–Sun); Santa Baby Fri–Sat hours (visitmusiccity 4 PM–1 AM); Elf'd Up end date not on host page
+- Not checked/confirmed this run: Geist, Christmas in Heaven, Santa's Boondock, Clark's Cheer Works, Curling Over Broadway, Carols & Barrels, Saint Nicky's, Life at the Lodge, Grand & Gilded, Jackalope, Elevate Lodge, Nowhere for the Holidays, Disco at the Summit, Alpine House, Jingle Barrel
+
+Games next 48h: no changes. Patriots at Chiefs 7:15 PM CT ESPN (patriots.com, nbcsportsboston.com); Chelsea vs Aston Villa 2 PM CT USA Network (directv.com, sport-flash.com).
+
+Bars (22 checked):
+- Brothers Bar: College Night "$3 wells, $3 domestic beer" → "$4 wells, $4 domestic beer"; Sunday "$25 domestic beer pitchers" → "$25 domestic beer buckets (5)" (https://www.brothersbar.com/nashville)
+- L.A. Jackson happy hour deals: "deals not listed" → "$8 margarita, gimlet or daiquiri, $9 house wine, $8 boilermaker" (https://www.lajacksonbar.com/happy-hour)
+- Added Strega Tuesday Slice Night (https://www.stregabar.com/weekly-events)
+- Added Barrel Proof Tue $7 scotch highballs, Wed $7 batangas + Wing Wednesday, Sun $7 daiquiris (https://www.barrelproofnash.com/happenings)
+- Confirmed on bar's own source: Brothers (8), Duke's (3), Green Light (2), L.A. Jackson (2), Rosemary & Beauty Queen (2), Jasper's (4), Strega (3), Martha My Dear, Love's Alibi, Barrel Proof (2), Happy Does (7), Teddy's karaoke; Nerdy Talk Trivia listings for Brotherly Love, New Heights, Xul Nations, Marble Fox (trivia + Ballad Bingo), Harding House, BoomBozz, Edley's, The Pharmacy
+- Still unconfirmed: L.A. Jackson Wine Wednesday, lou/na happy hour (not on Hyatt page), Black Rabbit happy hour (only 2022 award text), Teddy's writers round, comedy open mic and daily beer deal
