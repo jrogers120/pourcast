@@ -1,19 +1,4 @@
 {
-  "2026-12-06": {
-    "good": "Texans at Steelers",
-    "goodWhy": "Line: Texans -2. Steel City fog meets a Houston heat wave.",
-    "goodTime": "19:20",
-    "goodTv": "NBC",
-    "bad": "Dolphins at Broncos",
-    "badWhy": "Line: Broncos -16.5. Rocky Mountain snow squall for Miami.",
-    "drink": {
-      "name": "Daddy's Tea",
-      "barId": "commons-club",
-      "desc": "Chamomile bourbon, burnt honey cordial and black walnut bitters",
-      "source": "https://virginhotels.com/Nashville/dine-and-drink/the-commons-club",
-      "verified": "2026-12-06"
-    }
-  },
   "2026-12-07": {
     "good": "Cowboys at Seahawks",
     "goodWhy": "Line: Seahawks -6.5. Star-studded storm over Lumen Field.",
@@ -204,6 +189,23 @@
       "desc": "Jalapeño-pineapple tequila, lime, triple sec and simple syrup",
       "source": "https://www.garagesalebar.com/menu",
       "verified": "2026-12-20"
+    }
+  },
+  "2026-12-21": {
+    "good": "Appalachian State vs. Middle Tennessee",
+    "goodWhy": "Line: App St -6.5. Coastal squall brews in Conway.",
+    "goodTime": "10:00",
+    "goodTv": "ESPN",
+    "bad": "Western Michigan vs. Texas State",
+    "badWhy": "Line: Texas St -13.5. Bobcat heat wave mashes Boise.",
+    "badTime": "13:30",
+    "badTv": "ESPN",
+    "drink": {
+      "name": "Banana Bread Old Fashioned",
+      "barId": "strega",
+      "desc": "Bourbon, banana liqueur, crème de cacao and black walnut bitters",
+      "source": "https://www.stregabar.com/menu",
+      "verified": "2026-12-21"
     }
   }
 }

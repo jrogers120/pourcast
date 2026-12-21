@@ -274,5 +274,11 @@
   "barId": "garage-sale-bar",
   "desc": "Jalapeño-pineapple tequila, lime, triple sec and simple syrup",
   "source": "https://www.garagesalebar.com/menu"
+ },
+ {
+  "name": "Banana Bread Old Fashioned",
+  "barId": "strega",
+  "desc": "Bourbon, banana liqueur, crème de cacao and black walnut bitters",
+  "source": "https://www.stregabar.com/menu"
  }
 ]
