@@ -714,3 +714,20 @@ Bars (22 checked):
 - Added Barrel Proof Tue $7 scotch highballs, Wed $7 batangas + Wing Wednesday, Sun $7 daiquiris (https://www.barrelproofnash.com/happenings)
 - Confirmed on bar's own source: Brothers (8), Duke's (3), Green Light (2), L.A. Jackson (2), Rosemary & Beauty Queen (2), Jasper's (4), Strega (3), Martha My Dear, Love's Alibi, Barrel Proof (2), Happy Does (7), Teddy's karaoke; Nerdy Talk Trivia listings for Brotherly Love, New Heights, Xul Nations, Marble Fox (trivia + Ballad Bingo), Harding House, BoomBozz, Edley's, The Pharmacy
 - Still unconfirmed: L.A. Jackson Wine Wednesday, lou/na happy hour (not on Hyatt page), Black Rabbit happy hour (only 2022 award text), Teddy's writers round, comedy open mic and daily beer deal
+
+## 2026-12-23 (Morning check)
+
+Note: no "Picks for 2026-12-22" or "Morning check 2026-12-22" commit. pourcastapp.com couldn't be fetched (the fetch permission prompt went unanswered and the host is blocked on this network). Deploy and social runs are green. Many of the bars' own sites were blocked or didn't come up in search, so only a few could be read. Rotation took the guide-sourced/unverified group (last checked Dec 16–17).
+
+Pop-ups:
+- Pushing Poinsettias: notes "Wed 5 PM–midnight, Thu 5 PM–2 AM … also Tue Dec 15 and 22" → "Wed–Thu 5 PM–2 AM" (press release https://www.visitmusiccity.com/media/press-release/2026/pushing-poinsettias-holiday-pop-brings-a-festive-twist-to-pushing-daisies)
+- Santa Baby, Alpine Village: source → https://www.noelle-nashville.com/nashville-guide/holidays-in-nashville (through Jan 2 / Jan 24 confirmed)
+- Re-confirmed (verified → today): Whiskey Wonderland, Geist (extended through Feb 1), Santa's Backroom, Elf'd Up, Snow Globe Bungalow, Life at the Lodge, Grand & Gilded, Jackalope, Elevate Lodge, Nowhere for the Holidays, Disco at the Summit, Alpine House, Bavarian Winter Wonderland, Jingle Barrel
+- Not confirmed on host sources: Christmas in Heaven, Honky Tonk Hideaway, Santa's Boondock, Clark's Cheer Works, Curling Over Broadway, Carols & Barrels, Saint Nicky's
+
+Games next 48h: no changes. Texans at Eagles Thu 7:15 PM CT, Prime Video (nbcsportsphiladelphia.com, northeasttimes.com).
+
+Bars (22 checked):
+- Broadcast Brewing: "Trivia Night" → "Trivia with Omar", note "No trivia Dec 23 or 30; back Jan 6"; added Tue Half-Price Pizza 5–9 PM and Fri Work From Broadcast 1–5 PM (https://broadcastbrew.com/)
+- Confirmed on bar's own source: Drifters (3 happy hours), Tin Roof (8)
+- Still unconfirmed: all events at Lipstick Lounge, Sonny's (guide-sourced ones), East Nashville Beer Works, Double Dogs, Sports & Social, Corner Pub, Wild Beaver, Aladdin's, Crazy Gnome, Sidecar, Treehouse, Odie's, Live Oak, Golden Sound, Losers, Santa's Pub, Ms. Kelli's, Embers, Never Never; Drifters trivia; Tin Roof Buscall round

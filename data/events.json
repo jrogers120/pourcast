@@ -347,7 +347,7 @@
   "barId": "tin-roof",
   "weekly": true,
   "source": "https://theoriginaltinroof.com/featured-event/happy-hour-nashville/",
-  "verified": "2026-12-17"
+  "verified": "2026-12-23"
  },
  {
   "id": "hh-tin-roof-1",
@@ -362,7 +362,7 @@
   "barId": "tin-roof",
   "weekly": true,
   "source": "https://theoriginaltinroof.com/food-drinks/",
-  "verified": "2026-12-17"
+  "verified": "2026-12-23"
  },
  {
   "id": "hh-tin-roof-2",
@@ -377,7 +377,7 @@
   "barId": "tin-roof",
   "weekly": true,
   "source": "https://theoriginaltinroof.com/food-drinks/",
-  "verified": "2026-12-17"
+  "verified": "2026-12-23"
  },
  {
   "id": "hh-tin-roof-3",
@@ -392,7 +392,7 @@
   "barId": "tin-roof",
   "weekly": true,
   "source": "https://theoriginaltinroof.com/food-drinks/",
-  "verified": "2026-12-17"
+  "verified": "2026-12-23"
  },
  {
   "id": "hh-tin-roof-4",
@@ -406,7 +406,7 @@
   "barId": "tin-roof",
   "weekly": true,
   "source": "https://theoriginaltinroof.com/featured-event/cup-night-2-4-1-thursdays/",
-  "verified": "2026-12-17"
+  "verified": "2026-12-23"
  },
  {
   "id": "hh-tin-roof-5",
@@ -420,7 +420,7 @@
   "barId": "tin-roof",
   "weekly": true,
   "source": "https://theoriginaltinroof.com/food-drinks/",
-  "verified": "2026-12-17"
+  "verified": "2026-12-23"
  },
  {
   "id": "w-tin-roof-6",
@@ -433,7 +433,7 @@
   "barId": "tin-roof",
   "weekly": true,
   "source": "https://theoriginaltinroof.com/food-drinks/",
-  "verified": "2026-12-17"
+  "verified": "2026-12-23"
  },
  {
   "id": "hh2-game-terminal-0",
@@ -2721,14 +2721,16 @@
  {
   "barId": "broadcast-brewing",
   "type": "trivia",
-  "title": "Trivia Night",
+  "title": "Trivia with Omar",
   "weekly": true,
   "days": [
    3
   ],
   "time": "19:00",
-  "source": "https://nashvilleguru.com/32450/trivia-nights-nashville",
-  "id": "w2-broadcast-brewing-0"
+  "source": "https://broadcastbrew.com/",
+  "id": "w2-broadcast-brewing-0",
+  "deals": "No trivia Dec 23 or 30; back Jan 6",
+  "verified": "2026-12-23"
  },
  {
   "barId": "new-heights-brewing",
@@ -3788,7 +3790,7 @@
   "time": "14:00",
   "deals": "2-for-1 beers & well drinks",
   "source": "https://www.driftersnashville.com/",
-  "verified": "2026-12-12"
+  "verified": "2026-12-23"
  },
  {
   "id": "hh4-drifters-1",
@@ -3803,7 +3805,7 @@
   "deals": "2-for-1 beers all day",
   "timeLabel": "All day",
   "source": "https://www.driftersnashville.com/",
-  "verified": "2026-12-12"
+  "verified": "2026-12-23"
  },
  {
   "id": "hh4-drifters-2",
@@ -3818,7 +3820,7 @@
   "deals": "2-for-1 beers all day",
   "timeLabel": "All day",
   "source": "https://www.driftersnashville.com/",
-  "verified": "2026-12-12"
+  "verified": "2026-12-23"
  },
  {
   "id": "hh4-green-light-0",
@@ -5036,7 +5038,7 @@
   "deals": "No cover, 21+",
   "source": "https://theoriginaltinroof.com/featured-event/cup-night-2-4-1-thursdays/",
   "weekly": true,
-  "verified": "2026-12-17"
+  "verified": "2026-12-23"
  },
  {
   "id": "hh4-rudy-s-jazz-room-0",
@@ -6829,5 +6831,33 @@
   "date": "2026-12-27",
   "time": "13:00",
   "tv": "NBC, Peacock"
+ },
+ {
+  "id": "wk-broadcast-brewing-0",
+  "barId": "broadcast-brewing",
+  "type": "special",
+  "title": "Half-Price Pizza (5–9 PM)",
+  "weekly": true,
+  "days": [
+   2
+  ],
+  "time": "17:00",
+  "deals": "Half-price pizza",
+  "source": "https://broadcastbrew.com/",
+  "verified": "2026-12-23"
+ },
+ {
+  "id": "wk-broadcast-brewing-1",
+  "barId": "broadcast-brewing",
+  "type": "special",
+  "title": "Work From Broadcast (1–5 PM)",
+  "weekly": true,
+  "days": [
+   5
+  ],
+  "time": "13:00",
+  "deals": "Pizza + a pint of house beer for $15; none Dec 25",
+  "source": "https://broadcastbrew.com/",
+  "verified": "2026-12-23"
  }
 ]
