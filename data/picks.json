@@ -1,30 +1,4 @@
 {
-  "2026-12-07": {
-    "good": "Cowboys at Seahawks",
-    "goodWhy": "Line: Seahawks -6.5. Star-studded storm over Lumen Field.",
-    "drink": {
-      "name": "Smoked Old Fashioned",
-      "barId": "the-stillery-midtown",
-      "desc": "Buffalo Trace bourbon, two bitters, brown sugar and cherry smoke",
-      "source": "https://www.thestillery.com/menu/midtown-nashville/",
-      "verified": "2026-12-07"
-    }
-  },
-  "2026-12-08": {
-    "good": "Purdue vs. Wisconsin",
-    "goodWhy": "Line: Wisconsin -2.5. Badger front meets a Boilermaker gust.",
-    "goodTime": "20:00",
-    "bad": "Jackson State at Texas",
-    "badWhy": "Line: Texas -40. Burnt-orange heat dome over Moody Center.",
-    "badTime": "19:00",
-    "drink": {
-      "name": "Patsy's Paloma",
-      "barId": "listening-room-cafe",
-      "desc": "Camarena blanco tequila, grapefruit soda, lime, vanilla, Tajín rim",
-      "source": "https://listeningroomcafe.com/nashville-menu",
-      "verified": "2026-12-08"
-    }
-  },
   "2026-12-09": {
     "good": "Kennesaw State at Georgia State",
     "goodWhy": "Line: Kennesaw St -1.5. Owl-night storm stalls in Atlanta.",
@@ -206,6 +180,19 @@
       "desc": "Bourbon, banana liqueur, crème de cacao and black walnut bitters",
       "source": "https://www.stregabar.com/menu",
       "verified": "2026-12-21"
+    }
+  },
+  "2026-12-23": {
+    "good": "Oregon State vs. Stanford",
+    "goodWhy": "Line: Oregon St -1.5. Beaver front stalls over San Diego.",
+    "goodTime": "18:30",
+    "goodTv": "CW",
+    "drink": {
+      "name": "Pear Shaped Daisy",
+      "barId": "folk",
+      "desc": "Tequila, pear, manzanilla, ginger and lemon",
+      "source": "https://www.goodasfolk.com/menu",
+      "verified": "2026-12-23"
     }
   }
 }

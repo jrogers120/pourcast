@@ -280,5 +280,11 @@
   "barId": "strega",
   "desc": "Bourbon, banana liqueur, crème de cacao and black walnut bitters",
   "source": "https://www.stregabar.com/menu"
+ },
+ {
+  "name": "Pear Shaped Daisy",
+  "barId": "folk",
+  "desc": "Tequila, pear, manzanilla, ginger and lemon",
+  "source": "https://www.goodasfolk.com/menu"
  }
 ]
