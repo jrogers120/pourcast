@@ -1,19 +1,4 @@
 {
-  "2026-12-09": {
-    "good": "Kennesaw State at Georgia State",
-    "goodWhy": "Line: Kennesaw St -1.5. Owl-night storm stalls in Atlanta.",
-    "goodTime": "18:00",
-    "bad": "Arkansas-Pine Bluff at Murray State",
-    "badWhy": "Line: Murray St -45.5. Racer-fast flood warning at CFSB.",
-    "badTime": "19:00",
-    "drink": {
-      "name": "Flowering Torch",
-      "barId": "lockeland-table",
-      "desc": "Reposado tequila, Montenegro amaro, apple cider and maple",
-      "source": "https://www.lockelandtable.com/drinks",
-      "verified": "2026-12-09"
-    }
-  },
   "2026-12-10": {
     "good": "Vikings at Patriots",
     "goodWhy": "Line: Vikings -4.5. Nor'easter meets a Minnesota clipper.",
@@ -193,6 +178,19 @@
       "desc": "Tequila, pear, manzanilla, ginger and lemon",
       "source": "https://www.goodasfolk.com/menu",
       "verified": "2026-12-23"
+    }
+  },
+  "2026-12-24": {
+    "good": "San Diego State vs. UNLV",
+    "goodWhy": "Line: UNLV -2.5. Tropical front stalls over Honolulu.",
+    "goodTime": "18:00",
+    "goodTv": "ESPN",
+    "drink": {
+      "name": "CB's Old Fashioned",
+      "barId": "listening-room-cafe",
+      "desc": "Blue Note bourbon, raw sugar, vanilla bean, orange and cinnamon",
+      "source": "https://listeningroomcafe.com/nashville-menu",
+      "verified": "2026-12-24"
     }
   }
 }

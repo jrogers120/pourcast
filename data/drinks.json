@@ -286,5 +286,11 @@
   "barId": "folk",
   "desc": "Tequila, pear, manzanilla, ginger and lemon",
   "source": "https://www.goodasfolk.com/menu"
+ },
+ {
+  "name": "CB's Old Fashioned",
+  "barId": "listening-room-cafe",
+  "desc": "Blue Note bourbon, raw sugar, vanilla bean, orange and cinnamon",
+  "source": "https://listeningroomcafe.com/nashville-menu"
  }
 ]
