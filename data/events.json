@@ -178,7 +178,7 @@
   "time": "15:00",
   "deals": "Happy hour specials (bar lists no prices)",
   "source": "https://foggstreet.squarespace.com/",
-  "verified": "2026-12-11"
+  "verified": "2026-12-24"
  },
  {
   "id": "hh-nobles-0",
@@ -4007,7 +4007,7 @@
   "time": "16:00",
   "deals": "$5 drafts, $6 house wine, $8 wells; $5–$10 bites",
   "source": "https://www.ihg.com/holidayinn/hotels/us/en/nashville/bnavb/hoteldetail/dining",
-  "verified": "2026-12-17"
+  "verified": "2026-12-24"
  },
  {
   "id": "hh4-loves-alibi-0",
@@ -6859,5 +6859,46 @@
   "deals": "Pizza + a pint of house beer for $15; none Dec 25",
   "source": "https://broadcastbrew.com/",
   "verified": "2026-12-23"
+ },
+ {
+  "id": "wk-lost-paddy-0",
+  "barId": "lost-paddy",
+  "type": "happy",
+  "title": "Service Industry Night",
+  "weekly": true,
+  "days": [
+   1
+  ],
+  "time": "11:00",
+  "timeLabel": "All day",
+  "deals": "Happy hour all day",
+  "source": "https://www.thelostpaddy.com/entertainment",
+  "verified": "2026-12-24"
+ },
+ {
+  "id": "wk-lost-paddy-1",
+  "barId": "lost-paddy",
+  "type": "trivia",
+  "title": "Trivia night (7–8:30 PM)",
+  "weekly": true,
+  "days": [
+   2
+  ],
+  "time": "19:00",
+  "source": "https://www.thelostpaddy.com/entertainment",
+  "verified": "2026-12-24"
+ },
+ {
+  "id": "wk-lost-paddy-2",
+  "barId": "lost-paddy",
+  "type": "music",
+  "title": "Songwriters night (8–11 PM)",
+  "weekly": true,
+  "days": [
+   4
+  ],
+  "time": "20:00",
+  "source": "https://www.thelostpaddy.com/entertainment",
+  "verified": "2026-12-24"
  }
 ]

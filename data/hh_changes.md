@@ -731,3 +731,12 @@ Bars (22 checked):
 - Broadcast Brewing: "Trivia Night" → "Trivia with Omar", note "No trivia Dec 23 or 30; back Jan 6"; added Tue Half-Price Pizza 5–9 PM and Fri Work From Broadcast 1–5 PM (https://broadcastbrew.com/)
 - Confirmed on bar's own source: Drifters (3 happy hours), Tin Roof (8)
 - Still unconfirmed: all events at Lipstick Lounge, Sonny's (guide-sourced ones), East Nashville Beer Works, Double Dogs, Sports & Social, Corner Pub, Wild Beaver, Aladdin's, Crazy Gnome, Sidecar, Treehouse, Odie's, Live Oak, Golden Sound, Losers, Santa's Pub, Ms. Kelli's, Embers, Never Never; Drifters trivia; Tin Roof Buscall round
+
+## 2026-12-24
+- Lost Paddy: added Service Industry Night (Mon, all-day happy hour), Trivia night (Tue 7 PM), Songwriters night (Thu 8 PM) (https://www.thelostpaddy.com/entertainment)
+- Pop-up Elf'd Up: notes + "Dec 31 is a ticketed New Year's Eve event" (https://virginhotels.com/nashville/eat-drink/the-pool-club)
+- Pop-up Alpine Village: notes "Open daily: Mon–Thu 2–10 PM, weekend hours vary; no reservations needed" → "Open daily from 2 PM" (https://www.noelle-nashville.com/nashville-guide/holidays-in-nashville)
+- Pop-up Bavarian Winter Wonderland: kids-curl-free note + "(up to 4 per adult)" (https://www.foggstreet.com/winter-pop-up)
+- Pop-up Snow Globe Bungalow: source → Four Seasons press release (https://press.fourseasons.com/nashville/hotel-news/2026/festive-season)
+- Pop-up Elevate Lodge: source → host page (https://www.opalcollection.com/nashville/elevate-lodge/)
+- Re-verified 16 pop-ups; Commodore Grille and Fogg Street happy hours re-verified on own sites
