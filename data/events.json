@@ -85,7 +85,7 @@
   "time": "19:00",
   "source": "https://challengeentertainment.com/show/sonnys-patio-pub-and-refuge-nashville-live-trivia/",
   "id": "w-sonny-s-patio-pub-refuge-6",
-  "verified": "2026-12-16"
+  "verified": "2026-12-25"
  },
  {
   "barId": "sonny-s-patio-pub-refuge",
@@ -98,7 +98,7 @@
   "time": "19:00",
   "source": "https://challengeentertainment.com/show/sonnys-patio-pub-and-refuge-nashville-pub-poll/",
   "id": "w-sonny-s-patio-pub-refuge-7",
-  "verified": "2026-12-16"
+  "verified": "2026-12-25"
  },
  {
   "barId": "east-nashville-beer-works",
@@ -347,7 +347,7 @@
   "barId": "tin-roof",
   "weekly": true,
   "source": "https://theoriginaltinroof.com/featured-event/happy-hour-nashville/",
-  "verified": "2026-12-23"
+  "verified": "2026-12-25"
  },
  {
   "id": "hh-tin-roof-1",
@@ -362,7 +362,7 @@
   "barId": "tin-roof",
   "weekly": true,
   "source": "https://theoriginaltinroof.com/food-drinks/",
-  "verified": "2026-12-23"
+  "verified": "2026-12-25"
  },
  {
   "id": "hh-tin-roof-2",
@@ -377,7 +377,7 @@
   "barId": "tin-roof",
   "weekly": true,
   "source": "https://theoriginaltinroof.com/food-drinks/",
-  "verified": "2026-12-23"
+  "verified": "2026-12-25"
  },
  {
   "id": "hh-tin-roof-3",
@@ -392,7 +392,7 @@
   "barId": "tin-roof",
   "weekly": true,
   "source": "https://theoriginaltinroof.com/food-drinks/",
-  "verified": "2026-12-23"
+  "verified": "2026-12-25"
  },
  {
   "id": "hh-tin-roof-4",
@@ -406,7 +406,7 @@
   "barId": "tin-roof",
   "weekly": true,
   "source": "https://theoriginaltinroof.com/featured-event/cup-night-2-4-1-thursdays/",
-  "verified": "2026-12-23"
+  "verified": "2026-12-25"
  },
  {
   "id": "hh-tin-roof-5",
@@ -420,7 +420,7 @@
   "barId": "tin-roof",
   "weekly": true,
   "source": "https://theoriginaltinroof.com/food-drinks/",
-  "verified": "2026-12-23"
+  "verified": "2026-12-25"
  },
  {
   "id": "w-tin-roof-6",
@@ -433,7 +433,7 @@
   "barId": "tin-roof",
   "weekly": true,
   "source": "https://theoriginaltinroof.com/food-drinks/",
-  "verified": "2026-12-23"
+  "verified": "2026-12-25"
  },
  {
   "id": "hh2-game-terminal-0",
@@ -1015,7 +1015,7 @@
   "deals": "$6 Sonny's selects, $5 drafts, $4 wine, $5 food",
   "type": "happy",
   "source": "https://www.sonnysnashville.com/drinks",
-  "verified": "2026-12-16"
+  "verified": "2026-12-25"
  },
  {
   "id": "hh2-sonny-s-patio-pub-refuge-1",
@@ -1167,7 +1167,7 @@
   "deals": "$2 off wine, wells & drafts",
   "type": "happy",
   "source": "https://www.sidecarbarnash.com/drinks",
-  "verified": "2026-12-15"
+  "verified": "2026-12-25"
  },
  {
   "id": "hh2-sidecar-bar-1",
@@ -1391,7 +1391,7 @@
   "deals": "$5 domestic beer, $5 wine, $7 house margaritas, $7 Holler & Swaller hard tea, half-off loaded fries",
   "type": "happy",
   "source": "https://www.odiesbar.com/happy-hour",
-  "verified": "2026-12-15"
+  "verified": "2026-12-25"
  },
  {
   "id": "hh2-happy-does-0",
@@ -3790,7 +3790,7 @@
   "time": "14:00",
   "deals": "2-for-1 beers & well drinks",
   "source": "https://www.driftersnashville.com/",
-  "verified": "2026-12-23"
+  "verified": "2026-12-25"
  },
  {
   "id": "hh4-drifters-1",
@@ -3805,7 +3805,7 @@
   "deals": "2-for-1 beers all day",
   "timeLabel": "All day",
   "source": "https://www.driftersnashville.com/",
-  "verified": "2026-12-23"
+  "verified": "2026-12-25"
  },
  {
   "id": "hh4-drifters-2",
@@ -3820,7 +3820,7 @@
   "deals": "2-for-1 beers all day",
   "timeLabel": "All day",
   "source": "https://www.driftersnashville.com/",
-  "verified": "2026-12-23"
+  "verified": "2026-12-25"
  },
  {
   "id": "hh4-green-light-0",
@@ -4401,7 +4401,7 @@
   "deals": "Half off beers & wells at Chapstick sports bar",
   "type": "happy",
   "source": "https://thelipsticklounge.com/",
-  "verified": "2026-11-29"
+  "verified": "2026-12-25"
  },
  {
   "id": "hh4-the-lipstick-lounge-1",
@@ -4416,7 +4416,7 @@
   "deals": "Half off beers & wells at Chapstick sports bar",
   "type": "happy",
   "source": "https://thelipsticklounge.com/",
-  "verified": "2026-11-29"
+  "verified": "2026-12-25"
  },
  {
   "id": "wk-commons-club-0",
@@ -4955,7 +4955,7 @@
   "time": "21:00",
   "deals": "",
   "source": "https://www.sidecarbarnash.com/lineup",
-  "verified": "2026-12-16",
+  "verified": "2026-12-25",
   "timeLabel": "9 PM–close"
  },
  {
@@ -5005,7 +5005,7 @@
   "deals": "Friday power hour (deals not listed on the bar page)",
   "source": "https://www.odiesbar.com/happy-hour",
   "weekly": true,
-  "verified": "2026-12-15"
+  "verified": "2026-12-25"
  },
  {
   "id": "wk-slider-house-0",
@@ -5038,7 +5038,7 @@
   "deals": "No cover, 21+",
   "source": "https://theoriginaltinroof.com/featured-event/cup-night-2-4-1-thursdays/",
   "weekly": true,
-  "verified": "2026-12-23"
+  "verified": "2026-12-25"
  },
  {
   "id": "hh4-rudy-s-jazz-room-0",
@@ -5340,9 +5340,9 @@
   ],
   "time": "11:00",
   "timeLabel": "All day",
-  "deals": "$5 mini nachos, $5 classic margaritas, $5 Buena Cerveza drafts, $4 tequila shots",
+  "deals": "$5 mini nachos, $5 classic margaritas, $18 classic margarita pitchers, $5 Buena Cerveza drafts, $4 tequila shots",
   "source": "https://www.sonnysnashville.com/",
-  "verified": "2026-12-11"
+  "verified": "2026-12-25"
  },
  {
   "id": "wk-game-terminal-1",

@@ -740,3 +740,17 @@ Bars (22 checked):
 - Pop-up Snow Globe Bungalow: source → Four Seasons press release (https://press.fourseasons.com/nashville/hotel-news/2026/festive-season)
 - Pop-up Elevate Lodge: source → host page (https://www.opalcollection.com/nashville/elevate-lodge/)
 - Re-verified 16 pop-ups; Commodore Grille and Fogg Street happy hours re-verified on own sites
+
+## 2026-12-25 (Morning check)
+
+Note: pourcastapp.com and every pop-up host page were blocked (fetch permission prompt unanswered), so pop-ups were not re-verified today. Deploy and social runs are green. Rotation took the guide-sourced/unverified group again (last checked Dec 23).
+
+Pop-ups: no changes; none ended or newly confirmed (host pages unreachable). East Nashville Beer Works' homepage doesn't mention Clark's Cheer Works.
+
+Games next 48h: no changes. Christmas NFL times/TV match cbssports.com + nfl.com; Bengals at Colts 3:30 PM CT and Commanders at Vikings 7 PM CT on NFL Network (fieldlevelmedia.com, programminginsider.com); Fenway Bowl 1 PM CT ESPN, Cactus Bowl 6:30 PM CT ABC (espnpressroom.com); Hull v Liverpool 11:30 AM CT and Newcastle v Man City 2 PM CT, NBC/Peacock (liverpoolfc.com, mancity.com, sportsmediawatch.com); Red Wings at Predators 6 PM CT (tickpick, thescore).
+
+Bars (22 checked):
+- Sonny's Monday Fiesta deals: added "$18 classic margarita pitchers" (https://www.sonnysnashville.com/)
+- Sidecar happy hour + DJs: source → bar's own pages (https://www.sidecarbarnash.com/drinks, /lineup)
+- Confirmed on bar's own source: Drifters (3), Odie's (2; closed Dec 22–25 for the holidays), Sidecar (2), Sonny's (4 incl. Challenge Entertainment trivia + pub poll), Lipstick Lounge Chappy Hours (2), Tin Roof (8)
+- Still unconfirmed: Corner Pub, Double Dogs (2), Drifters trivia, ENBW trivia, Golden Sound HH (site now omakase + lounge, no HH listed), Live Oak (6, site errors), Losers, Odie's writers round, Santa's Pub (2), Sidecar (4), Sonny's (4), Sports & Social HH, Lipstick Lounge (4 shows, no times on site), Tin Roof Buscall round, Never Never HH, Embers (2), Aladdin's (2), Treehouse, Crazy Gnome (2), Wild Beaver (4), Ms. Kelli's (3), Lowbar (3)
