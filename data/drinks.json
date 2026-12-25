@@ -292,5 +292,11 @@
   "barId": "listening-room-cafe",
   "desc": "Blue Note bourbon, raw sugar, vanilla bean, orange and cinnamon",
   "source": "https://listeningroomcafe.com/nashville-menu"
+ },
+ {
+  "name": "Tipsy Tinsel",
+  "barId": "l-a-jackson",
+  "desc": "Bourbon, cranberry, Punch Alla Fiamma, lemon, rosemary and cinnamon",
+  "source": "https://www.lajacksonbar.com/pop-up-bar-christmas"
  }
 ]

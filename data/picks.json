@@ -1,16 +1,4 @@
 {
-  "2026-12-10": {
-    "good": "Vikings at Patriots",
-    "goodWhy": "Line: Vikings -4.5. Nor'easter meets a Minnesota clipper.",
-    "goodTv": "Prime Video",
-    "drink": {
-      "name": "El Padrino",
-      "barId": "pearl-diver",
-      "desc": "Blanco tequila, cucumber, serrano chili, agave, lime and black salt",
-      "source": "https://pearldivernashville.com/nashville-east-nashville-pearl-diver-drink-menu",
-      "verified": "2026-12-10"
-    }
-  },
   "2026-12-11": {
     "good": "Mercer at Montana State",
     "goodWhy": "Line: Montana St -12.5. Bear front meets a Bozeman blizzard.",
@@ -191,6 +179,16 @@
       "desc": "Blue Note bourbon, raw sugar, vanilla bean, orange and cinnamon",
       "source": "https://listeningroomcafe.com/nashville-menu",
       "verified": "2026-12-24"
+    }
+  },
+  "2026-12-25": {
+    "good": "Bills at Broncos",
+    "goodWhy": "Line: Bills -3. Lake-effect snow meets a Mile High front.",
+    "drink": {
+      "name": "Tipsy Tinsel",
+      "barId": "l-a-jackson",
+      "desc": "Bourbon, cranberry, Punch Alla Fiamma, lemon, rosemary and cinnamon",
+      "source": "https://www.lajacksonbar.com/pop-up-bar-christmas"
     }
   }
 }
