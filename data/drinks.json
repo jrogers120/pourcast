@@ -298,5 +298,11 @@
   "barId": "l-a-jackson",
   "desc": "Bourbon, cranberry, Punch Alla Fiamma, lemon, rosemary and cinnamon",
   "source": "https://www.lajacksonbar.com/pop-up-bar-christmas"
+ },
+ {
+  "name": "True Bearing",
+  "barId": "rosemary-beauty-queen",
+  "desc": "Chattanooga Whiskey, Domaine de Canton, oolong tea, yuzu and lemon",
+  "source": "https://www.rosemaryandbeautyqueen.com/cocktails"
  }
 ]

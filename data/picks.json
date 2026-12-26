@@ -1,10 +1,4 @@
 {
-  "2026-12-11": {
-    "good": "Mercer at Montana State",
-    "goodWhy": "Line: Montana St -12.5. Bear front meets a Bozeman blizzard.",
-    "goodTime": "20:00",
-    "goodTv": "ESPN"
-  },
   "2026-12-12": {
     "good": "Navy vs. Army",
     "goodWhy": "Line: Navy -3. Navy squall meets a Black Knight front.",
@@ -189,6 +183,19 @@
       "barId": "l-a-jackson",
       "desc": "Bourbon, cranberry, Punch Alla Fiamma, lemon, rosemary and cinnamon",
       "source": "https://www.lajacksonbar.com/pop-up-bar-christmas"
+    }
+  },
+  "2026-12-26": {
+    "good": "Northwestern vs. Virginia",
+    "goodWhy": "Line: Northwestern -2.5. Pinstripe squall stalls the Bronx.",
+    "goodTime": "11:00",
+    "goodTv": "ABC",
+    "drink": {
+      "name": "True Bearing",
+      "barId": "rosemary-beauty-queen",
+      "desc": "Chattanooga Whiskey, Domaine de Canton, oolong tea, yuzu and lemon",
+      "source": "https://www.rosemaryandbeautyqueen.com/cocktails",
+      "verified": "2026-12-26"
     }
   }
 }
