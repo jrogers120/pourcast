@@ -241,9 +241,10 @@
    3
   ],
   "time": "11:00",
-  "deals": "99¢ traditional wings all day",
-  "source": "https://frankiapp.com/business/corner-pub-129498.md",
-  "timeLabel": "All day"
+  "deals": "99¢ traditional wings all day (until 10 PM)",
+  "source": "https://www.cornerpubtn.com/happy-hour",
+  "timeLabel": "All day",
+  "verified": "2026-12-26"
  },
  {
   "id": "hh-big-machine-distillery-0",
@@ -1391,7 +1392,7 @@
   "deals": "$5 domestic beer, $5 wine, $7 house margaritas, $7 Holler & Swaller hard tea, half-off loaded fries",
   "type": "happy",
   "source": "https://www.odiesbar.com/happy-hour",
-  "verified": "2026-12-25"
+  "verified": "2026-12-26"
  },
  {
   "id": "hh2-happy-does-0",
@@ -2035,9 +2036,10 @@
    1
   ],
   "time": "21:00",
-  "source": "https://the5spotnashville.com/shows/27119/",
+  "source": "https://the5spotnashville.com/shows/27711/",
   "id": "w2-the-5-spot-0",
-  "verified": "2026-12-16"
+  "verified": "2026-12-26",
+  "deals": "$5 cover"
  },
  {
   "barId": "station-inn",
@@ -2961,8 +2963,9 @@
    4
   ],
   "time": "20:00",
-  "source": "https://findkaraoke.net/nashville/venues/tnts-billiards-bar-grill",
-  "id": "w2-tnts-billiards-bar-grill-0"
+  "source": "https://tntsbilliards.com/events",
+  "id": "w2-tnts-billiards-bar-grill-0",
+  "verified": "2026-12-26"
  },
  {
   "barId": "lowbar",
@@ -3161,7 +3164,8 @@
    4
   ],
   "time": "19:00",
-  "source": "https://www.grindhousenashville.com/"
+  "source": "https://www.grindhousenashville.com/",
+  "verified": "2026-12-26"
  },
  {
   "barId": "live-oak",
@@ -3698,7 +3702,7 @@
   "title": "Weekday beer deal",
   "deals": "$2 off all beer",
   "source": "https://brewhousenashville.com/brewhouse-west-nashville-tn/",
-  "verified": "2026-12-17",
+  "verified": "2026-12-26",
   "timeLabel": "All day"
  },
  {
@@ -3717,7 +3721,7 @@
   "title": "Late-night half-price beer (10 PM–close)",
   "deals": "Half-price all beer",
   "source": "https://brewhousenashville.com/brewhouse-west-nashville-tn/",
-  "verified": "2026-12-17"
+  "verified": "2026-12-26"
  },
  {
   "id": "hh4-brewhouse-west-2",
@@ -3732,7 +3736,7 @@
   "title": "Weekend deal",
   "deals": "Half-price all beer, $4 Bloody Marys, $20 mimosa buckets",
   "source": "https://brewhousenashville.com/brewhouse-west-nashville-tn/",
-  "verified": "2026-12-17",
+  "verified": "2026-12-26",
   "timeLabel": "All day"
  },
  {
@@ -3790,7 +3794,7 @@
   "time": "14:00",
   "deals": "2-for-1 beers & well drinks",
   "source": "https://www.driftersnashville.com/",
-  "verified": "2026-12-25"
+  "verified": "2026-12-26"
  },
  {
   "id": "hh4-drifters-1",
@@ -3805,7 +3809,7 @@
   "deals": "2-for-1 beers all day",
   "timeLabel": "All day",
   "source": "https://www.driftersnashville.com/",
-  "verified": "2026-12-25"
+  "verified": "2026-12-26"
  },
  {
   "id": "hh4-drifters-2",
@@ -3820,7 +3824,7 @@
   "deals": "2-for-1 beers all day",
   "timeLabel": "All day",
   "source": "https://www.driftersnashville.com/",
-  "verified": "2026-12-25"
+  "verified": "2026-12-26"
  },
  {
   "id": "hh4-green-light-0",
@@ -4007,7 +4011,7 @@
   "time": "16:00",
   "deals": "$5 drafts, $6 house wine, $8 wells; $5–$10 bites",
   "source": "https://www.ihg.com/holidayinn/hotels/us/en/nashville/bnavb/hoteldetail/dining",
-  "verified": "2026-12-24"
+  "verified": "2026-12-26"
  },
  {
   "id": "hh4-loves-alibi-0",
@@ -5005,7 +5009,7 @@
   "deals": "Friday power hour (deals not listed on the bar page)",
   "source": "https://www.odiesbar.com/happy-hour",
   "weekly": true,
-  "verified": "2026-12-25"
+  "verified": "2026-12-26"
  },
  {
   "id": "wk-slider-house-0",
@@ -5394,7 +5398,7 @@
   ],
   "time": "14:00",
   "source": "https://www.scoreboardopry.com/event-list",
-  "verified": "2026-12-13"
+  "verified": "2026-12-26"
  },
  {
   "id": "wk-scoreboard-2",
@@ -5407,7 +5411,7 @@
   ],
   "time": "14:00",
   "source": "https://www.scoreboardopry.com/event-list",
-  "verified": "2026-12-13"
+  "verified": "2026-12-26"
  },
  {
   "id": "g-2026-12-21-live-oak-0",
@@ -5443,7 +5447,7 @@
   "time": "20:30",
   "deals": "Free",
   "source": "https://the5spotnashville.com/shows/27748/",
-  "verified": "2026-12-16"
+  "verified": "2026-12-26"
  },
  {
   "id": "wk-the-5-spot-1",
@@ -5457,7 +5461,7 @@
   "time": "18:00",
   "deals": "$5 cover",
   "source": "https://the5spotnashville.com/shows/27701/",
-  "verified": "2026-12-16"
+  "verified": "2026-12-26"
  },
  {
   "id": "wk-the-5-spot-2",
@@ -5471,7 +5475,7 @@
   "time": "18:00",
   "deals": "Free show",
   "source": "https://the5spotnashville.com/shows/27683/",
-  "verified": "2026-12-16"
+  "verified": "2026-12-26"
  },
  {
   "id": "wk-commons-club-1",
@@ -6900,5 +6904,81 @@
   "time": "20:00",
   "source": "https://www.thelostpaddy.com/entertainment",
   "verified": "2026-12-24"
+ },
+ {
+  "id": "wk-tnts-billiards-bar-grill-0",
+  "barId": "tnts-billiards-bar-grill",
+  "type": "special",
+  "title": "Golden Tee tournament",
+  "weekly": true,
+  "days": [
+   3
+  ],
+  "time": "18:00",
+  "deals": "$10 entry plus game fees",
+  "source": "https://tntsbilliards.com/events",
+  "verified": "2026-12-26"
+ },
+ {
+  "id": "wk-tnts-billiards-bar-grill-1",
+  "barId": "tnts-billiards-bar-grill",
+  "type": "music",
+  "title": "DJ Steele",
+  "weekly": true,
+  "days": [
+   5
+  ],
+  "time": "21:00",
+  "source": "https://tntsbilliards.com/events",
+  "verified": "2026-12-26"
+ },
+ {
+  "id": "wk-commodore-grille-0",
+  "barId": "commodore-grille",
+  "type": "music",
+  "title": "Live music (6–10 PM)",
+  "weekly": true,
+  "days": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ],
+  "time": "18:00",
+  "source": "https://www.commodoregrille.com/live-performance",
+  "verified": "2026-12-26"
+ },
+ {
+  "id": "wk-commodore-grille-1",
+  "barId": "commodore-grille",
+  "type": "music",
+  "title": "Live music (7–11 PM)",
+  "weekly": true,
+  "days": [
+   5,
+   6
+  ],
+  "time": "19:00",
+  "source": "https://www.commodoregrille.com/live-performance",
+  "verified": "2026-12-26"
+ },
+ {
+  "id": "hh4-corner-pub-green-hills-0",
+  "barId": "corner-pub-green-hills",
+  "type": "happy",
+  "title": "Happy hour (2–7 PM)",
+  "weekly": true,
+  "days": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "time": "14:00",
+  "deals": "Half-off draft beer and wine by the glass, $5 wells, $6 house margaritas and mules, $5 snacks",
+  "source": "https://www.cornerpubtn.com/happy-hour",
+  "verified": "2026-12-26"
  }
 ]

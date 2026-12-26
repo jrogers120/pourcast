@@ -754,3 +754,27 @@ Bars (22 checked):
 - Sidecar happy hour + DJs: source → bar's own pages (https://www.sidecarbarnash.com/drinks, /lineup)
 - Confirmed on bar's own source: Drifters (3), Odie's (2; closed Dec 22–25 for the holidays), Sidecar (2), Sonny's (4 incl. Challenge Entertainment trivia + pub poll), Lipstick Lounge Chappy Hours (2), Tin Roof (8)
 - Still unconfirmed: Corner Pub, Double Dogs (2), Drifters trivia, ENBW trivia, Golden Sound HH (site now omakase + lounge, no HH listed), Live Oak (6, site errors), Losers, Odie's writers round, Santa's Pub (2), Sidecar (4), Sonny's (4), Sports & Social HH, Lipstick Lounge (4 shows, no times on site), Tin Roof Buscall round, Never Never HH, Embers (2), Aladdin's (2), Treehouse, Crazy Gnome (2), Wild Beaver (4), Ms. Kelli's (3), Lowbar (3)
+
+## 2026-12-26 (Morning check)
+
+Note: pourcastapp.com couldn't be fetched (fetch permission prompt unanswered). Deploy and social runs are green; games listed through Dec 28. Rotation: 11 guide-sourced/unverified bars + 11 no-happy-hour bars last checked Dec 13 (so the rest of the list isn't starved).
+
+Pop-ups:
+- Elf'd Up: end 2026-12-31 → 2027-01-03; dropped Christmas closure and ticketed-NYE notes (no longer on host page) (https://virginhotels.com/nashville/entertainment/elfd-up/)
+- Alpine Village: notes "Open daily from 2 PM" → "Mon–Thu 2–10 PM, weekends from noon; NYE 2–6 PM plus ticketed party 9 PM–1 AM; no reservations needed" (https://www.noelle-nashville.com/events/alpine-village-rare-bird/)
+- Honky Tonk Hideaway: source → https://honkytonkhideawaybar.com/xmas-popup/; notes trimmed to what the page says (dropped "free entry", "by email"); final day Dec 28
+- Santa's Backroom: dropped past Christmas closure note
+- Jackalope: source → https://www.visitmusiccity.com/nashville-events/a-jackalope-christmas-pop/7d717831e2dc11f1a7f2
+- Re-confirmed (verified → today): Geist, Whiskey Wonderland, Santa Baby, Pushing Poinsettias, Grand & Gilded, Elevate Lodge, Nowhere for the Holidays, Disco at the Summit, Alpine House, Bavarian Winter Wonderland, Jingle Barrel, Snow Globe Bungalow
+- Not confirmed on host sources: Christmas in Heaven, Santa's Boondock, Clark's Cheer Works, Curling Over Broadway, Carols & Barrels (gone from Assembly's page), Saint Nicky's, Life at the Lodge end date
+
+Games next 48h: no changes (all 14 matched two sources: nfl.com/cbssports.com, espnpressroom.com, NBC Sports pressbox + liverpoolfc.com/mancity.com/cpfc.co.uk, nhl.com).
+
+Bars (22 checked):
+- TNTs: karaoke source → https://tntsbilliards.com/events; added Wed 6 PM Golden Tee tournament, Fri 9 PM DJ Steele
+- Commodore Grille: added nightly live music Sun–Thu 6–10 PM, Fri–Sat 7–11 PM (https://www.commodoregrille.com/live-performance)
+- Corner Pub Green Hills: Wing Wednesday source → https://www.cornerpubtn.com/happy-hour; added M–F 2–7 PM happy hour
+- The 5 Spot Motown Monday: deals → "$5 cover" (https://the5spotnashville.com/shows/27711/)
+- Confirmed on bar's own source: Brewhouse West (3 HH), TNTs karaoke, Commodore HH, Corner Pub wings, Drifters (3), Odie's (2), Live Oak Grindhouse writers night, Scoreboard (2), The 5 Spot (4)
+- No weekly events on own site: Ole Red, Rippy's, Roy's (Toast page), Tee Line, Basement East, Jackalope, Attaboy (Tock); Red Door and Springwater sites unreachable
+- Still unconfirmed: Brewhouse West karaoke, Commodore songwriter nights, Double Dogs (2), Drifters trivia, ENBW trivia, Golden Sound HH, Live Oak (5, site errors), Losers Live, Odie's Heavy Hitters round
