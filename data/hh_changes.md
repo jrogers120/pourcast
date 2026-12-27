@@ -778,3 +778,26 @@ Bars (22 checked):
 - Confirmed on bar's own source: Brewhouse West (3 HH), TNTs karaoke, Commodore HH, Corner Pub wings, Drifters (3), Odie's (2), Live Oak Grindhouse writers night, Scoreboard (2), The 5 Spot (4)
 - No weekly events on own site: Ole Red, Rippy's, Roy's (Toast page), Tee Line, Basement East, Jackalope, Attaboy (Tock); Red Door and Springwater sites unreachable
 - Still unconfirmed: Brewhouse West karaoke, Commodore songwriter nights, Double Dogs (2), Drifters trivia, ENBW trivia, Golden Sound HH, Live Oak (5, site errors), Losers Live, Odie's Heavy Hitters round
+
+## 2026-12-27 (Morning check)
+
+Note: pourcastapp.com couldn't be fetched (host not on this session's network allowlist; fetch permission prompt unanswered). Deploy and social runs are green; games listed through Dec 28 (weekly games task due today). Rotation: the 22 bars with the oldest lastChecked (Dec 12–18); the guide-sourced group was all checked Dec 25–26.
+
+Pop-ups:
+- Jackalope: source → host press release https://www.visitmusiccity.com/media/press-release/2026/jackalope-brewing-company-decks-halls-a-jackalope-christmas-pop-and (Nov 23–Dec 30; closed to public Dec 31)
+- Elevate Lodge: source → https://www.visitmusiccity.com/media/press-release/2026/nashvilles-rooftop-igloos-return-nov-27-nash-debuts-elevate-lodge (no end date stated)
+- Bavarian Winter Wonderland: source → official listing https://www.visitmusiccity.com/nashville-events/bavarian-winter-wonderland/18a4beefd3f011f1a7f2 (through Feb 28)
+- Re-confirmed (verified → today): Whiskey Wonderland, Santa Baby, Pushing Poinsettias (final day today), Alpine Village, Life at the Lodge (to Dec 30), Grand & Gilded (to Dec 30), Elf'd Up (through Jan 3)
+- Not confirmed today (host pages blocked or no host source): Geist, Christmas in Heaven, Honky Tonk Hideaway, Santa's Boondock, Clark's Cheer Works, Curling Over Broadway, Carols & Barrels, Saint Nicky's, Nowhere for the Holidays, Disco at the Summit, Jingle Barrel, Santa's Backroom, Snow Globe Bungalow end date, Alpine House end date
+
+Games next 48h: no changes (10 games matched: nfl.com + team sites, cpfc.co.uk + NBC, amerantbankarena.com + theScore; Military Bowl from secondary listings only).
+
+Bars (22 checked):
+- Otto's Taco Tuesday: deals "Half-off margaritas, 2 tacos for $5" → "Half-price margaritas, 2 tacos for $5 (dine-in)" (https://www.ottosnashville.com/)
+- Frankie J's Brain Drain Trivia: source → https://frankiejsnashville.com/event/event-1-2/2026-12-29/, added 7–9 PM; added Fri 7 PM RuPaul's Drag Race Watch Party (https://frankiejsnashville.com/allevents/month/)
+- Bringle's: added Prime Rib Friday (https://bringlessmokingoasis.com/contact.html)
+- Canvas: added Sun Sunday Funday (doors 3 PM) and Sat Afterglow Flow Yoga (doors 1 PM) (https://www.canvasnash.com/)
+- Duck Blind: address 1913 → 1911 Division St (https://www.losersmidtown.com/rileygreenduckblind)
+- Confirmed on bar's own source: Streetcar (1), Otto's (6), Puckett's (1), Slider House (3), Frankie J's trivia, Beyond the Edge (5), Canvas (2), Maggie's Place (3), Pearl Diver (3), Von Elrod's (3), Neighbors Gulch (6), Neighbors Germantown (6), Neighbors Sylvan Park (6), Dierks Whiskey Jam (days; no time on page)
+- No weekly events on own site: Bobby's Idle Hour (calendar unreadable), Dino's, Patterson House, The Stage, Duck Blind; Nashville Palace has Thursday Ladies Night but no time listed
+- Still unconfirmed: 51 North Taproom (7; specials and events pages now say "updating")
