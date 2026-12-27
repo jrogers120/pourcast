@@ -1,20 +1,4 @@
 {
-  "2026-12-12": {
-    "good": "Navy vs. Army",
-    "goodWhy": "Line: Navy -3. Navy squall meets a Black Knight front.",
-    "goodTime": "14:00",
-    "goodTv": "CBS",
-    "bad": "Austin Peay at Stephen F. Austin",
-    "badWhy": "Line: SFA -10.5. Timber! Lumberjack gusts in Nacogdoches.",
-    "badTime": "14:00",
-    "badTv": "ESPN+",
-    "drink": {
-      "name": "When Did You Get Hot?",
-      "barId": "sidecar-bar",
-      "desc": "Pear vodka, St-Germain, lemon and serrano peppers",
-      "source": "https://www.sidecarbarnash.com/drinks"
-    }
-  },
   "2026-12-13": {
     "good": "Bills at Packers",
     "goodWhy": "Line: Bills -2.5. Lake-effect snow squall over Lambeau.",
@@ -196,6 +180,17 @@
       "desc": "Chattanooga Whiskey, Domaine de Canton, oolong tea, yuzu and lemon",
       "source": "https://www.rosemaryandbeautyqueen.com/cocktails",
       "verified": "2026-12-26"
+    }
+  },
+  "2026-12-27": {
+    "good": "Panthers at Steelers",
+    "goodWhy": "Line: Panthers -2.5. Two fronts collide at Acrisure Stadium.",
+    "drink": {
+      "name": "All That Jazz",
+      "barId": "skull-s-rainbow-room",
+      "desc": "G4 Blanco tequila, orange, lime, pomegranate and smoke",
+      "source": "https://www.skullsrainbowroom.com/_files/ugd/88a28e_1d68f4b197ea4eb694a9304211b26f57.pdf",
+      "verified": "2026-12-27"
     }
   }
 }
