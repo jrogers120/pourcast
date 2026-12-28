@@ -310,5 +310,11 @@
   "barId": "skull-s-rainbow-room",
   "desc": "G4 Blanco tequila, orange, lime, pomegranate and smoke",
   "source": "https://www.skullsrainbowroom.com/_files/ugd/88a28e_1d68f4b197ea4eb694a9304211b26f57.pdf"
+ },
+ {
+  "name": "Harvest Velvet",
+  "barId": "commons-club",
+  "desc": "McQueen and the Violet Fog gin, roasted pear, maple and lemon",
+  "source": "https://virginhotels.com/media/lk2jpy5k/final-cc-fall_winter-2026-beverages.pdf"
  }
 ]
