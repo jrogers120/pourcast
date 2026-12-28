@@ -136,7 +136,7 @@
   "time": "18:30",
   "source": "https://livingwatersbrewing.com/",
   "id": "w-living-waters-brewing-west-11",
-  "verified": "2026-12-20"
+  "verified": "2026-12-28"
  },
  {
   "barId": "pearl-diver",
@@ -260,7 +260,7 @@
   "time": "15:00",
   "deals": "Happy hour specials (bar lists no prices)",
   "source": "https://borchettaspirits.com/pages/berry-hill",
-  "verified": "2026-12-02"
+  "verified": "2026-12-28"
  },
  {
   "id": "hh-strega-0",
@@ -469,7 +469,7 @@
   "deals": "$1 off drafts, $15 domestic buckets (5), $7 mules & crushes",
   "type": "happy",
   "source": "https://bottlecapnashville.com/special-events/",
-  "verified": "2026-12-02"
+  "verified": "2026-12-28"
  },
  {
   "id": "hh2-bottle-cap-1",
@@ -484,7 +484,7 @@
   "type": "happy",
   "source": "https://bottlecapnashville.com/special-events/",
   "timeLabel": "All day",
-  "verified": "2026-12-02"
+  "verified": "2026-12-28"
  },
  {
   "id": "hh2-bottle-cap-2",
@@ -498,7 +498,7 @@
   "deals": "$10 burger, fries & domestic draft",
   "type": "happy",
   "source": "https://bottlecapnashville.com/special-events/",
-  "verified": "2026-12-02"
+  "verified": "2026-12-28"
  },
  {
   "id": "hh2-bottle-cap-3",
@@ -512,7 +512,7 @@
   "deals": "2-for-1 bottles & cans",
   "type": "happy",
   "source": "https://bottlecapnashville.com/special-events/",
-  "verified": "2026-12-02"
+  "verified": "2026-12-28"
  },
  {
   "id": "hh2-germantown-pub-0",
@@ -529,7 +529,7 @@
   "deals": "Half off select drafts & wells, BOGO select cocktails, 6 wings $8.95",
   "type": "happy",
   "source": "https://thegermantownpub.com/nashville-germantown-germantown-pub-happy-hours-specials",
-  "verified": "2026-12-02"
+  "verified": "2026-12-28"
  },
  {
   "id": "hh2-germantown-pub-1",
@@ -543,7 +543,7 @@
   "deals": "Half off select drafts & well liquors",
   "type": "happy",
   "source": "https://thegermantownpub.com/nashville-germantown-germantown-pub-happy-hours-specials",
-  "verified": "2026-12-02"
+  "verified": "2026-12-28"
  },
  {
   "id": "hh2-germantown-pub-2",
@@ -564,7 +564,7 @@
   "type": "happy",
   "source": "https://thegermantownpub.com/nashville-germantown-germantown-pub-happy-hours-specials",
   "timeLabel": "11 AM–10 PM (to midnight Fri–Sat)",
-  "verified": "2026-12-02"
+  "verified": "2026-12-28"
  },
  {
   "id": "hh2-germantown-pub-3",
@@ -579,7 +579,7 @@
   "deals": "$7–$20 select drinks, 25% off signature cocktails",
   "type": "happy",
   "source": "https://thegermantownpub.com/nashville-germantown-germantown-pub-happy-hours-specials",
-  "verified": "2026-12-02"
+  "verified": "2026-12-28"
  },
  {
   "id": "hh2-germantown-pub-4",
@@ -594,7 +594,7 @@
   "deals": "$5 mimosas, $5 Bloody Marys",
   "type": "happy",
   "source": "https://thegermantownpub.com/nashville-germantown-germantown-pub-happy-hours-specials",
-  "verified": "2026-12-02"
+  "verified": "2026-12-28"
  },
  {
   "id": "hh2-germantown-pub-5",
@@ -608,7 +608,7 @@
   "deals": "Half off drafts and cans/bottles",
   "type": "happy",
   "source": "https://thegermantownpub.com/nashville-germantown-germantown-pub-happy-hours-specials",
-  "verified": "2026-12-02"
+  "verified": "2026-12-28"
  },
  {
   "id": "hh2-embers-ski-lodge-0",
@@ -850,7 +850,7 @@
   "deals": "$2 oysters, $8 house wine, and more",
   "type": "happy",
   "source": "https://virginhotels.com/nashville/entertainment",
-  "verified": "2026-12-18"
+  "verified": "2026-12-28"
  },
  {
   "id": "hh2-garage-sale-bar-0",
@@ -868,7 +868,7 @@
   "deals": "Half off food, $8 beer + shot specials",
   "type": "happy",
   "source": "https://www.garagesalebar.com/happyhour",
-  "verified": "2026-12-01"
+  "verified": "2026-12-28"
  },
  {
   "id": "hh2-jaspers-0",
@@ -1525,7 +1525,7 @@
   "deals": "2-for-1 beer, wine & wells; half-price classic cheeseburgers & chicken tenders",
   "type": "happy",
   "source": "https://mlrose.com/specials/",
-  "verified": "2026-12-01"
+  "verified": "2026-12-28"
  },
  {
   "id": "hh2-ml-rose-inglewood-1",
@@ -1536,11 +1536,11 @@
   ],
   "time": "11:00",
   "title": "Thursday 2-for-1",
-  "deals": "2-for-1 on the entire drink menu",
+  "deals": "2-for-1 on select drinks",
   "type": "happy",
   "source": "https://mlrose.com/specials/",
   "timeLabel": "All day",
-  "verified": "2026-11-07"
+  "verified": "2026-12-28"
  },
  {
   "id": "hh2-ml-rose-inglewood-2",
@@ -1555,7 +1555,7 @@
   "deals": "2-for-1 mimosas & Bloody Marys",
   "type": "happy",
   "source": "https://mlrose.com/specials/",
-  "verified": "2026-12-01"
+  "verified": "2026-12-28"
  },
  {
   "id": "hh2-ml-rose-sylvan-park-0",
@@ -1571,7 +1571,7 @@
   "deals": "2-for-1 beer, wine & wells; half-price classic cheeseburgers & chicken tenders",
   "type": "happy",
   "source": "https://mlrose.com/specials/",
-  "verified": "2026-12-01"
+  "verified": "2026-12-28"
  },
  {
   "id": "hh2-ml-rose-sylvan-park-1",
@@ -1582,11 +1582,11 @@
   ],
   "time": "11:00",
   "title": "Thursday 2-for-1",
-  "deals": "2-for-1 on the entire drink menu",
+  "deals": "2-for-1 on select drinks",
   "type": "happy",
-  "source": "https://mlrose.com/sylvan-park/",
+  "source": "https://mlrose.com/specials/",
   "timeLabel": "All day",
-  "verified": "2026-12-01"
+  "verified": "2026-12-28"
  },
  {
   "id": "hh2-ml-rose-sylvan-park-2",
@@ -1601,7 +1601,7 @@
   "deals": "2-for-1 mimosas & Bloody Marys",
   "type": "happy",
   "source": "https://mlrose.com/specials/",
-  "verified": "2026-12-01"
+  "verified": "2026-12-28"
  },
  {
   "id": "hh2-ml-rose-melrose-0",
@@ -1617,7 +1617,7 @@
   "deals": "2-for-1 beer, wine & wells; half-price classic cheeseburgers & chicken tenders",
   "type": "happy",
   "source": "https://mlrose.com/specials/",
-  "verified": "2026-12-01"
+  "verified": "2026-12-28"
  },
  {
   "id": "hh2-ml-rose-melrose-1",
@@ -1628,11 +1628,11 @@
   ],
   "time": "11:00",
   "title": "Thursday 2-for-1",
-  "deals": "2-for-1 on the entire drink menu",
+  "deals": "2-for-1 on select drinks",
   "type": "happy",
   "source": "https://mlrose.com/specials/",
   "timeLabel": "All day",
-  "verified": "2026-11-07"
+  "verified": "2026-12-28"
  },
  {
   "id": "hh2-ml-rose-melrose-2",
@@ -1647,7 +1647,7 @@
   "deals": "2-for-1 mimosas & Bloody Marys",
   "type": "happy",
   "source": "https://mlrose.com/melrose/",
-  "verified": "2026-12-01"
+  "verified": "2026-12-28"
  },
  {
   "id": "hh2-ml-rose-gulch-0",
@@ -1663,7 +1663,7 @@
   "deals": "2-for-1 beer, wine & wells; half-price classic cheeseburgers & chicken tenders",
   "type": "happy",
   "source": "https://mlrose.com/specials/",
-  "verified": "2026-12-01"
+  "verified": "2026-12-28"
  },
  {
   "id": "hh2-ml-rose-gulch-1",
@@ -1674,11 +1674,11 @@
   ],
   "time": "11:00",
   "title": "Thursday 2-for-1",
-  "deals": "2-for-1 on the entire drink menu",
+  "deals": "2-for-1 on select drinks",
   "type": "happy",
-  "source": "https://mlrose.com/capitol-view/",
+  "source": "https://mlrose.com/specials/",
   "timeLabel": "All day",
-  "verified": "2026-12-01"
+  "verified": "2026-12-28"
  },
  {
   "id": "hh2-ml-rose-gulch-2",
@@ -1693,7 +1693,7 @@
   "deals": "2-for-1 mimosas & Bloody Marys",
   "type": "happy",
   "source": "https://mlrose.com/capitol-view/",
-  "verified": "2026-12-01"
+  "verified": "2026-12-28"
  },
  {
   "barId": "happy-does",
@@ -1858,7 +1858,7 @@
   "source": "https://www.tailgatebeer.com/specials",
   "deals": "Half-priced pizzas, dine-in only",
   "timeLabel": "All day",
-  "verified": "2026-12-18"
+  "verified": "2026-12-28"
  },
  {
   "id": "hh3-tailgate-east-0",
@@ -1873,7 +1873,7 @@
   "source": "https://www.tailgatebeer.com/specials",
   "deals": "Half-priced pizzas, dine-in only",
   "timeLabel": "All day",
-  "verified": "2026-12-18"
+  "verified": "2026-12-28"
  },
  {
   "id": "hh3-tailgate-germantown-0",
@@ -1888,7 +1888,7 @@
   "source": "https://www.tailgatebeer.com/specials",
   "deals": "Half-priced pizzas, dine-in only",
   "timeLabel": "All day",
-  "verified": "2026-12-18"
+  "verified": "2026-12-28"
  },
  {
   "id": "s-live-oak-fall-2026-11-05",
@@ -1986,13 +1986,14 @@
    1,
    2,
    3,
+   4,
    5,
    6
   ],
   "time": "19:30",
   "source": "https://www.skullsrainbowroom.com/jazz",
   "id": "w2-skull-s-rainbow-room-0",
-  "verified": "2026-12-03"
+  "verified": "2026-12-28"
  },
  {
   "barId": "skull-s-rainbow-room",
@@ -2007,7 +2008,7 @@
   "time": "23:00",
   "source": "https://www.skullsrainbowroom.com/burlesque",
   "id": "w2-skull-s-rainbow-room-1",
-  "verified": "2026-12-03"
+  "verified": "2026-12-28"
  },
  {
   "barId": "skull-s-rainbow-room",
@@ -2019,13 +2020,14 @@
    1,
    2,
    3,
+   4,
    5,
    6
   ],
   "time": "17:15",
   "deals": "Solo pianist before the 7:30 PM full band",
   "source": "https://www.skullsrainbowroom.com/jazz",
-  "verified": "2026-12-03",
+  "verified": "2026-12-28",
   "id": "wk-skull-s-rainbow-room-1"
  },
  {
@@ -2090,9 +2092,9 @@
    1
   ],
   "time": "18:00",
-  "source": "https://virginhotels.com/nashville/entertainment",
+  "source": "https://virginhotels.com/nashville/entertainment/songwriter-showcase-lucky-money/",
   "id": "w2-commons-club-0",
-  "verified": "2026-12-18"
+  "verified": "2026-12-28"
  },
  {
   "barId": "robert-s-western-world",
@@ -2146,7 +2148,7 @@
   "time": "10:00",
   "source": "https://www.nudieshonkytonk.com/",
   "id": "w2-nudie-s-honky-tonk-0",
-  "verified": "2026-12-03"
+  "verified": "2026-12-28"
  },
  {
   "barId": "jason-aldean-s-kitchen-rooftop-bar",
@@ -2161,7 +2163,7 @@
   "time": "11:00",
   "source": "https://jasonaldeansbar.com/nashville/music/",
   "id": "w2-jason-aldean-s-kitchen-rooftop-bar-0",
-  "verified": "2026-12-20"
+  "verified": "2026-12-28"
  },
  {
   "barId": "jason-aldean-s-kitchen-rooftop-bar",
@@ -2177,7 +2179,7 @@
   "time": "10:00",
   "source": "https://jasonaldeansbar.com/nashville/music/",
   "id": "w2-jason-aldean-s-kitchen-rooftop-bar-1",
-  "verified": "2026-12-20"
+  "verified": "2026-12-28"
  },
  {
   "barId": "bourbon-street-blues-boogie-bar",
@@ -2327,7 +2329,7 @@
   "time": "19:00",
   "source": "https://www.tailgatebeer.com/germantown",
   "id": "w2-tailgate-germantown-0",
-  "verified": "2026-12-02"
+  "verified": "2026-12-28"
  },
  {
   "barId": "bottle-cap",
@@ -2340,7 +2342,7 @@
   "time": "19:00",
   "source": "https://bottlecapnashville.com/special-events/",
   "id": "w2-bottle-cap-0",
-  "verified": "2026-12-02"
+  "verified": "2026-12-28"
  },
  {
   "barId": "game-terminal",
@@ -2366,7 +2368,7 @@
   "time": "19:30",
   "source": "https://mlrose.com/melrose/",
   "id": "w2-ml-rose-melrose-0",
-  "verified": "2026-12-01"
+  "verified": "2026-12-28"
  },
  {
   "barId": "ml-rose-sylvan-park",
@@ -2379,7 +2381,7 @@
   "time": "19:30",
   "source": "https://mlrose.com/sylvan-park/",
   "id": "w2-ml-rose-sylvan-park-0",
-  "verified": "2026-12-01"
+  "verified": "2026-12-28"
  },
  {
   "barId": "ml-rose-inglewood",
@@ -2392,7 +2394,7 @@
   "time": "19:30",
   "source": "https://mlrose.com/inglewood/",
   "id": "w2-ml-rose-inglewood-0",
-  "verified": "2026-12-01"
+  "verified": "2026-12-28"
  },
  {
   "barId": "ml-rose-gulch",
@@ -2405,7 +2407,7 @@
   "time": "19:30",
   "source": "https://mlrose.com/capitol-view/",
   "id": "w2-ml-rose-gulch-0",
-  "verified": "2026-12-01"
+  "verified": "2026-12-28"
  },
  {
   "barId": "neighbors-germantown",
@@ -2457,7 +2459,7 @@
   "time": "19:00",
   "source": "https://www.tailgatebeer.com/east-nashville",
   "id": "w2-tailgate-east-0",
-  "verified": "2026-12-02"
+  "verified": "2026-12-28"
  },
  {
   "barId": "edleys-east",
@@ -2507,11 +2509,11 @@
    3
   ],
   "time": "19:00",
-  "source": "https://thegermantownpub.com/nashville-germantown-germantown-pub-events",
+  "source": "https://thegermantownpub.com/nashville-germantown-germantown-pub-happy-hours-specials",
   "id": "w2-germantown-pub-0",
-  "timeLabel": "7–10 PM",
+  "timeLabel": "7–9 PM",
   "deals": "Half off beer, prizes",
-  "verified": "2026-12-02"
+  "verified": "2026-12-28"
  },
  {
   "barId": "neighbors-sylvan-park",
@@ -2627,7 +2629,7 @@
   "time": "19:00",
   "source": "https://www.tailgatebeer.com/music-row",
   "id": "w2-tailgate-demonbreun-0",
-  "verified": "2026-12-02"
+  "verified": "2026-12-28"
  },
  {
   "barId": "brotherly-love",
@@ -2825,9 +2827,9 @@
    2
   ],
   "time": "20:00",
-  "source": "https://www.garagesalebar.com/",
+  "source": "https://www.garagesalebar.com/livemusicandevents",
   "id": "w2-garage-sale-bar-0",
-  "verified": "2026-12-01"
+  "verified": "2026-12-28"
  },
  {
   "barId": "game-terminal",
@@ -2855,7 +2857,7 @@
   "time": "18:00",
   "source": "https://lonnieswesternroom.com/",
   "id": "w2-lonnies-western-room-0",
-  "verified": "2026-12-20"
+  "verified": "2026-12-28"
  },
  {
   "barId": "ms-kellis-karaoke-bar",
@@ -2914,7 +2916,7 @@
   "time": "18:00",
   "source": "https://www.ajsgoodtimebar.com/about",
   "id": "w2-ajs-good-time-bar-0",
-  "verified": "2026-12-04"
+  "verified": "2026-12-28"
  },
  {
   "barId": "rosies-twin-kegs",
@@ -2995,8 +2997,8 @@
    6
   ],
   "time": "18:00",
-  "source": "https://bluebirdcafe.com/About",
-  "verified": "2026-12-18"
+  "source": "https://bluebirdcafe.com/about/",
+  "verified": "2026-12-28"
  },
  {
   "id": "w3-bluebird-cafe-1",
@@ -3008,8 +3010,8 @@
    0
   ],
   "time": "20:00",
-  "source": "https://bluebirdcafe.com/About",
-  "verified": "2026-12-18"
+  "source": "https://bluebirdcafe.com/about/",
+  "verified": "2026-12-28"
  },
  {
   "id": "w3-bluebird-cafe-2",
@@ -3021,8 +3023,8 @@
    1
   ],
   "time": "18:00",
-  "source": "https://bluebirdcafe.com/About",
-  "verified": "2026-12-18"
+  "source": "https://bluebirdcafe.com/about/",
+  "verified": "2026-12-28"
  },
  {
   "id": "w3-listening-room-cafe-0",
@@ -3074,7 +3076,7 @@
   ],
   "time": "19:00",
   "source": "https://www.thestillery.com/locations/midtown-nashville",
-  "verified": "2026-12-18"
+  "verified": "2026-12-28"
  },
  {
   "id": "w3-the-stillery-midtown-1",
@@ -3087,7 +3089,7 @@
   ],
   "time": "18:00",
   "source": "https://www.thestillery.com/locations/midtown-nashville",
-  "verified": "2026-12-18"
+  "verified": "2026-12-28"
  },
  {
   "id": "w3-the-basement-0",
@@ -4354,7 +4356,7 @@
   "time": "11:00",
   "deals": "$7.99 small cheese pizza, $8.99 small pepperoni, $9.99 sandwiches (dine-in)",
   "source": "https://www.tailgatebeer.com/specials",
-  "verified": "2026-12-18"
+  "verified": "2026-12-28"
  },
  {
   "id": "hh4-tailgate-east-0",
@@ -4372,7 +4374,7 @@
   "time": "11:00",
   "deals": "$7.99 small cheese pizza, $8.99 small pepperoni, $9.99 sandwiches (dine-in)",
   "source": "https://www.tailgatebeer.com/specials",
-  "verified": "2026-12-18"
+  "verified": "2026-12-28"
  },
  {
   "id": "hh4-tailgate-germantown-0",
@@ -4390,7 +4392,7 @@
   "time": "11:00",
   "deals": "$7.99 small cheese pizza, $8.99 small pepperoni, $9.99 sandwiches (dine-in)",
   "source": "https://www.tailgatebeer.com/specials",
-  "verified": "2026-12-18"
+  "verified": "2026-12-28"
  },
  {
   "id": "hh4-the-lipstick-lounge-0",
@@ -4434,7 +4436,7 @@
   ],
   "time": "11:00",
   "source": "https://virginhotels.com/nashville/entertainment",
-  "verified": "2026-12-18",
+  "verified": "2026-12-28",
   "timeLabel": "11 AM–3 PM"
  },
  {
@@ -4447,8 +4449,8 @@
    1
   ],
   "time": "19:00",
-  "source": "https://www.garagesalebar.com/",
-  "verified": "2026-12-01",
+  "source": "https://www.garagesalebar.com/livemusicandevents",
+  "verified": "2026-12-28",
   "timeLabel": "7–10 PM"
  },
  {
@@ -4802,21 +4804,21 @@
   "time": "18:00",
   "deals": "Early show; doors 5 PM",
   "source": "https://bluebirdcafe.com/about/hours/",
-  "verified": "2026-12-02"
+  "verified": "2026-12-28"
  },
  {
   "id": "wk-bluebird-cafe-1",
   "barId": "bluebird-cafe",
   "type": "music",
-  "title": "Monday Blues show (late show)",
+  "title": "Blue Monday (late show)",
   "weekly": true,
   "days": [
    1
   ],
   "time": "21:00",
-  "deals": "Blues show; doors 8:30 PM",
-  "source": "https://bluebirdcafe.com/faq",
-  "verified": "2026-12-18"
+  "deals": "Doors 8:30 PM",
+  "source": "https://bluebirdcafe.com/about/hours/",
+  "verified": "2026-12-28"
  },
  {
   "id": "hh4-the-stillery-midtown-0",
@@ -4833,7 +4835,7 @@
   "time": "15:00",
   "deals": "Half off appetizers; $2 off beer, wine, cocktails and liquor",
   "source": "https://www.thestillery.com/menu/midtown-nashville/",
-  "verified": "2026-12-02"
+  "verified": "2026-12-28"
  },
  {
   "id": "wk-the-stillery-midtown-0",
@@ -4848,7 +4850,7 @@
   "time": "12:00",
   "deals": "Rotating performers",
   "source": "https://www.thestillery.com/locations/midtown-nashville",
-  "verified": "2026-12-18",
+  "verified": "2026-12-28",
   "timeLabel": "Noon–10 PM"
  },
  {
@@ -4863,7 +4865,7 @@
   "time": "12:00",
   "deals": "Rotating performers",
   "source": "https://www.thestillery.com/locations/midtown-nashville",
-  "verified": "2026-12-18",
+  "verified": "2026-12-28",
   "timeLabel": "Noon–6 PM"
  },
  {
@@ -4878,7 +4880,7 @@
   "time": "19:30",
   "deals": "Bingo and name-that-tune game; happy hour deals all day Wednesday",
   "source": "https://bottlecapnashville.com/special-events/",
-  "verified": "2026-12-02"
+  "verified": "2026-12-28"
  },
  {
   "id": "wk-bottle-cap-1",
@@ -4892,7 +4894,7 @@
   "time": "12:00",
   "deals": "Live DJ with brunch",
   "source": "https://bottlecapnashville.com/special-events/",
-  "verified": "2026-12-02",
+  "verified": "2026-12-28",
   "timeLabel": "Noon–4 PM"
  },
  {
@@ -4907,8 +4909,8 @@
   ],
   "time": "09:00",
   "deals": "Brunch with live music",
-  "source": "https://www.visitmusiccity.com/nashville-businesses/big-machine-distillery-tavern/13008",
-  "verified": "2026-12-18",
+  "source": "https://borchettaspirits.com/pages/berry-hill",
+  "verified": "2026-12-28",
   "timeLabel": "9 AM–3 PM"
  },
  {
@@ -5489,8 +5491,8 @@
   ],
   "time": "18:00",
   "deals": "Live sets from up-and-coming artists",
-  "source": "https://virginhotels.com/nashville/entertainment",
-  "verified": "2026-12-18"
+  "source": "https://virginhotels.com/nashville/entertainment/friday-sounds-by-onoleigh/",
+  "verified": "2026-12-28"
  },
  {
   "id": "wk-crows-nest-1",
@@ -7036,5 +7038,19 @@
   "source": "https://www.canvasnash.com/",
   "weekly": true,
   "verified": "2026-12-27"
+ },
+ {
+  "barId": "garage-sale-bar",
+  "type": "special",
+  "title": "Sunday Scaries",
+  "weekly": true,
+  "days": [
+   0
+  ],
+  "time": "20:00",
+  "deals": "Free; BOGO cocktails",
+  "source": "https://www.garagesalebar.com/livemusicandevents",
+  "verified": "2026-12-28",
+  "id": "wk-garage-sale-bar-1"
  }
 ]

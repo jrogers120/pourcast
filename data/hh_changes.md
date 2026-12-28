@@ -801,3 +801,27 @@ Bars (22 checked):
 - Confirmed on bar's own source: Streetcar (1), Otto's (6), Puckett's (1), Slider House (3), Frankie J's trivia, Beyond the Edge (5), Canvas (2), Maggie's Place (3), Pearl Diver (3), Von Elrod's (3), Neighbors Gulch (6), Neighbors Germantown (6), Neighbors Sylvan Park (6), Dierks Whiskey Jam (days; no time on page)
 - No weekly events on own site: Bobby's Idle Hour (calendar unreadable), Dino's, Patterson House, The Stage, Duck Blind; Nashville Palace has Thursday Ladies Night but no time listed
 - Still unconfirmed: 51 North Taproom (7; specials and events pages now say "updating")
+
+## 2026-12-28 (Morning check)
+
+Note: pages whose links come straight from our data were blocked (fetch permission prompt unanswered), so every check used links found fresh by search. pourcastapp.com couldn't be fetched. Deploy and social runs are green; games listed through Jan 3; Weekly games commit is 7 days old (task due today). Rotation: the 22 bars with the oldest lastChecked (Dec 18–20); the guide-sourced group was checked Dec 25–26.
+
+Pop-ups:
+- Santa Baby: source → https://www.noelle-nashville.com/events/santa-baby-hidden-bar/ (runs daily through Jan 2)
+- Life at the Lodge: source → https://www.visitmusiccity.com/nashville-holidays/holiday-events-happenings (now–Dec 30)
+- Jackalope: source → https://www.visitmusiccity.com/nashville-events/a-jackalope-christmas-pop/7d717831e2dc11f1a7f2 (through Dec 30)
+- Re-confirmed (verified → today): Whiskey Wonderland, Alpine Village, Santa's Backroom, Elf'd Up, Honky Tonk Hideaway (final day today), Grand & Gilded, Disco at the Summit, Bavarian Winter Wonderland
+- Not confirmed: Geist (page has no dates), Christmas in Heaven, Santa's Boondock, Clark's Cheer Works (not on ENBW site), Curling Over Broadway (Hyatt page redirect loop), Carols & Barrels (not on Assembly site), Saint Nicky's (only a 2025 release), Elevate Lodge, Nowhere for the Holidays, Alpine House, Jingle Barrel, Snow Globe Bungalow end date (Four Seasons says Thu–Sun "during the holiday season", no end date)
+
+Games next 48h: no changes. Giants at Lions 7:15 PM CT ESPN/ABC (abc7ny.com, foxsports.com, wxyz.com Channel 7); Military Bowl 1 PM CT ESPN (foxsports.com 19:00 UTC, wdbj7.com 2 PM ET); Predators at Panthers 6 PM CT (tickpick.com, foxsports.com; theScore lists Scripps).
+
+Bars (22 checked):
+- Skull's Rainbow Room: jazz (5:15 PM pianist and 7:30 PM band) days Sun–Wed, Fri–Sat → every night (https://www.skullsrainbowroom.com/jazz)
+- Bluebird Cafe: "Monday Blues show" → "Blue Monday (late show)", deals "Doors 8:30 PM" (page doesn't say blues) (https://bluebirdcafe.com/about/hours/)
+- M.L.Rose (4 locations): Thursday deal "2-for-1 on the entire drink menu" → "2-for-1 on select drinks" (https://mlrose.com/specials/)
+- Germantown Pub trivia: 7–10 PM → 7–9 PM (https://thegermantownpub.com/nashville-germantown-germantown-pub-happy-hours-specials)
+- Garage Sale Bar: added Sunday Scaries, Sun 8 PM, free, BOGO cocktails (https://www.garagesalebar.com/livemusicandevents)
+- Big Machine brunch & live music, Commons Club Monday/Friday music: sources → bar's own pages
+- Confirmed on bar's own source: Bluebird (5), Nudie's (1), Skull's (3), AJ's (1), Jason Aldean's (2), Lonnie's (1), Living Waters West trivia, Big Machine HH + brunch, Bottle Cap (7), Commons Club (4), Garage Sale (3), Germantown Pub (7), M.L.Rose (16), TailGate (9), Stillery Midtown (5)
+- No weekly events on own site: 3rd & Lindsley
+- Still unconfirmed: Commons Club Tuesday Sam's Jams, Big Machine trivia (weekly vs 1st/3rd Thursday), Up-Down (6; specials listed but day tabs unreadable)
