@@ -1,15 +1,4 @@
 {
-  "2026-12-14": {
-    "good": "Steelers at Jaguars",
-    "goodWhy": "Line: Jaguars -6.5. Steel front rolls into a Duval swamp.",
-    "drink": {
-      "name": "Prairie Flower",
-      "barId": "ottos-bar",
-      "desc": "Reposado tequila, hibiscus, cardamom, lime and cava",
-      "source": "https://www.ottosnashville.com/drinks",
-      "verified": "2026-12-14"
-    }
-  },
   "2026-12-15": {
     "good": "Nuggets at Trail Blazers",
     "goodWhy": "Line: Nuggets -1.5. Mile High front stalls over Rip City.",
@@ -190,6 +179,21 @@
       "desc": "McQueen and the Violet Fog gin, roasted pear, maple and lemon",
       "source": "https://virginhotels.com/media/lk2jpy5k/final-cc-fall_winter-2026-beverages.pdf",
       "verified": "2026-12-28"
+    }
+  },
+  "2026-12-29": {
+    "good": "Oklahoma State vs. Clemson (Pop-Tarts Bowl)",
+    "goodWhy": "Line: Clemson -2.5. Frosted fronts collide over Orlando.",
+    "bad": "East Carolina vs. South Carolina",
+    "badWhy": "Line: South Carolina -14.5. Garnet gale over Birmingham.",
+    "badTime": "13:00",
+    "badTv": "ESPN",
+    "drink": {
+      "name": "Sweater Weather",
+      "barId": "lou-na",
+      "desc": "Spiced rum, lemon, clove honey syrup and ginger beer",
+      "source": "https://lounanashville.com/drinks/",
+      "verified": "2026-12-29"
     }
   }
 }
