@@ -825,3 +825,29 @@ Bars (22 checked):
 - Confirmed on bar's own source: Bluebird (5), Nudie's (1), Skull's (3), AJ's (1), Jason Aldean's (2), Lonnie's (1), Living Waters West trivia, Big Machine HH + brunch, Bottle Cap (7), Commons Club (4), Garage Sale (3), Germantown Pub (7), M.L.Rose (16), TailGate (9), Stillery Midtown (5)
 - No weekly events on own site: 3rd & Lindsley
 - Still unconfirmed: Commons Club Tuesday Sam's Jams, Big Machine trivia (weekly vs 1st/3rd Thursday), Up-Down (6; specials listed but day tabs unreadable)
+
+## 2026-12-29 (Morning check)
+
+Note: pourcastapp.com couldn't be fetched (permission prompt unanswered). Deploy and social runs are green; 129 games listed Dec 29–Jan 4; Weekly games commit is 1 day old. Rotation: the 22 guide-sourced/unverified bars (last checked Dec 25–26).
+
+Pop-ups:
+- Santa Baby: source → https://www.noelle-nashville.com/nashville-guide/holidays-in-nashville (open daily through Jan 2)
+- Elf'd Up: source → https://virginhotels.com/nashville/entertainment (open daily through Jan 3)
+- Alpine Village: source → https://www.visitmusiccity.com/nashville-events/alpine-village/7c5e22c5e2dc11f1a7f2 (through Jan 24)
+- Life at the Lodge: source → https://www.visitmusiccity.com/nashville-events/life-lodge-holiday-pop-experience/b5acbfd9d7de11f1a7f2 (through Dec 30)
+- Elevate Lodge: source → https://www.opalcollection.com/nashville/elevate-lodge/ (no end date)
+- Re-confirmed (verified → today): Whiskey Wonderland, Grand & Gilded (to Dec 30), Jackalope (to Dec 30), Nowhere for the Holidays (final day today), Disco at the Summit, Alpine House (to Dec 31), Bavarian Winter Wonderland, Jingle Barrel
+- Not confirmed: Geist, Christmas in Heaven, Santa's Backroom (listing says both "open Wednesday through Sunday" and daily), Snow Globe Bungalow end date, Santa's Boondock, Clark's Cheer Works, Curling Over Broadway, Carols & Barrels, Saint Nicky's
+
+Games next 48h: no changes (4 bowls: espn.com + espnpressroom.com; Predators at Lightning 6 PM CT: dailyfaceoff + nhl.com/predators; 4 PL matches: premierleague.com + sportsmediawatch.com).
+
+Bars (22 checked):
+- Live Oak happy hour: Sun, Wed–Sat 11 AM–6 PM → Mon–Fri until 6 PM; deals updated to the bar's menu (https://liveoaknashville.com/drinkMenu.pdf)
+- Live Oak: added Wed Wing Night 6 PM ($1.25 wings), Thu snack wraps $1 off 6 PM, Fri–Sun endless mimosas 12–4 PM (https://liveoaknashville.com/drinkMenu.pdf)
+- The Treehouse: "Happy hour (4–6 PM)" → "Community Hour (4–6 PM)", source → https://www.treehousenashville.com/cocktail-bar-nashville-tn
+- Sports & Social Green Hills: added Mahjong Tuesdays 11 AM–10 PM (https://sportsandsocial.com/greenhills/events/)
+- Crazy Gnome trivia: source → https://www.cgbrewing.com/event-details/nerdy-talk-trivia-2026-11-26-19-00
+- Sonny's Monday trivia: source → https://www.sonnysnashville.com/ (bar names Nerdy Talk Trivia)
+- Lipstick Lounge Figure It Out + Drag Bingo: wrong source link (karaoke page) → https://thelipsticklounge.com/ (days confirmed; times not on bar site)
+- Confirmed on bar's own source: Tin Roof (8), Brewhouse West (3 HH), Odie's (2), Sidecar (2), Sonny's (2), Lipstick Chappy Hour (2), Treehouse (1), Crazy Gnome trivia, Lowbar trivia (Nerdy Talk), Live Oak Grindhouse + HH
+- Still unconfirmed: Live Oak (3 music nights + weekend champagne), Golden Sound HH, Never Never HH, Embers (2, site HTTP-only), Aladdin's (2, HTTP-only), Crazy Gnome HH, Sidecar (4), Sonny's (6), Sports & Social HH, Lipstick (4 event times), Tin Roof Buscall round, Santa's Pub (2 start times), Wild Beaver (4 times), Lowbar (HH site blocked, karaoke), Ms. Kelli's (3), Double Dogs (2), Drifters trivia (+3 HH site blocked), ENBW trivia, Losers Live, Odie's Heavy Hitters round, Brewhouse West karaoke

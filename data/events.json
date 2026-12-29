@@ -32,7 +32,7 @@
    3
   ],
   "time": "19:30",
-  "source": "https://outxout.com/event/theli-karao-12b3e5d7",
+  "source": "https://thelipsticklounge.com/",
   "id": "w-the-lipstick-lounge-2"
  },
  {
@@ -44,7 +44,7 @@
    4
   ],
   "time": "20:00",
-  "source": "https://outxout.com/event/theli-karao-12b3e5d7",
+  "source": "https://thelipsticklounge.com/",
   "id": "w-the-lipstick-lounge-3"
  },
  {
@@ -84,9 +84,9 @@
    1
   ],
   "time": "19:00",
-  "source": "https://challengeentertainment.com/show/sonnys-patio-pub-and-refuge-nashville-live-trivia/",
+  "source": "https://www.sonnysnashville.com/",
   "id": "w-sonny-s-patio-pub-refuge-6",
-  "verified": "2026-12-25"
+  "verified": "2026-12-29"
  },
  {
   "barId": "sonny-s-patio-pub-refuge",
@@ -349,7 +349,7 @@
   "barId": "tin-roof",
   "weekly": true,
   "source": "https://theoriginaltinroof.com/featured-event/happy-hour-nashville/",
-  "verified": "2026-12-25"
+  "verified": "2026-12-29"
  },
  {
   "id": "hh-tin-roof-1",
@@ -364,7 +364,7 @@
   "barId": "tin-roof",
   "weekly": true,
   "source": "https://theoriginaltinroof.com/food-drinks/",
-  "verified": "2026-12-25"
+  "verified": "2026-12-29"
  },
  {
   "id": "hh-tin-roof-2",
@@ -379,7 +379,7 @@
   "barId": "tin-roof",
   "weekly": true,
   "source": "https://theoriginaltinroof.com/food-drinks/",
-  "verified": "2026-12-25"
+  "verified": "2026-12-29"
  },
  {
   "id": "hh-tin-roof-3",
@@ -394,7 +394,7 @@
   "barId": "tin-roof",
   "weekly": true,
   "source": "https://theoriginaltinroof.com/food-drinks/",
-  "verified": "2026-12-25"
+  "verified": "2026-12-29"
  },
  {
   "id": "hh-tin-roof-4",
@@ -408,7 +408,7 @@
   "barId": "tin-roof",
   "weekly": true,
   "source": "https://theoriginaltinroof.com/featured-event/cup-night-2-4-1-thursdays/",
-  "verified": "2026-12-25"
+  "verified": "2026-12-29"
  },
  {
   "id": "hh-tin-roof-5",
@@ -422,7 +422,7 @@
   "barId": "tin-roof",
   "weekly": true,
   "source": "https://theoriginaltinroof.com/food-drinks/",
-  "verified": "2026-12-25"
+  "verified": "2026-12-29"
  },
  {
   "id": "w-tin-roof-6",
@@ -435,7 +435,7 @@
   "barId": "tin-roof",
   "weekly": true,
   "source": "https://theoriginaltinroof.com/food-drinks/",
-  "verified": "2026-12-25"
+  "verified": "2026-12-29"
  },
  {
   "id": "hh2-game-terminal-0",
@@ -1169,7 +1169,7 @@
   "deals": "$2 off wine, wells & drafts",
   "type": "happy",
   "source": "https://www.sidecarbarnash.com/drinks",
-  "verified": "2026-12-25"
+  "verified": "2026-12-29"
  },
  {
   "id": "hh2-sidecar-bar-1",
@@ -1227,10 +1227,11 @@
    5
   ],
   "time": "16:00",
-  "title": "Happy hour (4–6 PM)",
+  "title": "Community Hour (4–6 PM)",
   "deals": "$8 cocktails, 2-for-1 beers, $8 house wine",
   "type": "happy",
-  "source": "https://nashvilleguru.com/best-nashville-happy-hours-and-specials"
+  "source": "https://www.treehousenashville.com/cocktail-bar-nashville-tn",
+  "verified": "2026-12-29"
  },
  {
   "id": "hh2-folk-0",
@@ -1393,7 +1394,7 @@
   "deals": "$5 domestic beer, $5 wine, $7 house margaritas, $7 Holler & Swaller hard tea, half-off loaded fries",
   "type": "happy",
   "source": "https://www.odiesbar.com/happy-hour",
-  "verified": "2026-12-26"
+  "verified": "2026-12-29"
  },
  {
   "id": "hh2-happy-does-0",
@@ -1728,18 +1729,20 @@
   "id": "hh3-live-oak-1",
   "barId": "live-oak",
   "type": "happy",
-  "title": "Happy hour (11 AM–6 PM)",
+  "title": "Happy hour (until 6 PM)",
   "weekly": true,
   "days": [
-   0,
+   1,
+   2,
    3,
    4,
-   5,
-   6
+   5
   ],
   "time": "11:00",
-  "source": "https://nashvilleguru.com/businesses/live-oak",
-  "deals": "$5 Tito's, Rumpleminz & Fireball, $4 green/white tea shots, $3 domestics, $1 off 16oz drafts, $3 Jell-O shots"
+  "source": "https://liveoaknashville.com/drinkMenu.pdf",
+  "deals": "$6 Tito's, $5 Desnuda tequila, $5 domestic bottles, $3 Jell-O shots, $4 Busch Light and PBR cans, $5 Fireball, $5 Rumple Minze, $5 32oz draft",
+  "timeLabel": "Until 6 PM",
+  "verified": "2026-12-29"
  },
  {
   "id": "hh3-live-oak-2",
@@ -2601,9 +2604,9 @@
    4
   ],
   "time": "19:00",
-  "source": "https://www.nerdytalktrivia.com/locations/",
+  "source": "https://www.cgbrewing.com/event-details/nerdy-talk-trivia-2026-11-26-19-00",
   "id": "w2-crazy-gnome-0",
-  "verified": "2026-12-11"
+  "verified": "2026-12-29"
  },
  {
   "barId": "big-machine-distillery",
@@ -2708,7 +2711,7 @@
   "time": "19:00",
   "source": "https://www.nerdytalktrivia.com/locations/",
   "id": "w2-lowbar-0",
-  "verified": "2026-12-17"
+  "verified": "2026-12-29"
  },
  {
   "barId": "marble-fox-brewing",
@@ -3168,7 +3171,7 @@
   ],
   "time": "19:00",
   "source": "https://www.grindhousenashville.com/",
-  "verified": "2026-12-26"
+  "verified": "2026-12-29"
  },
  {
   "barId": "live-oak",
@@ -3705,7 +3708,7 @@
   "title": "Weekday beer deal",
   "deals": "$2 off all beer",
   "source": "https://brewhousenashville.com/brewhouse-west-nashville-tn/",
-  "verified": "2026-12-26",
+  "verified": "2026-12-29",
   "timeLabel": "All day"
  },
  {
@@ -3724,7 +3727,7 @@
   "title": "Late-night half-price beer (10 PM–close)",
   "deals": "Half-price all beer",
   "source": "https://brewhousenashville.com/brewhouse-west-nashville-tn/",
-  "verified": "2026-12-26"
+  "verified": "2026-12-29"
  },
  {
   "id": "hh4-brewhouse-west-2",
@@ -3739,7 +3742,7 @@
   "title": "Weekend deal",
   "deals": "Half-price all beer, $4 Bloody Marys, $20 mimosa buckets",
   "source": "https://brewhousenashville.com/brewhouse-west-nashville-tn/",
-  "verified": "2026-12-26",
+  "verified": "2026-12-29",
   "timeLabel": "All day"
  },
  {
@@ -4408,7 +4411,7 @@
   "deals": "Half off beers & wells at Chapstick sports bar",
   "type": "happy",
   "source": "https://thelipsticklounge.com/",
-  "verified": "2026-12-25"
+  "verified": "2026-12-29"
  },
  {
   "id": "hh4-the-lipstick-lounge-1",
@@ -4423,7 +4426,7 @@
   "deals": "Half off beers & wells at Chapstick sports bar",
   "type": "happy",
   "source": "https://thelipsticklounge.com/",
-  "verified": "2026-12-25"
+  "verified": "2026-12-29"
  },
  {
   "id": "wk-commons-club-0",
@@ -4962,7 +4965,7 @@
   "time": "21:00",
   "deals": "",
   "source": "https://www.sidecarbarnash.com/lineup",
-  "verified": "2026-12-25",
+  "verified": "2026-12-29",
   "timeLabel": "9 PM–close"
  },
  {
@@ -5012,7 +5015,7 @@
   "deals": "Friday power hour (deals not listed on the bar page)",
   "source": "https://www.odiesbar.com/happy-hour",
   "weekly": true,
-  "verified": "2026-12-26"
+  "verified": "2026-12-29"
  },
  {
   "id": "wk-slider-house-0",
@@ -5045,7 +5048,7 @@
   "deals": "No cover, 21+",
   "source": "https://theoriginaltinroof.com/featured-event/cup-night-2-4-1-thursdays/",
   "weekly": true,
-  "verified": "2026-12-25"
+  "verified": "2026-12-29"
  },
  {
   "id": "hh4-rudy-s-jazz-room-0",
@@ -5349,7 +5352,7 @@
   "timeLabel": "All day",
   "deals": "$5 mini nachos, $5 classic margaritas, $18 classic margarita pitchers, $5 Buena Cerveza drafts, $4 tequila shots",
   "source": "https://www.sonnysnashville.com/",
-  "verified": "2026-12-25"
+  "verified": "2026-12-29"
  },
  {
   "id": "wk-game-terminal-1",
@@ -7557,5 +7560,63 @@
   "weekly": false,
   "date": "2027-01-02",
   "time": "09:00"
+ },
+ {
+  "id": "wk-live-oak-0",
+  "barId": "live-oak",
+  "weekly": true,
+  "type": "special",
+  "title": "Wing Night",
+  "days": [
+   3
+  ],
+  "time": "18:00",
+  "deals": "$1.25 wings, 6 PM–close",
+  "source": "https://liveoaknashville.com/drinkMenu.pdf",
+  "verified": "2026-12-29"
+ },
+ {
+  "id": "wk-live-oak-1",
+  "barId": "live-oak",
+  "weekly": true,
+  "type": "special",
+  "title": "Snack Wrap Thursday",
+  "days": [
+   4
+  ],
+  "time": "18:00",
+  "deals": "$1 off snack wraps, 6 PM–close",
+  "source": "https://liveoaknashville.com/drinkMenu.pdf",
+  "verified": "2026-12-29"
+ },
+ {
+  "id": "wk-live-oak-2",
+  "barId": "live-oak",
+  "weekly": true,
+  "type": "special",
+  "title": "Endless mimosas (12–4 PM)",
+  "days": [
+   5,
+   6,
+   0
+  ],
+  "time": "12:00",
+  "deals": "Endless mimosa refills, 2-hour max, with wings, a basket or a craft burger",
+  "source": "https://liveoaknashville.com/drinkMenu.pdf",
+  "verified": "2026-12-29"
+ },
+ {
+  "id": "wk-sports-social-0",
+  "barId": "sports-social",
+  "weekly": true,
+  "type": "special",
+  "title": "Mahjong Tuesdays",
+  "days": [
+   2
+  ],
+  "time": "11:00",
+  "deals": "Bring your set; 11 AM–10 PM",
+  "source": "https://sportsandsocial.com/greenhills/events/",
+  "verified": "2026-12-29"
  }
 ]
