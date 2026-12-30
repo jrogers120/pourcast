@@ -1,20 +1,4 @@
 {
-  "2026-12-15": {
-    "good": "Nuggets at Trail Blazers",
-    "goodWhy": "Line: Nuggets -1.5. Mile High front stalls over Rip City.",
-    "goodTime": "22:00",
-    "bad": "Delaware St at UConn",
-    "badWhy": "Line: UConn -42.5. Husky blizzard buries Hartford early.",
-    "badTime": "18:00",
-    "badTv": "truTV",
-    "drink": {
-      "name": "Long Time Listener",
-      "barId": "the-treehouse",
-      "desc": "Vodka, green tea Choya, pomegranate, lemon and soda",
-      "source": "https://www.treehousenashville.com/drink",
-      "verified": "2026-12-15"
-    }
-  },
   "2026-12-16": {
     "good": "Jazz at Bulls",
     "goodWhy": "Line: Bulls -1.5. Utah front stalls over the Windy City.",
@@ -194,6 +178,21 @@
       "desc": "Spiced rum, lemon, clove honey syrup and ginger beer",
       "source": "https://lounanashville.com/drinks/",
       "verified": "2026-12-29"
+    }
+  },
+  "2026-12-30": {
+    "good": "Miami vs. Utah (Fiesta Bowl)",
+    "goodWhy": "Line: Miami -1.5. Desert storm stalls over Glendale.",
+    "goodTime": "18:30",
+    "goodTv": "TNT",
+    "bad": "Louisville vs. Auburn (Gator Bowl)",
+    "badWhy": "Line: Auburn -13.5. War Eagle winds gust over Jacksonville.",
+    "drink": {
+      "name": "Strawberry Paloma",
+      "barId": "pearl-diver",
+      "desc": "Blanco tequila, strawberry, grapefruit soda, lime and salt",
+      "source": "https://pearldivernashville.com/nashville-east-nashville-pearl-diver-drink-menu",
+      "verified": "2026-12-30"
     }
   }
 }
