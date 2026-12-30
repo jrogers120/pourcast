@@ -851,3 +851,21 @@ Bars (22 checked):
 - Lipstick Lounge Figure It Out + Drag Bingo: wrong source link (karaoke page) → https://thelipsticklounge.com/ (days confirmed; times not on bar site)
 - Confirmed on bar's own source: Tin Roof (8), Brewhouse West (3 HH), Odie's (2), Sidecar (2), Sonny's (2), Lipstick Chappy Hour (2), Treehouse (1), Crazy Gnome trivia, Lowbar trivia (Nerdy Talk), Live Oak Grindhouse + HH
 - Still unconfirmed: Live Oak (3 music nights + weekend champagne), Golden Sound HH, Never Never HH, Embers (2, site HTTP-only), Aladdin's (2, HTTP-only), Crazy Gnome HH, Sidecar (4), Sonny's (6), Sports & Social HH, Lipstick (4 event times), Tin Roof Buscall round, Santa's Pub (2 start times), Wild Beaver (4 times), Lowbar (HH site blocked, karaoke), Ms. Kelli's (3), Double Dogs (2), Drifters trivia (+3 HH site blocked), ENBW trivia, Losers Live, Odie's Heavy Hitters round, Brewhouse West karaoke
+
+## 2026-12-30 (Morning check)
+
+Note: pourcastapp.com couldn't be fetched (permission prompt unanswered); links taken straight from our data were blocked until a search returned them. Deploy and social runs are green; 95 games listed Dec 30–Jan 4; Weekly games commit is 2 days old. Rotation: guide-sourced group was checked yesterday, so today took Commodore Grille plus the 21 oldest lastChecked (Dec 18–21).
+
+Pop-ups:
+- Elf'd Up: source → https://virginhotels.com/nashville/eat-drink/the-pool-club (page gives no end date)
+- Re-confirmed (verified → today): Whiskey Wonderland, Santa Baby, Alpine Village, Life at the Lodge (final day today), Grand & Gilded (final day today), Jackalope (final day today), Elevate Lodge, Disco at the Summit, Alpine House (to Dec 31), Bavarian Winter Wonderland
+- Not confirmed: Geist, Christmas in Heaven, Santa's Backroom (listing says Wed–Sun, we say daily), Snow Globe Bungalow end date, Santa's Boondock, Clark's Cheer Works, Curling Over Broadway, Carols & Barrels, Saint Nicky's, Jingle Barrel
+
+Games next 48h: no changes (2 bowls + 2 PL matches today, 3 bowls + Ravens at Bengals tomorrow; no Preds games).
+
+Bars (22 checked):
+- Rudy's Jazz Room happy hour: Sun, Mon, Wed, Thu → Sun–Thu 5–7 PM (https://www.rudysjazzroom.com/)
+- Bourbon Street Blues & Boogie: Meg Williams 6:30–9:30 PM → 4–7:30 PM daily (https://www.bourbonstreetbluesandboogiebar.com/artist/view/meg-williams); added Ger "Bassman" Hoffman 12–3:30 PM (Wed–Sun; bar opens 4 PM Mon–Tue) and Stacy Mitchhart Band Wed 8 PM–midnight (https://www.bourbonstreetbluesandboogiebar.com/)
+- Tennessee Brew Works: Tennessee Dead Wednesday 2-for-1 6–8 PM → 2-for-1 all day, band 6–8 PM (https://www.tnbrew.com/live-music); added Sundays Between with Easy Green, Sun 1–3 PM (https://www.tnbrew.com/live-music)
+- Confirmed on bar's own source: Commodore HH, Station Inn jam, Tootsie's, Bastion, Bourbon Street (3), Cherries, Crow's Nest (4), Marsh House, Rudy's (2), Tin Roof Broadway (3), TN Brew Works (4), Listening Room (3), BoomBozz trivia, Brotherly Love trivia (Nerdy Talk)
+- Still unconfirmed: Commodore (4 music; songwriter nights guide-sourced only), Streetcar Nations (HH; trivia day only), Robert's, Rosie's (2), Acme (3, site unreadable), Folk (page error), Lockeland Table, Standard Proof, The Goat (2), Bourbon Street Corey Mac Show (artist page shows no events), TN Brew Works HH (PDF blocked) + Writer's Round time
