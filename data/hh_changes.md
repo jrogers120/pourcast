@@ -869,3 +869,27 @@ Bars (22 checked):
 - Tennessee Brew Works: Tennessee Dead Wednesday 2-for-1 6–8 PM → 2-for-1 all day, band 6–8 PM (https://www.tnbrew.com/live-music); added Sundays Between with Easy Green, Sun 1–3 PM (https://www.tnbrew.com/live-music)
 - Confirmed on bar's own source: Commodore HH, Station Inn jam, Tootsie's, Bastion, Bourbon Street (3), Cherries, Crow's Nest (4), Marsh House, Rudy's (2), Tin Roof Broadway (3), TN Brew Works (4), Listening Room (3), BoomBozz trivia, Brotherly Love trivia (Nerdy Talk)
 - Still unconfirmed: Commodore (4 music; songwriter nights guide-sourced only), Streetcar Nations (HH; trivia day only), Robert's, Rosie's (2), Acme (3, site unreadable), Folk (page error), Lockeland Table, Standard Proof, The Goat (2), Bourbon Street Corey Mac Show (artist page shows no events), TN Brew Works HH (PDF blocked) + Writer's Round time
+
+## 2026-12-31 (Morning check)
+
+Note: pourcastapp.com couldn't be fetched (host blocked from this session; web fetch permission unanswered). Deploy and social runs are green; games listed through Jan 4 (incl. CFP quarterfinals and Preds Jan 1/Jan 2); Weekly games commit is 3 days old. Rotation: the guide-sourced group was checked Dec 29, so today took the 22 oldest lastChecked (Dec 21–24).
+
+Pop-ups:
+- Whiskey Wonderland: removed "21+ to drink" (not on host listing)
+- Geist: "Reservations on OpenTable, bar seats walk-in" → "Reservations on Resy" (https://www.geistnashville.com/); pop-up itself still not confirmed
+- Alpine Village: source → https://www.noelle-nashville.com/events/alpine-lodge-rare-bird
+- Elevate Lodge: source → https://www.opalcollection.com/nashville/eat-and-drink/
+- Re-confirmed (verified → today): Whiskey Wonderland (to Jan 10), Santa Baby (to Jan 2), Santa's Backroom (open daily per host), Elf'd Up, Alpine Village, Disco at the Summit, Alpine House (final day today), Bavarian Winter Wonderland, Jingle Barrel
+- Not confirmed: Geist, Christmas in Heaven, Snow Globe Bungalow end date, Santa's Boondock, Clark's Cheer Works, Curling Over Broadway, Carols & Barrels, Saint Nicky's; Elf'd Up Jan 3 end not on host page
+
+Games next 48h: no changes (3 bowls + Ravens at Bengals today; 3 CFP quarterfinals, Panthers at Predators 1 PM, Everton at Leeds 2 PM tomorrow).
+
+Bars (22 checked):
+- lou/na happy hour: Mon–Thu 4–6 PM → Sunset Social Hour daily 5–7 PM, $12 select cocktail + bites (https://lounanashville.com/events/); added Live DJ Fri–Sat 7:30 PM (https://lounanashville.com/reservations/)
+- Jasper's Monday BOGO pizza: 4 PM–close → all day (https://jaspers.restaurant/specials/); HH source → Oct 2026 menu PDF
+- Brothers Bar Wing Wednesday: added $3 well/Busch Light refills, $5 mug club (https://www.brothersbar.com/nashville)
+- Green Light: added Comedy Open Mic Sun 8 PM (https://thegreenlightbar.com/homepage-2026/)
+- Love's Alibi: added Sunday Pasta from 5 PM (https://www.lovesalibinashville.com/menu)
+- Pharmacy trivia source → https://thepharmacyburger.com/page/events; Happy Does trivia source → bar's specials page
+- Confirmed on bar's/host's own source: Brothers (8), Duke's (3), Green Light (2), Happy Does (7), Teddy's (4), Jasper's (3), Love's Alibi HH, Barrel Proof (4), Broadcast (3), Five Points HH, Pharmacy/Xul/Marble Fox (2)/New Heights/Harding House trivia (Nerdy Talk)
+- Still unconfirmed: Edley's trivia time, L.A. Jackson (3; site unreachable, Hyatt confirms HH times only), Rosemary & Beauty Queen (2; times ok, deals unverified), Black Rabbit HH, Strega (4; site unreachable), Martha My Dear HH, Barrel Proof daily HH deals (menu page down), Jasper's Wed burger start time
