@@ -1,20 +1,4 @@
 {
-  "2026-12-16": {
-    "good": "Jazz at Bulls",
-    "goodWhy": "Line: Bulls -1.5. Utah front stalls over the Windy City.",
-    "goodTime": "19:00",
-    "goodTv": "CHSN",
-    "bad": "Alcorn St at Miami",
-    "badWhy": "Line: Miami -46.5. Hurricane warning for the Braves.",
-    "badTime": "18:00",
-    "drink": {
-      "name": "Cherry Pimm's Cup",
-      "barId": "loves-alibi",
-      "desc": "Pimm's, cherry, sloe gin, lemon and Cheerwine",
-      "source": "https://www.lovesalibinashville.com/menu",
-      "verified": "2026-12-16"
-    }
-  },
   "2026-12-17": {
     "good": "49ers at Chargers",
     "goodWhy": "Line: 49ers -10.5. Bay Area fog rolls south over SoFi.",
@@ -194,5 +178,11 @@
       "source": "https://pearldivernashville.com/nashville-east-nashville-pearl-diver-drink-menu",
       "verified": "2026-12-30"
     }
+  },
+  "2026-12-31": {
+    "good": "Baylor vs. Missouri (Texas Bowl)",
+    "goodWhy": "Line: Missouri -2.5. Bear, Tiger fronts tangle in Houston.",
+    "bad": "Ravens at Bengals",
+    "badWhy": "Line: Bengals -10.5. Orange gusts sweep through Paycor."
   }
 }
