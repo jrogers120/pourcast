@@ -1,28 +1,4 @@
 {
-  "2026-12-17": {
-    "good": "49ers at Chargers",
-    "goodWhy": "Line: 49ers -10.5. Bay Area fog rolls south over SoFi.",
-    "goodTime": "19:15",
-    "goodTv": "Prime Video",
-    "drink": {
-      "name": "Thyme To Fly",
-      "barId": "cherries",
-      "desc": "Vodka, lemon, lime, lavender, rosemary, thyme and bubbles",
-      "source": "https://cherriesnashville.com/menu",
-      "verified": "2026-12-17"
-    },
-    "special": {
-      "caption": [
-        "🍸 Skip the couch tonight: Nashville bars are pouring deals all over town, and we picked the best ones to hit.",
-        "👯 Tag the friend you're dragging out tonight.",
-        "",
-        "📺 On the bar TVs: 49ers at Chargers, 7:15 PM on Prime Video (Line: 49ers -10.5)"
-      ],
-      "hashtags": "#NashvilleCocktails #ThingsToDoInNashville #EastNashville #NashvilleDrinks",
-      "banner": "WHERE NASHVILLE IS POURING  ·  THU, DEC 17",
-      "tag": "ON THE BAR TVs TONIGHT"
-    }
-  },
   "2026-12-18": {
     "good": "Indiana at BYU (CFP First Round)",
     "goodWhy": "Line: BYU -1.5. Hoosier front meets a Provo cold snap.",
@@ -184,5 +160,17 @@
     "goodWhy": "Line: Missouri -2.5. Bear, Tiger fronts tangle in Houston.",
     "bad": "Ravens at Bengals",
     "badWhy": "Line: Bengals -10.5. Orange gusts sweep through Paycor."
+  },
+  "2027-01-01": {
+    "good": "Texas vs. Wake Forest (Rose Bowl, CFP Quarterfinal)",
+    "goodWhy": "Line: Texas -3.5. Rosy fronts collide in Pasadena.",
+    "bad": "BYU vs. Georgia (Peach Bowl, CFP Quarterfinal)",
+    "badWhy": "Line: Georgia -17.5. Dawg-day downpour soaks Atlanta.",
+    "drink": {
+      "name": "Blood Money",
+      "barId": "nobles-central",
+      "desc": "Jack Daniel's, blood orange liqueur, orange bitters and simple syrup",
+      "source": "https://central.noblesbeerhall.com/nashville-metro-center-noble-s-central-drink-menu"
+    }
   }
 }
