@@ -179,7 +179,7 @@
   "time": "15:00",
   "deals": "Happy hour specials (bar lists no prices)",
   "source": "https://foggstreet.squarespace.com/",
-  "verified": "2026-12-24"
+  "verified": "2027-01-01"
  },
  {
   "id": "hh-nobles-0",
@@ -196,7 +196,7 @@
   "time": "11:00",
   "deals": "2-for-1 drafts, wells & wines",
   "source": "https://east.noblesbeerhall.com/nashville-east-nashville-noble-s-east-happy-hour",
-  "verified": "2026-11-23"
+  "verified": "2027-01-01"
  },
  {
   "id": "hh-sports-social-0",
@@ -655,7 +655,7 @@
   "deals": "$5 pints from a featured brewery",
   "type": "happy",
   "source": "https://www.hopscrafts.com/specials",
-  "verified": "2026-12-11"
+  "verified": "2027-01-01"
  },
  {
   "id": "hh2-hops-and-crafts-1",
@@ -669,7 +669,7 @@
   "deals": "$6 well shots",
   "type": "happy",
   "source": "https://www.hopscrafts.com/specials",
-  "verified": "2026-12-11"
+  "verified": "2027-01-01"
  },
  {
   "id": "hh2-hops-and-crafts-2",
@@ -683,7 +683,7 @@
   "deals": "$5 select pints until the keg kicks",
   "type": "happy",
   "source": "https://www.hopscrafts.com/specials",
-  "verified": "2026-12-11"
+  "verified": "2027-01-01"
  },
  {
   "id": "hh2-hops-and-crafts-3",
@@ -697,7 +697,7 @@
   "deals": "$9 specialty cocktails, half-off pub grub",
   "type": "happy",
   "source": "https://www.hopscrafts.com/specials",
-  "verified": "2026-12-11"
+  "verified": "2027-01-01"
  },
  {
   "id": "hh2-hops-and-crafts-4",
@@ -712,7 +712,7 @@
   "deals": "$5 wine, $5 cider",
   "type": "happy",
   "source": "https://www.hopscrafts.com/specials",
-  "verified": "2026-12-11"
+  "verified": "2027-01-01"
  },
  {
   "id": "hh2-ottos-bar-0",
@@ -2359,7 +2359,7 @@
   "time": "19:00",
   "source": "https://www.nerdytalktrivia.com/locations/",
   "id": "w2-game-terminal-0",
-  "verified": "2026-12-11"
+  "verified": "2027-01-01"
  },
  {
   "barId": "ml-rose-melrose",
@@ -2686,7 +2686,7 @@
   "time": "19:00",
   "source": "https://www.nerdytalktrivia.com/locations/",
   "id": "w2-monday-night-brewing-germantown-0",
-  "verified": "2026-12-12"
+  "verified": "2027-01-01"
  },
  {
   "barId": "xul-beer",
@@ -2765,7 +2765,7 @@
   "time": "19:00",
   "source": "https://www.nerdytalktrivia.com/locations/",
   "id": "w2-southern-grist-brewing-0",
-  "verified": "2026-12-12"
+  "verified": "2027-01-01"
  },
  {
   "barId": "harding-house-brewing",
@@ -3105,8 +3105,8 @@
    2
   ],
   "time": "19:00",
-  "source": "https://www.thebasementnashville.com/basement",
-  "verified": "2026-12-12"
+  "source": "https://www.thebasementnashville.com/tm-attraction/new-faces-night-feat/",
+  "verified": "2027-01-01"
  },
  {
   "id": "w3-the-local-0",
@@ -3119,7 +3119,7 @@
   ],
   "time": "19:00",
   "source": "https://localnash.com/calendar/",
-  "verified": "2026-12-12"
+  "verified": "2027-01-01"
  },
  {
   "id": "w3-the-local-1",
@@ -3132,7 +3132,7 @@
   ],
   "time": "18:00",
   "source": "https://localnash.com/calendar/",
-  "verified": "2026-12-12"
+  "verified": "2027-01-01"
  },
  {
   "id": "w3-teddys-0",
@@ -4148,7 +4148,7 @@
   "timeLabel": "All day",
   "deals": "$10 classic margaritas; buy any to-go beer, get a pint free",
   "source": "https://mondaynightbrewing.com/location/preservation-co/",
-  "verified": "2026-12-12"
+  "verified": "2027-01-01"
  },
  {
   "id": "hh4-monday-night-brewing-germantown-1",
@@ -4163,7 +4163,7 @@
   "timeLabel": "All day",
   "deals": "2 beers for the price of 1; buy any to-go beer, get a pint free",
   "source": "https://mondaynightbrewing.com/location/preservation-co/",
-  "verified": "2026-12-12"
+  "verified": "2027-01-01"
  },
  {
   "id": "hh4-monday-night-brewing-germantown-2",
@@ -4178,7 +4178,7 @@
   "timeLabel": "All day",
   "deals": "$5 Yacht Waters, $12 Yacht & a Shot; buy any to-go beer, get a pint free",
   "source": "https://mondaynightbrewing.com/location/preservation-co/",
-  "verified": "2026-12-12"
+  "verified": "2027-01-01"
  },
  {
   "id": "hh4-monday-night-brewing-germantown-3",
@@ -4193,7 +4193,7 @@
   "timeLabel": "All day",
   "deals": "$5 Gasoline Dreams; buy any to-go beer, get a pint free",
   "source": "https://mondaynightbrewing.com/location/preservation-co/",
-  "verified": "2026-12-12"
+  "verified": "2027-01-01"
  },
  {
   "id": "hh4-monday-night-brewing-germantown-4",
@@ -4208,7 +4208,7 @@
   "timeLabel": "All day",
   "deals": "$4 404 Lagers",
   "source": "https://mondaynightbrewing.com/location/preservation-co/",
-  "verified": "2026-12-12"
+  "verified": "2027-01-01"
  },
  {
   "id": "hh4-monday-night-brewing-germantown-5",
@@ -4223,7 +4223,7 @@
   "timeLabel": "All day",
   "deals": "$5 Jell-O shots",
   "source": "https://mondaynightbrewing.com/location/preservation-co/",
-  "verified": "2026-12-12"
+  "verified": "2027-01-01"
  },
  {
   "id": "hh4-monday-night-brewing-germantown-6",
@@ -4238,7 +4238,7 @@
   "timeLabel": "All day",
   "deals": "$5 Dr. Robots, $8 Bloody Marys",
   "source": "https://mondaynightbrewing.com/location/preservation-co/",
-  "verified": "2026-12-12"
+  "verified": "2027-01-01"
  },
  {
   "id": "hh4-listening-room-cafe-0",
@@ -4287,7 +4287,7 @@
   "time": "11:00",
   "deals": "2-for-1 wells, wine & drafts",
   "source": "https://east.noblesbeerhall.com/nashville-east-nashville-noble-s-east-happy-hour",
-  "verified": "2026-11-23",
+  "verified": "2027-01-01",
   "timeLabel": "All day"
  },
  {
@@ -4302,7 +4302,7 @@
   "time": "18:00",
   "deals": "2-for-1 wells",
   "source": "https://east.noblesbeerhall.com/nashville-east-nashville-noble-s-east-happy-hour",
-  "verified": "2026-11-23"
+  "verified": "2027-01-01"
  },
  {
   "id": "hh4-nobles-2",
@@ -4316,7 +4316,7 @@
   "time": "18:00",
   "deals": "$5 Fernet shots, $3 Miller Lite drafts",
   "source": "https://east.noblesbeerhall.com/nashville-east-nashville-noble-s-east-happy-hour",
-  "verified": "2026-11-23"
+  "verified": "2027-01-01"
  },
  {
   "id": "hh4-nobles-3",
@@ -4330,7 +4330,7 @@
   "time": "11:00",
   "deals": "$19 Coors Light buckets, $22 domestic buckets, $7.50 Modelo steins",
   "source": "https://east.noblesbeerhall.com/nashville-east-nashville-noble-s-east-happy-hour",
-  "verified": "2026-11-23",
+  "verified": "2027-01-01",
   "timeLabel": "All day"
  },
  {
@@ -4345,7 +4345,7 @@
   "time": "11:00",
   "deals": "$22 domestic buckets",
   "source": "https://east.noblesbeerhall.com/nashville-east-nashville-noble-s-east-happy-hour",
-  "verified": "2026-11-23"
+  "verified": "2027-01-01"
  },
  {
   "id": "hh4-tailgate-demonbreun-0",
@@ -4667,7 +4667,7 @@
   "time": "18:00",
   "deals": "Live music",
   "source": "https://localnash.com/calendar/",
-  "verified": "2026-12-12"
+  "verified": "2027-01-01"
  },
  {
   "id": "wk-the-local-1",
@@ -4681,7 +4681,7 @@
   "time": "17:00",
   "deals": "Live music",
   "source": "https://localnash.com/calendar/",
-  "verified": "2026-12-12"
+  "verified": "2027-01-01"
  },
  {
   "id": "wk-the-local-2",
@@ -4695,7 +4695,7 @@
   "time": "22:00",
   "deals": "Live music",
   "source": "https://localnash.com/calendar/",
-  "verified": "2026-12-12"
+  "verified": "2027-01-01"
  },
  {
   "id": "wk-the-local-3",
@@ -4711,7 +4711,7 @@
   "time": "22:30",
   "deals": "Live music",
   "source": "https://localnash.com/calendar/",
-  "verified": "2026-12-12"
+  "verified": "2027-01-01"
  },
  {
   "id": "wk-the-local-4",
@@ -4726,7 +4726,7 @@
   "time": "22:30",
   "deals": "Live music",
   "source": "https://localnash.com/calendar/",
-  "verified": "2026-12-12"
+  "verified": "2027-01-01"
  },
  {
   "id": "wk-the-local-5",
@@ -4740,7 +4740,7 @@
   "time": "16:00",
   "deals": "Live music",
   "source": "https://localnash.com/calendar/",
-  "verified": "2026-12-12"
+  "verified": "2027-01-01"
  },
  {
   "id": "wk-the-local-6",
@@ -4754,7 +4754,7 @@
   "time": "13:00",
   "deals": "Live music",
   "source": "https://localnash.com/calendar/",
-  "verified": "2026-12-12"
+  "verified": "2027-01-01"
  },
  {
   "id": "wk-the-local-7",
@@ -4768,7 +4768,7 @@
   "time": "14:00",
   "deals": "Live music",
   "source": "https://localnash.com/calendar/",
-  "verified": "2026-12-12"
+  "verified": "2027-01-01"
  },
  {
   "id": "wk-the-local-8",
@@ -5331,7 +5331,7 @@
   "time": "17:00",
   "deals": "Live music",
   "source": "https://localnash.com/calendar/",
-  "verified": "2026-12-12"
+  "verified": "2027-01-01"
  },
  {
   "id": "s-2026-12-08-odies-old-dominion",
@@ -5370,7 +5370,7 @@
   ],
   "time": "19:00",
   "source": "https://www.nerdytalktrivia.com/locations/",
-  "verified": "2026-12-11"
+  "verified": "2027-01-01"
  },
  {
   "id": "wk-game-terminal-2",
@@ -5383,7 +5383,7 @@
   ],
   "time": "19:00",
   "source": "https://www.nerdytalktrivia.com/locations/",
-  "verified": "2026-12-11"
+  "verified": "2027-01-01"
  },
  {
   "id": "wk-monday-night-brewing-germantown-0",
@@ -5396,7 +5396,7 @@
   ],
   "time": "19:00",
   "source": "https://www.nerdytalktrivia.com/locations/",
-  "verified": "2026-12-12"
+  "verified": "2027-01-01"
  },
  {
   "id": "wk-scoreboard-1",
@@ -5975,7 +5975,7 @@
   "timeLabel": "All day",
   "deals": "Happy hour all day",
   "source": "https://www.thelostpaddy.com/entertainment",
-  "verified": "2026-12-24"
+  "verified": "2027-01-01"
  },
  {
   "id": "wk-lost-paddy-1",
@@ -5988,7 +5988,7 @@
   ],
   "time": "19:00",
   "source": "https://www.thelostpaddy.com/entertainment",
-  "verified": "2026-12-24"
+  "verified": "2027-01-01"
  },
  {
   "id": "wk-lost-paddy-2",
@@ -6001,7 +6001,7 @@
   ],
   "time": "20:00",
   "source": "https://www.thelostpaddy.com/entertainment",
-  "verified": "2026-12-24"
+  "verified": "2027-01-01"
  },
  {
   "id": "wk-tnts-billiards-bar-grill-0",
@@ -6454,7 +6454,7 @@
   "weekly": false,
   "date": "2027-01-01",
   "time": "11:00",
-  "tv": "TNT/TBS/truTV"
+  "tv": "TNT/truTV"
  },
  {
   "id": "g-2027-01-01-lost-paddy-0",
@@ -6465,7 +6465,7 @@
   "weekly": false,
   "date": "2027-01-01",
   "time": "11:00",
-  "tv": "TNT/TBS/truTV"
+  "tv": "TNT/truTV"
  },
  {
   "id": "g-2027-01-01-tin-roof-0",
@@ -7564,7 +7564,8 @@
   "team": "Arsenal",
   "weekly": false,
   "date": "2027-01-02",
-  "time": "09:00"
+  "time": "09:00",
+  "tv": "Peacock/NBCSN"
  },
  {
   "id": "wk-live-oak-0",
@@ -7712,5 +7713,131 @@
   "deals": "New pasta special each week, until it sells out",
   "source": "https://www.lovesalibinashville.com/menu",
   "verified": "2026-12-31"
+ },
+ {
+  "id": "wk-lost-paddy-3",
+  "barId": "lost-paddy",
+  "type": "music",
+  "title": "Live music: Mickey & Aaron (4–7 PM)",
+  "weekly": true,
+  "days": [
+   1
+  ],
+  "time": "16:00",
+  "deals": "Live music",
+  "source": "https://www.thelostpaddy.com/entertainment",
+  "verified": "2027-01-01"
+ },
+ {
+  "id": "wk-lost-paddy-4",
+  "barId": "lost-paddy",
+  "type": "music",
+  "title": "Live music: Riah & Matt (7–10 PM)",
+  "weekly": true,
+  "days": [
+   1
+  ],
+  "time": "19:00",
+  "deals": "Live music",
+  "source": "https://www.thelostpaddy.com/entertainment",
+  "verified": "2027-01-01"
+ },
+ {
+  "id": "wk-lost-paddy-5",
+  "barId": "lost-paddy",
+  "type": "music",
+  "title": "Live music: Bella Dorian (9–11 PM)",
+  "weekly": true,
+  "days": [
+   2
+  ],
+  "time": "21:00",
+  "deals": "Live music",
+  "source": "https://www.thelostpaddy.com/entertainment",
+  "verified": "2027-01-01"
+ },
+ {
+  "id": "wk-lost-paddy-6",
+  "barId": "lost-paddy",
+  "type": "music",
+  "title": "Live music: Tom Buller (8–11 PM)",
+  "weekly": true,
+  "days": [
+   3
+  ],
+  "time": "20:00",
+  "deals": "Live music",
+  "source": "https://www.thelostpaddy.com/entertainment",
+  "verified": "2027-01-01"
+ },
+ {
+  "id": "wk-lost-paddy-7",
+  "barId": "lost-paddy",
+  "type": "music",
+  "title": "Live music: Kevin Corey & Tito (7–10 PM)",
+  "weekly": true,
+  "days": [
+   0
+  ],
+  "time": "19:00",
+  "deals": "Live music",
+  "source": "https://www.thelostpaddy.com/entertainment",
+  "verified": "2027-01-01"
+ },
+ {
+  "id": "wk-legends-corner-0",
+  "barId": "legends-corner",
+  "type": "music",
+  "title": "Live country music all day (10 AM–close)",
+  "weekly": true,
+  "days": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "time": "10:00",
+  "timeLabel": "All day",
+  "deals": "Live music all day",
+  "source": "https://legendscorner.com/about/",
+  "verified": "2027-01-01"
+ },
+ {
+  "id": "wk-luke-s-32-bridge-0",
+  "barId": "luke-s-32-bridge",
+  "type": "music",
+  "title": "Live music daily on 2 stages",
+  "weekly": true,
+  "days": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "time": "11:00",
+  "timeLabel": "All day",
+  "deals": "Live music all day",
+  "source": "https://lukes32bridge.com/live-music/",
+  "verified": "2027-01-01"
+ },
+ {
+  "id": "wk-luke-s-32-bridge-1",
+  "barId": "luke-s-32-bridge",
+  "type": "music",
+  "title": "Live music daily on 2 stages",
+  "weekly": true,
+  "days": [
+   0,
+   5,
+   6
+  ],
+  "time": "10:00",
+  "timeLabel": "All day",
+  "deals": "Live music all day",
+  "source": "https://lukes32bridge.com/live-music/",
+  "verified": "2027-01-01"
  }
 ]

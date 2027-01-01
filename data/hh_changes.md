@@ -893,3 +893,26 @@ Bars (22 checked):
 - Pharmacy trivia source → https://thepharmacyburger.com/page/events; Happy Does trivia source → bar's specials page
 - Confirmed on bar's/host's own source: Brothers (8), Duke's (3), Green Light (2), Happy Does (7), Teddy's (4), Jasper's (3), Love's Alibi HH, Barrel Proof (4), Broadcast (3), Five Points HH, Pharmacy/Xul/Marble Fox (2)/New Heights/Harding House trivia (Nerdy Talk)
 - Still unconfirmed: Edley's trivia time, L.A. Jackson (3; site unreachable, Hyatt confirms HH times only), Rosemary & Beauty Queen (2; times ok, deals unverified), Black Rabbit HH, Strega (4; site unreachable), Martha My Dear HH, Barrel Proof daily HH deals (menu page down), Jasper's Wed burger start time
+
+## 2027-01-01 (Morning check)
+
+Note: pourcastapp.com couldn't be fetched (domain blocked from this session). Deploy and social runs are green; games listed through Jan 4 (3 CFP quarterfinals, Preds Jan 1/Jan 2, NFL week 17); Weekly games commit is 4 days old. Rotation: the guide-sourced group was checked Dec 29, so today took the 22 oldest lastChecked (Dec 24–26).
+
+Pop-ups:
+- Alpine Village: notes "Mon–Thu 2–10 PM, weekends from noon; NYE…" → "Open daily from 2 PM; no reservations required"; source → https://www.noelle-nashville.com/nashville-guide/holidays-in-nashville
+- Re-confirmed (verified → today): Whiskey Wonderland (to Jan 10), Santa Baby (to Jan 2), Elf'd Up, Elevate Lodge, Disco at the Summit (to Feb 15), Bavarian Winter Wonderland (to Feb 28), Jingle Barrel
+- Not confirmed: Geist, Christmas in Heaven (ends today), Santa's Boondock, Clark's Cheer Works, Curling Over Broadway, Carols & Barrels (host page doesn't mention it), Saint Nicky's; Santa's Backroom (listing says Wed–Sun, host said daily); Elf'd Up Jan 3 end and After Dark details not on host page
+
+Games next 48h:
+- Iowa vs. Notre Dame (Cotton Bowl) TV: TNT/TBS/truTV → TNT/truTV (https://collegefootballplayoff.com/news/2026/6/1/26-27-broadcast-sked.aspx)
+- Arsenal vs. Ipswich Town TV: (none) → Peacock/NBCSN (sportsmediawatch.com, thesportscast.net)
+- All times confirmed.
+
+Bars (22 checked):
+- The Basement New Faces Night: source → https://www.thebasementnashville.com/tm-attraction/new-faces-night-feat/
+- The Lost Paddy: added 5 weekly music sets (Mon Mickey & Aaron 4 PM, Mon Riah & Matt 7 PM, Tue Bella Dorian 9 PM, Wed Tom Buller 8 PM, Sun Kevin Corey & Tito 7 PM) (https://www.thelostpaddy.com/entertainment)
+- Legends Corner: added live country music all day, daily (https://legendscorner.com/about/)
+- Luke's 32 Bridge: added live music daily on 2 stages (from 11 AM Mon–Thu, 10 AM Fri–Sun) (https://lukes32bridge.com/live-music/)
+- Confirmed on bar's/host's own source: The Local (11), Fogg Street HH, Hops & Crafts (5), Xul trivia, Lost Paddy (3), Noble's (6), Game Terminal trivia + 2 bingo, Monday Night Brewing (9)
+- Still unconfirmed: The Local Sam Banks & Dan Alley (only 2 of 4 Sundays), Pinewood HH deals (site says both daily and Mon–Thu), Game Terminal HH deals + Thursday karaoke (2024 post only), Lakeside HH (Nashville Scene only), Corner Pub Green Hills (2; cornerpubtn.com no longer lists Green Hills)
+- No weekly events found on own sites: Fleet Street, Bobby's Garage, Honky Tonk Central, John Daly's, Kid Rock's, Mickey's, Noble's Central, Old Glory
