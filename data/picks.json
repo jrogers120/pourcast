@@ -1,16 +1,4 @@
 {
-  "2026-12-18": {
-    "good": "Indiana at BYU (CFP First Round)",
-    "goodWhy": "Line: BYU -1.5. Hoosier front meets a Provo cold snap.",
-    "bad": "Cincinnati vs. Alabama (Gasparilla Bowl)",
-    "badWhy": "Line: Bama -16. Crimson Tide surge floods Tampa Bay.",
-    "drink": {
-      "name": "Spiced Pear Mule",
-      "barId": "happy-does",
-      "desc": "Pear-infused vodka, ginger beer and lime",
-      "source": "https://www.happydoesnash.com/drink-menu"
-    }
-  },
   "2026-12-19": {
     "good": "Bears at Bills",
     "goodWhy": "Line: Bills -2.5. Lake-effect squall over Orchard Park.",
@@ -171,6 +159,23 @@
       "barId": "nobles-central",
       "desc": "Jack Daniel's, blood orange liqueur, orange bitters and simple syrup",
       "source": "https://central.noblesbeerhall.com/nashville-metro-center-noble-s-central-drink-menu"
+    }
+  },
+  "2027-01-02": {
+    "good": "Oklahoma vs. Wisconsin (Citrus Bowl)",
+    "goodWhy": "Line: Oklahoma -2.5. Sooner-Badger fronts meet in Orlando.",
+    "goodTime": "11:00",
+    "goodTv": "ABC",
+    "bad": "Memphis vs. Louisiana Tech (First Responder Bowl)",
+    "badWhy": "Line: Memphis -11.5. Tiger gusts roar through Dallas.",
+    "badTime": "14:30",
+    "badTv": "ABC",
+    "drink": {
+      "name": "Tokyo Bloom",
+      "barId": "cherries",
+      "desc": "Prickly pear and orange blossom gin, lemon, cherry, ginger, tonic",
+      "source": "https://cherriesnashville.com/menu",
+      "verified": "2027-01-02"
     }
   }
 }
