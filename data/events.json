@@ -70,9 +70,9 @@
    2
   ],
   "time": "19:00",
-  "source": "https://frankiejsnashville.com/event/event-1-2/2026-12-29/",
+  "source": "https://frankiejsnashville.com/allevents/",
   "id": "w-frankie-j-s-5",
-  "verified": "2026-12-27",
+  "verified": "2027-01-02",
   "timeLabel": "7–9 PM"
  },
  {
@@ -2043,9 +2043,9 @@
    1
   ],
   "time": "21:00",
-  "source": "https://the5spotnashville.com/shows/27711/",
+  "source": "https://the5spotnashville.com/shows/28227/",
   "id": "w2-the-5-spot-0",
-  "verified": "2026-12-26",
+  "verified": "2027-01-02",
   "deals": "$5 cover"
  },
  {
@@ -2972,7 +2972,7 @@
   "time": "20:00",
   "source": "https://tntsbilliards.com/events",
   "id": "w2-tnts-billiards-bar-grill-0",
-  "verified": "2026-12-26"
+  "verified": "2027-01-02"
  },
  {
   "barId": "lowbar",
@@ -5434,9 +5434,8 @@
    0
   ],
   "time": "20:30",
-  "deals": "Free",
-  "source": "https://the5spotnashville.com/shows/27748/",
-  "verified": "2026-12-26"
+  "source": "https://the5spotnashville.com/shows/28151/",
+  "verified": "2027-01-02"
  },
  {
   "id": "wk-the-5-spot-1",
@@ -5449,8 +5448,8 @@
   ],
   "time": "18:00",
   "deals": "$5 cover",
-  "source": "https://the5spotnashville.com/shows/27701/",
-  "verified": "2026-12-26"
+  "source": "https://the5spotnashville.com/shows/28204/",
+  "verified": "2027-01-02"
  },
  {
   "id": "wk-the-5-spot-2",
@@ -5463,8 +5462,8 @@
   ],
   "time": "18:00",
   "deals": "Free show",
-  "source": "https://the5spotnashville.com/shows/27683/",
-  "verified": "2026-12-26"
+  "source": "https://the5spotnashville.com/shows/28169/",
+  "verified": "2027-01-02"
  },
  {
   "id": "wk-commons-club-1",
@@ -6015,7 +6014,7 @@
   "time": "18:00",
   "deals": "$10 entry plus game fees",
   "source": "https://tntsbilliards.com/events",
-  "verified": "2026-12-26"
+  "verified": "2027-01-02"
  },
  {
   "id": "wk-tnts-billiards-bar-grill-1",
@@ -6028,7 +6027,7 @@
   ],
   "time": "21:00",
   "source": "https://tntsbilliards.com/events",
-  "verified": "2026-12-26"
+  "verified": "2027-01-02"
  },
  {
   "id": "wk-commodore-grille-0",
@@ -6089,9 +6088,9 @@
   ],
   "time": "19:00",
   "timeLabel": "7–8 PM",
-  "source": "https://frankiejsnashville.com/allevents/month/",
+  "source": "https://frankiejsnashville.com/allevents/",
   "weekly": true,
-  "verified": "2026-12-27"
+  "verified": "2027-01-02"
  },
  {
   "id": "wk-bringles-0",
@@ -6102,11 +6101,11 @@
    5
   ],
   "time": "11:00",
-  "timeLabel": "All day",
-  "deals": "Prime rib on Fridays",
-  "source": "https://bringlessmokingoasis.com/contact.html",
+  "timeLabel": "Friday night, while it lasts",
+  "deals": "Prime rib, Fridays only",
+  "source": "https://bringlessmokingoasis.com/",
   "weekly": true,
-  "verified": "2026-12-27"
+  "verified": "2027-01-02"
  },
  {
   "id": "wk-canvas-0",
@@ -7839,5 +7838,101 @@
   "deals": "Live music all day",
   "source": "https://lukes32bridge.com/live-music/",
   "verified": "2027-01-01"
+ },
+ {
+  "id": "wk-tnts-billiards-bar-grill-2",
+  "barId": "tnts-billiards-bar-grill",
+  "type": "special",
+  "title": "Free Pool Monday",
+  "weekly": true,
+  "days": [
+   1
+  ],
+  "time": "11:00",
+  "timeLabel": "All day",
+  "deals": "Free pool with a drink and food purchase",
+  "source": "https://tntsbilliards.com/events",
+  "verified": "2027-01-02"
+ },
+ {
+  "id": "wk-frankie-j-s-1",
+  "barId": "frankie-j-s",
+  "type": "special",
+  "title": "Crescent 9 THC Seltzer Wednesday",
+  "weekly": true,
+  "days": [
+   3
+  ],
+  "time": "15:00",
+  "timeLabel": "All day",
+  "deals": "$2 off THC seltzers",
+  "source": "https://frankiejsnashville.com/allevents/",
+  "verified": "2027-01-02"
+ },
+ {
+  "id": "wk-the-nashville-palace-0",
+  "barId": "the-nashville-palace",
+  "type": "special",
+  "title": "Line dance lessons (21+)",
+  "weekly": true,
+  "days": [
+   2,
+   3
+  ],
+  "time": "19:00",
+  "timeLabel": "7–10 PM",
+  "deals": "Beginner 7 PM, intermediate 8 PM, open floor 9 PM",
+  "source": "https://www.thefamousnashvillepalace.com/event-details/standard-western-line-dance-lessons-2026-12-24-19-00",
+  "verified": "2027-01-02"
+ },
+ {
+  "id": "wk-the-nashville-palace-1",
+  "barId": "the-nashville-palace",
+  "type": "special",
+  "title": "Ladies Night line dancing (18+)",
+  "weekly": true,
+  "days": [
+   4
+  ],
+  "time": "19:30",
+  "deals": "Lesson 7:30 PM, open floor 8:30 PM",
+  "source": "https://www.thefamousnashvillepalace.com/event-details/standard-western-line-dance-lessons-2026-12-24-19-00",
+  "verified": "2027-01-02"
+ },
+ {
+  "id": "wk-the-nashville-palace-2",
+  "barId": "the-nashville-palace",
+  "type": "special",
+  "title": "Sunday line dance lessons + open dance",
+  "weekly": true,
+  "days": [
+   0
+  ],
+  "time": "19:00",
+  "timeLabel": "7–10 PM",
+  "deals": "$3 domestic longnecks 7–10 PM, $5 wells all night",
+  "source": "https://www.thefamousnashvillepalace.com/event-details/two-step-nights-90s-country-classics-with-tanner-burch-live-2026-12-20-16-00",
+  "verified": "2027-01-02"
+ },
+ {
+  "id": "wk-the-stage-on-broadway-0",
+  "barId": "the-stage-on-broadway",
+  "type": "music",
+  "title": "Live music all day on 3 stages (10 AM–close)",
+  "weekly": true,
+  "days": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "time": "10:00",
+  "timeLabel": "All day",
+  "deals": "Live music all day",
+  "source": "https://thestageonbroadway.com/whos-playing/",
+  "verified": "2027-01-02"
  }
 ]

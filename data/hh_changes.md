@@ -916,3 +916,23 @@ Bars (22 checked):
 - Confirmed on bar's/host's own source: The Local (11), Fogg Street HH, Hops & Crafts (5), Xul trivia, Lost Paddy (3), Noble's (6), Game Terminal trivia + 2 bingo, Monday Night Brewing (9)
 - Still unconfirmed: The Local Sam Banks & Dan Alley (only 2 of 4 Sundays), Pinewood HH deals (site says both daily and Mon–Thu), Game Terminal HH deals + Thursday karaoke (2024 post only), Lakeside HH (Nashville Scene only), Corner Pub Green Hills (2; cornerpubtn.com no longer lists Green Hills)
 - No weekly events found on own sites: Fleet Street, Bobby's Garage, Honky Tonk Central, John Daly's, Kid Rock's, Mickey's, Noble's Central, Old Glory
+
+## 2027-01-02 (Morning check)
+
+Note: pourcastapp.com couldn't be fetched (permission not granted to this session). Deploy and social runs are green; games listed through Jan 4 (Preds at Hurricanes tonight, NFL week 17, Liberty Bowl); Weekly games commit is 5 days old. Rotation: the guide-sourced group was checked Dec 29, so today took the 22 oldest lastChecked (Dec 26–27).
+
+Pop-ups:
+- Re-confirmed (verified → today): Whiskey Wonderland (to Jan 10), Santa Baby (final day today), Elf'd Up (hours; Jan 3 end and After Dark not on host page), Alpine Village (to Jan 24), Elevate Lodge (Visit Music City release Nov 18, 2026), Disco at the Summit (to Feb 15), Bavarian Winter Wonderland (to Feb 28), Jingle Barrel (Fri–Sat 5–10 PM)
+- Not confirmed: Geist, Santa's Boondock, Clark's Cheer Works, Curling Over Broadway (ends today), Carols & Barrels, Saint Nicky's; Santa's Backroom end Jan 31 confirmed on Visit Music City but it says Wed–Sun (we say daily) and no age note
+
+Games next 48h: no changes. Liberty Bowl: one WAFB page says 6:50 PM CT; LSU and other sources say 6:30, kept 6:30.
+
+Bars (22 checked):
+- TNTs Billiards: added Free Pool Monday, all day, with drink and food purchase (https://tntsbilliards.com/events); 3 events confirmed
+- The 5 Spot: 4 events confirmed, sources → current show pages; Sunday Karaoke deal "Free" removed (show page sells tickets, not marked free)
+- Bringle's Prime Rib Friday: timeLabel "All day" → "Friday night, while it lasts"; source → https://bringlessmokingoasis.com/
+- Frankie J's: 2 events confirmed; added Crescent 9 THC Seltzer Wednesday, $2 off, all day (https://frankiejsnashville.com/allevents/)
+- The Nashville Palace: added line dance lessons Tue/Wed 7 PM (21+), Ladies Night line dancing Thu 7:30 PM (18+), Sunday line dance + open dance 7 PM with $3 longnecks/$5 wells (thefamousnashvillepalace.com event pages)
+- The Stage on Broadway: added live music all day on 3 stages, daily from 10 AM (https://thestageonbroadway.com/whos-playing/)
+- Still unconfirmed: Scoreboard (2; site blocked), 51 North Taproom (7; site unreadable), Whiskey Row Whiskey Jam 8 PM start (days confirmed), 5 Spot "$5 cover" on Motown Monday and Blue Monday
+- No weekly events found on own sites: Attaboy, Jackalope, Ole Red, Red Door, Rippy's, Roy's, Springwater, Tee Line, Basement East, Bobby's Idle Hour, Dino's, Duck Blind, Patterson House
